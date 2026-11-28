@@ -1,87 +1,51 @@
 4K超高清,#genre#
-河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
-苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 苏州4k,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
+苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 央视,#genre#
-CCTV-1,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
-CCTV-9,http://74.91.26.218:82/live/cctv9hd.m3u8
 CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-CCTV5+,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-10,http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
+CCTV-9,http://74.91.26.218:82/live/cctv9hd.m3u8
 CCTV-12,http://74.91.26.218:82/live/cctv12hd.m3u8
-CCTV-13,http://120.76.248.139/live/bfgd/4200000067.m3u8
-CCTV-5+,http://120.76.248.139/live/bfgd/4200000246.m3u8
-CCTV-4 Europe,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-CCTV-9 (576i),https://xykt-fix.github.io/Y77.m3u8
-CCTV-10 (576i),https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 省台卫视,#genre#
-东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-东南卫视,http://120.76.248.139/live/bfgd/4200000483.m3u8
 东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-云南卫视,http://120.76.248.139/live/bfgd/4200000482.m3u8
-人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
-农林卫视,http://120.76.248.139/live/bfgd/4200000122.m3u8
-北京卫视,http://120.76.248.139/live/bfgd/4200000083.m3u8
-吉林卫视,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-安多卫视,https://liveout.xntv.tv/a65jur/96iln2.m3u8
-山东卫视,http://120.76.248.139/live/bfgd/4200000099.m3u8
-山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
-山西卫视,http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
 广东卫视,https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-广东卫视,http://120.76.248.139/live/bfgd/4200000092.m3u8
-广西卫视,http://120.76.248.139/live/bfgd/4200000116.m3u8
-延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
-延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
-延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
-江西卫视,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
-浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
-海峡卫视,http://r.jdshipin.com/WtYt3
-深圳卫视,http://120.76.248.139/live/bfgd/4200000100.m3u8
-湖北卫视,http://120.76.248.139/live/bfgd/4200000102.m3u8
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-湖南卫视,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-甘肃卫视,http://120.76.248.139/live/bfgd/4200000119.m3u8
+东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+吉林卫视,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+江西卫视,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 西藏卫视,http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-西藏卫视,http://120.76.248.139/live/bfgd/4200000121.m3u8
-青海卫视,http://120.76.248.139/live/bfgd/4200000111.m3u8
+山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+山西卫视,http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
+延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
+浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
+延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
+浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
+海峡卫视,http://r.jdshipin.com/WtYt3
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-内蒙古卫视,http://120.76.248.139/live/bfgd/4200000110.m3u8
 黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
-黑龙江卫视,http://120.76.248.139/live/bfgd/4200000095.m3u8
-tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/宁夏卫视.png" group-title="卫视频道",宁夏卫视,http://120.76.248.139/live/bfgd/4200000118.m3u8
-tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/河北卫视.png" group-title="卫视频道",河北卫视,http://120.76.248.139/live/bfgd/4200000108.m3u8
 广州·广东本地,#genre#
 南国都市,http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+广州综合,http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
+广州综合,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 南国都市,http://r.jdshipin.com/nWaZO
 广东体育,http://r.jdshipin.com/LiYdg
 广东珠江,http://r.jdshipin.com/sE5vO
-广东珠江,http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
-广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-广州综合,http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
-广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
-广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
 港澳台,#genre#
-东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
+凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
-TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-NowMedia Television (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b624bda5e9a32aa9/index.m3u8
-The Now Network (480p) [Not 24/7],https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8
-NowMedia Television Spanish (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
 美国,#genre#
 CNN (720p),https://tvsen6.aynaott.com/cnn/index.m3u8
 OWN (720p),http://23.237.104.106:8080/USA_OWN/index.m3u8
@@ -100,19 +64,18 @@ Starz West (720p),http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 Fox Weather (720p),https://247wlive.foxweather.com/stream/index.m3u8
 NBC LX Home (720p),https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
 Bloomberg TV (576p),https://tvsen6.aynaott.com/bloombergtv/index.m3u8
-Bloomberg TV (720p),https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
 Cinemax West (720p),http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 Food Network (720p),http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 Fox Sports 1 (720p),http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-History Asia (720p),https://freem3u.xyz/api/live/play.m3u8?vid=9856
 NBC LX Home (1080p),https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
+History Asia (720p),https://freem3u.xyz/api/live/play.m3u8?vid=9856
 TNT Novelas (1080p),http://190.93.224.42/TNT-NOVELAS/index.m3u8
 Animal Planet (720p),http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 Bloomberg TV (1080p),http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
-China Travel (1080p),https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 Cinemax Hits (1080p),http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-NBC News NOW (1080p),https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
+China Travel (1080p),https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 NBC News NOW (1080p),https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+NBC News NOW (1080p),https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 Starz Comedy (1080p),http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 Fox News Radio (720p),https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 CNN en Espanol (1080p),https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
@@ -120,78 +83,47 @@ CNN en Espanol (1080p),https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 Discovery Turbo (720p),http://41.205.93.154/ESPNNEWS/index.m3u8
 NBC Sports NOW (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 PBS Kids Hawaii (720p),https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
-ABC News Live 1 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
-ABC News Live 6 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
-ABC News Live 7 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
-ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
 ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
+ABC News Live 7 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
+ABC News Live 6 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
+ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
+ABC News Live 1 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 Cartoon Cartoons (720p),https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 Discovery World (1080p),http://168.196.127.137:6001/play/a097/index.m3u8
-NorCast Weather (1080p),https://norcast-weather.streamology.live/api/v1/streams/c1b5b114698e1ad4687153c4402d5ef0/live.m3u8
 Telemundo Internacional,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
+NorCast Weather (1080p),https://norcast-weather.streamology.live/api/v1/streams/c1b5b114698e1ad4687153c4402d5ef0/live.m3u8
 ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
-AMC Series Latin America,http://45.5.118.231:5001/stream/41/index.m3u8
-CNN International (576p),https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 Cinemax Classics (1080p),http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+CNN International (576p),https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 FX Latin America (1080p),http://190.93.224.42/FX/index.m3u8
-FX Latin America (1080p),http://168.196.127.137:6001/play/a05u/index.m3u8
 A&E Latin America (1080p),http://138.121.15.230:9002/A&E/index.m3u8
-A&E Latin America (1080p),http://190.93.224.42/AYE/index.m3u8
+AMC Latin America (1080p),http://138.121.15.230:9002/AMC/index.m3u8
 CNN International (1080p),https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-HBO Latin America (1080p),https://streaming.onnethn.com/HBO/playlist.m3u8
 HGTV Latin America (720p),https://streaming.onnethn.com/HGTV/index.m3u8
 MTV Latin America (1080p),https://streaming.onnethn.com/MTV/playlist.m3u8
 Paramount Network (1080p),http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 TNT Latin America (1080p),http://45.171.64.30:6060/play/a03i/index.m3u8
-HBO+ Latin America (1080p),http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 HGTV Latin America (1080p),http://38.87.224.19:2220/play/a01p/index.m3u8
+HBO+ Latin America (1080p),http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 Fox Business Network (480p),https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 History Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 Showtime Family Zone (720p),http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 Starz Kids & Family (1080p),http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 The Weather Channel (1080p),https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
-Univision Tlnovelas (1080p),http://200.115.120.1:8000/play/ca110/index.m3u8
 Crime + Investigation (720p),http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+Cinemax Latin America (720p),https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 TVS Hollywood History (582p),https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
 History Latin America (1080p),http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
 History Latin America (1080p),http://190.93.224.42/HISTORY/index.m3u8
 HBO 2 Latin America HD (1080p),http://45.171.64.30:6060/play/a00i/index.m3u8
 Hallmark Movies & More (1080p),https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 Lifetime Latin America (1080p),http://138.121.15.230:9002/LIFETIME/index.m3u8
-Disney Junior (720p) [Not 24/7],https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
+A&E Latin America Brazil (720p),http://170.83.16.50/AeE/index.m3u8
 History 2 Latin America (1080p),http://190.93.224.42/HISTORY-2/index.m3u8
 History 2 Latin America (1080p),http://138.121.15.230:9002/HISTORY-2/index.m3u8
 NBC 5 Chicago Live News (1080p),https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
-Telemundo Internacional (1080p),http://190.93.224.42/TELEMUNDO/index.m3u8
 Telemundo Internacional (1080p),http://138.121.15.230:9002/TELEMUNDO/index.m3u8
-AMC Series Latin America (1080p),http://45.171.64.30:6060/play/a005/index.m3u8
-AMC Series Latin America (1080p),https://streaming.onnethn.com/AMC/playlist.m3u8
+Telemundo Internacional (1080p),http://190.93.224.42/TELEMUNDO/index.m3u8
 Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+AMC Series Latin America (1080p),https://streaming.onnethn.com/AMC/playlist.m3u8
 HBO Family Latin America (1080p),http://45.171.64.30:6060/play/a00k/index.m3u8
-Nickelodeon Latin America (1080p),http://190.93.224.42/NICK/index.m3u8
-USA Network Latin America (1080p),http://138.121.15.230:9002/USA/index.m3u8
-Food Network Latin America (1080p),http://168.196.127.137:6001/play/a09v/index.m3u8
-ESPN Latin America Colombia (1080p),http://181.78.211.244:8005/play/a08q/index.m3u8
-TNT Latin America Argentina (1080p),http://45.134.141.161:2200/ARG/TNT/index.m3u8
-Cartoon Network Latin America Brazil,https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8
-Cartoon Network Latin America Brazil,https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
-Comedy Central Latin America (1080p),http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
-Discovery Kids Latin America (1080p),http://181.224.200.5:2277/play/a00o/index.m3u8
-Lifetime Latin America Brazil (720p),http://170.83.16.50/LIFETIME/index.m3u8
-TVS Travel Network (720p) [Not 24/7],https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
-Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-Discovery Channel Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
-Discovery Turbo Latin America (1080p),http://38.134.250.110:8000/play/a01y/index.m3u8
-ESPN 2 Latin America Colombia (1080p),http://38.211.118.56:50002/play/a0fa/index.m3u8
-Hallmark Mystery (720p) [Geo-blocked],http://41.205.93.154/HALLMARK/index.m3u8
-Lifetime Latin America Mexico (1080p),https://streaming.onnethn.com/LIFETIME/index.m3u8
-Discovery Science Latin America (720p),http://45.171.64.30:6060/play/a007/index.m3u8
-CNN International North America (1080p),https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
-Discovery Channel Latin America (1080p),http://45.171.64.30:6060/play/a032/index.m3u8
-Discovery Theater Latin America (1080p),http://181.224.200.5:2277/play/a0bj/index.m3u8
-National Geographic Latin America (1080p),http://190.93.224.42/NAT-GEO/index.m3u8
-Discovery Kids Latin America Chile (1080p),http://38.224.231.176:8000/play/a01j/index.m3u8
-Investigation Discovery Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
-Discovery Channel Middle East & Africa (720p),http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
-Discovery Kids Latin America Colombia (1080p),http://38.134.250.110:8000/play/a003/index.m3u8
-Telemundo Internacional Central America (1080p),http://190.60.46.156:8089/TELEMUNDO/index.m3u8
