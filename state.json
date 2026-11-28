@@ -1,0 +1,5741 @@
+{
+ "updated": "2026-11-28 14:32",
+ "items": {
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226921/index.m3u8": {
+   "name": "CCTV-16 4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.tszhgjj.cn:7000/rtp/239.253.93.134:6631": {
+   "name": "CCTV-4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://p.ytelc.com/169l/0/cctv.php?id=cctv4k": {
+   "name": "CCTV4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://p.ggiptv.com/v/4k.m3u8": {
+   "name": "CCTV4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://v.bjiptv.eu.org/4.php": {
+   "name": "CCTV4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://open.live-web.timetv.cn/live03/cctv4k.m3u8": {
+   "name": "CCTV4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://ye23.win/iptv/4k.cctv.php": {
+   "name": "CCTV4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://liveop.cctv.cn/hls/4KHD/playlist.m3u8": {
+   "name": "CCTV4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8": {
+   "name": "CCTV4K真4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8": {
+   "name": "东方卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8": {
+   "name": "东方卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://[2409:8087:1:20:20::26]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226550/1.m3u8?GuardEncType=2&accountinfo=~~V2.0~e2qS8h6u-xp3gd50vNr1sw~_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNPPFD3HVWEytEVyliOxehfe%2CEND": {
+   "name": "北京4K超清",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.179.136.148:443/PLTV/88888888/224/3221226550/1.m3u8": {
+   "name": "北京IPTV4K超清",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://8.138.7.223/tv/btime.php?id=bjws4k": {
+   "name": "北京卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=北京卫视": {
+   "name": "北京卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://106.53.99.30/tv/api.php?id=bjws4k": {
+   "name": "北京卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/brtv8k.php": {
+   "name": "北京纪实科教8K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.22.153.159:35455/itv/2000000004000000014.m3u8?cdn=hnbblive": {
+   "name": "华数4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de": {
+   "name": "南国都市",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.66:3136": {
+   "name": "咪咕4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://r.jdshipin.com/ln4xk": {
+   "name": "咪咕视频4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://r.jdshipin.com/Lqdwf": {
+   "name": "咪咕视频4K-2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://vip.lqcc.xyz:35455/itv/3000000010000005180.m3u8?cdn=FifastbLive": {
+   "name": "咪咕赛事4k-1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://vip.lqcc.xyz:35455/itv/3000000010000015686.m3u8?cdn=FifastbLive": {
+   "name": "咪咕赛事4k-2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=四川卫视4K": {
+   "name": "四川卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.82:3072": {
+   "name": "四川卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=山东卫视4K": {
+   "name": "山东卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.88:3048": {
+   "name": "山东卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=广东卫视4K": {
+   "name": "广东卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.60:3160": {
+   "name": "广东卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://aplay.gztv.com/sec/shenghuos.m3u8": {
+   "name": "广州南国都市4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tvbox6.icu/tv/gdmzyd.php?id=104": {
+   "name": "求索纪录4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://8.138.7.223/tv/jsws4k.php": {
+   "name": "江苏卫视4K",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.93:3028": {
+   "name": "江苏卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://event.pull.hebtv.com:443/live/live101.m3u8": {
+   "name": "河北4K",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://106.53.99.30/tv/api.php?id=hebtv4k": {
+   "name": "河北4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://218.29.135.2:4000/udp/225.1.4.254:1300": {
+   "name": "河南卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://xingyang.net.cn:4000/udp/225.1.4.254:1300": {
+   "name": "河南卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=浙江卫视4K": {
+   "name": "浙江卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.94:3024": {
+   "name": "浙江卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://nn.7x9d.cn/深圳最新.php?id=szws4k": {
+   "name": "深圳卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://8.138.7.223/tv/api.php?id=hnws4k": {
+   "name": "湖南卫视4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.95:3020": {
+   "name": "湖南卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://wouu.net:9977/udp/239.93.0.97:5140": {
+   "name": "爱上4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://gdcucc.v1.mk/gdcucc/brtv8k.m3u8": {
+   "name": "纪实科教8K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cdn6.163189.xyz/163189/fct4k": {
+   "name": "翡翠台4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8": {
+   "name": "苏州4K",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8": {
+   "name": "苏州4K",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://106.53.99.30/tv/api.php?id=sztv4k": {
+   "name": "苏州4K",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.86:3056": {
+   "name": "辽宁卫视4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.85:3060": {
+   "name": "金鹰纪实4K",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225673/index.m3u8": {
+   "name": "CCTV-1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225804/index.m3u8": {
+   "name": "CCTV-1 综合",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225743/index.m3u8": {
+   "name": "CCTV-10",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226189/index.m3u8": {
+   "name": "CCTV-10 科教",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.200:2198": {
+   "name": "CCTV-10科教",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226101/index.m3u8": {
+   "name": "CCTV-11",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.213.43.82:8888/newlive/live/hls/13/live.m3u8": {
+   "name": "CCTV-11 戏曲",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.21.0.35:3480": {
+   "name": "CCTV-11戏曲",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226103/index.m3u8": {
+   "name": "CCTV-12",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.51:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226723/1.m3u8": {
+   "name": "CCTV-12 社会与法",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.201:2200": {
+   "name": "CCTV-12社会与法",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226128/index.m3u8": {
+   "name": "CCTV-13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226233/index.m3u8": {
+   "name": "CCTV-13 新闻",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.21.0.88:3692": {
+   "name": "CCTV-13新闻",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225738/index.m3u8": {
+   "name": "CCTV-14",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.27:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226645/1.m3u8": {
+   "name": "CCTV-14 少儿",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.202:2202": {
+   "name": "CCTV-14少儿",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226147/index.m3u8": {
+   "name": "CCTV-15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225785/index.m3u8": {
+   "name": "CCTV-15 音乐",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.21.0.36:3484": {
+   "name": "CCTV-15音乐",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226120/index.m3u8": {
+   "name": "CCTV-16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://p.ytelc.com/169l/0/cctv.php?id=cctv17": {
+   "name": "CCTV17",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226727/1.m3u8": {
+   "name": "CCTV-17 农业农村",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.7:3376": {
+   "name": "CCTV-17农业农村",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.104:2006": {
+   "name": "CCTV-1综合",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226122/index.m3u8": {
+   "name": "CCTV-2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226224/index.m3u8": {
+   "name": "CCTV-2 财经",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.197:2192": {
+   "name": "CCTV-2财经",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225766/index.m3u8": {
+   "name": "CCTV-3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.50:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226720/1.m3u8": {
+   "name": "CCTV-3 综艺",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.28:3292": {
+   "name": "CCTV-3综艺",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226124/index.m3u8": {
+   "name": "CCTV-4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226191/index.m3u8": {
+   "name": "CCTV-4 中文国际",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.16:3340": {
+   "name": "CCTV-4中文国际",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225734/index.m3u8": {
+   "name": "CCTV-5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226395/index.m3u8": {
+   "name": "CCTV-5 体育",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225761/index.m3u8": {
+   "name": "CCTV-5+ 体育赛事",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.203:2204": {
+   "name": "CCTV-5+体育赛事",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.30:3284": {
+   "name": "CCTV-5体育",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225741/index.m3u8": {
+   "name": "CCTV-6",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.25:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226699/1.m3u8": {
+   "name": "CCTV-6 电影",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://8.138.7.223/tv/1905.php?id=LIVE3YPYZ30E7V1R0": {
+   "name": "CCTV-6电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.29:3288": {
+   "name": "CCTV-6电影",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225701/index.m3u8": {
+   "name": "CCTV-7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.198:2194": {
+   "name": "CCTV-7国防军事",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225736/index.m3u8": {
+   "name": "CCTV-8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8": {
+   "name": "CCTV-8 电视剧",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.31:3280": {
+   "name": "CCTV-8电视剧",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://p.ytelc.com/169l/0/cctv.php?id=cctv9": {
+   "name": "CCTV-9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.36:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226651/1.m3u8": {
+   "name": "CCTV-9 纪录",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.199:2196": {
+   "name": "CCTV-9纪录",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.93:5140": {
+   "name": "CCTV-世界地理",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.98:5140": {
+   "name": "CCTV-兵器科技",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://nas.hssvm.com:8888/udp/225.1.1.210:5002": {
+   "name": "CCTV-卫生健康",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.80:5140": {
+   "name": "CCTV-央视台球",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.95:5140": {
+   "name": "CCTV-央视高网",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.94:5140": {
+   "name": "CCTV-女性时尚",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.90:5140": {
+   "name": "CCTV-怀旧剧场",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.81:5140": {
+   "name": "CCTV-文化精品",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.97:5140": {
+   "name": "CCTV-电视指南",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.86:5140": {
+   "name": "CCTV-第一剧场",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.89:5140": {
+   "name": "CCTV-风云剧场",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.96:5140": {
+   "name": "CCTV-风云足球",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://www.lizhinas.top:1009/rtp/239.252.219.87:5140": {
+   "name": "CCTV-风云音乐",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV1": {
+   "name": "CCTV1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8": {
+   "name": "CCTV1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0001_1.m3u8": {
+   "name": "CCTV15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv1": {
+   "name": "CCTV1",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://219.142.151.179:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000021973/1.m3u8?Contentid=1000000001000021973&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240127_1/playlist.m3u8?CONTENTID=00000110240127_1": {
+   "name": "CCTV1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000210103.m3u8": {
+   "name": "CCTV1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV10": {
+   "name": "CCTV10",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8": {
+   "name": "CCTV10",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0010_1.m3u8": {
+   "name": "CCTV10",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv10": {
+   "name": "CCTV10",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://219.142.151.179:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV10",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000026367/1.m3u8?Contentid=1000000001000026367&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV10",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240251_1/playlist.m3u8?CONTENTID=00000110240251_1": {
+   "name": "CCTV10",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV11": {
+   "name": "CCTV11",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8": {
+   "name": "CCTV11",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0011_1.m3u8": {
+   "name": "CCTV11",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV11",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000002000019789/1.m3u8?Contentid=1000000002000019789&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV11",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240328_1/playlist.m3u8?CONTENTID=00000110240328_1": {
+   "name": "CCTV11",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV12": {
+   "name": "CCTV12",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8": {
+   "name": "CCTV12",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0012_1.m3u8": {
+   "name": "CCTV12",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV12",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000001640/1.m3u8?Contentid=1000000001000001640&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV12",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240252_1/playlist.m3u8?CONTENTID=00000110240252_1": {
+   "name": "CCTV12",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV13": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0013_1.m3u8": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv13": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000002000021303/1.m3u8?Contentid=1000000002000021303&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240502_1/playlist.m3u8?CONTENTID=00000110240502_1": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000204603.m3u8": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.40.196.30/PLTV/88888888/224/3221225504/index.m3u8?": {
+   "name": "CCTV13",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV14": {
+   "name": "CCTV14",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv14hd.m3u8": {
+   "name": "CCTV14",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0014_1.m3u8": {
+   "name": "CCTV14",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV14",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000008170/1.m3u8?Contentid=1000000001000008170&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV14",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240253_1/playlist.m3u8?CONTENTID=00000110240253_1": {
+   "name": "CCTV14",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV15": {
+   "name": "CCTV15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://p.ytelc.com/169l/0/cctv.php?id=cctv15": {
+   "name": "CCTV15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000002000008163/1.m3u8?Contentid=1000000002000008163&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240329_1/playlist.m3u8?CONTENTID=00000110240329_1": {
+   "name": "CCTV15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.40.196.31/PLTV/88888888/224/3221225500/index.m3u8?": {
+   "name": "CCTV15",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV16": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://p.ytelc.com/169l/0/cctv.php?id=cctv16": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv16": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000006000233002/1.m3u8?Contentid=1000000006000233002&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://liveop.cctv.cn/hls/CCTV16HD/playlist.m3u8": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://livepull.sxiptv.cn/live/CCTV16.m3u8?txSecret=eb9c76cfe79581d77642610a4445e33a&txTime=66666666": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://liveop.cctv.cn/hls/CCTV16HD/playlist.m3u8?": {
+   "name": "CCTV16",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://74.48.192.96:82/live.php?id=CCTV17": {
+   "name": "CCTV17",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv17": {
+   "name": "CCTV17",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV17",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000005000056836/1.m3u8?Contentid=1000000005000056836&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV17",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV2": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0002_1.m3u8": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv2": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000012442/1.m3u8?Contentid=1000000001000012442&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240244_1/playlist.m3u8?CONTENTID=00000110240244_1": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000203603.m3u8": {
+   "name": "CCTV2",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV3": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0003_1.m3u8": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv3": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000011218/1.m3u8?Contentid=1000000001000011218&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240245_1/playlist.m3u8?CONTENTID=00000110240245_1": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000203803.m3u8": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.40.196.29/PLTV/88888888/224/3221225588/index.m3u8?": {
+   "name": "CCTV3",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV4": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv4hd.m3u8": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0004_1.m3u8": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv4": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000002000031664/1.m3u8?Contentid=1000000002000031664&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240316_1/playlist.m3u8?CONTENTID=00000110240316_1": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000204803.m3u8": {
+   "name": "CCTV4",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv4o": {
+   "name": "CCTV4欧洲",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv4m": {
+   "name": "CCTV4美洲",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV5": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0005_1.m3u8": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv5": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000004794/1.m3u8?Contentid=1000000001000004794&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240246_1/playlist.m3u8?CONTENTID=00000110240246_1": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000205103.m3u8": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.63.117.13:6060/030000001000/CCTV-5/CCTV-5.m3u8?": {
+   "name": "CCTV5",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV5p": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv5p": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0001_2.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000020505/1.m3u8?Contentid=1000000001000020505&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240128_1/playlist.m3u8?CONTENTID=00000110240128_1": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000204503.m3u8": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.63.117.13:6060/030000001000/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8?": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.40.196.25/PLTV/88888888/224/3221225767/index.m3u8?": {
+   "name": "CCTV5+",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV6": {
+   "name": "CCTV6",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv6hd.m3u8": {
+   "name": "CCTV6",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0006_1.m3u8": {
+   "name": "CCTV6",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=cctv6": {
+   "name": "CCTV6",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV6",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000016466/1.m3u8?Contentid=1000000001000016466&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV6",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV7": {
+   "name": "CCTV7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv7hd.m3u8": {
+   "name": "CCTV7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0007_1.m3u8": {
+   "name": "CCTV7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000017218/1.m3u8?Contentid=1000000001000017218&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240248_1/playlist.m3u8?CONTENTID=00000110240248_1": {
+   "name": "CCTV7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000510003.m3u8": {
+   "name": "CCTV7",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=CCTV8": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0008_1.m3u8": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000003736/1.m3u8?Contentid=1000000001000003736&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240249_1/playlist.m3u8?CONTENTID=00000110240249_1": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000203903.m3u8": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.40.196.31/PLTV/88888888/224/3221225592/index.m3u8?": {
+   "name": "CCTV8",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=CCTV9": {
+   "name": "CCTV9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8": {
+   "name": "CCTV9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://175.8.28.207:9999/tsfile/live/0009_1.m3u8": {
+   "name": "CCTV9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "CCTV9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cache.ott.fifalive.itv.cmvideo.cn:80/1000000001000014583/1.m3u8?Contentid=1000000001000014583&livemode=1&stbId=3&channel-id=ystenlive&PLTV": {
+   "name": "CCTV9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://59.49.41.41/live.aishang.ctlcdn.com/00000110240250_1/playlist.m3u8?CONTENTID=00000110240250_1": {
+   "name": "CCTV9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.40.196.34/PLTV/88888888/224/3221225502/index.m3u8?": {
+   "name": "CCTV9",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://42.176.185.28:9901/tsfile/live/1037_1.m3u8": {
+   "name": "CCTV世界地理",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://42.176.185.28:9901/tsfile/live/1034_1.m3u8": {
+   "name": "CCTV兵器科技",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.196.25.171:808/hls/88/index.m3u8": {
+   "name": "CCTV兵器科技",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=fxzl": {
+   "name": "CCTV发现之旅",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://42.176.185.28:9901/tsfile/live/1028_1.m3u8": {
+   "name": "CCTV央视文化精品",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://27.47.71.92:808/hls/44/index.m3u8": {
+   "name": "CCTV央视文化精品",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.196.25.171:808/hls/84/index.m3u8": {
+   "name": "CCTV怀旧剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://27.47.71.92:808/hls/40/index.m3u8": {
+   "name": "CCTV怀旧剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.196.25.171:808/hls/67/index.m3u8": {
+   "name": "CCTV电视指南",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.196.25.171:808/hls/82/index.m3u8": {
+   "name": "CCTV第一剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://27.47.71.92:808/hls/43/index.m3u8": {
+   "name": "CCTV第一剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=lgs": {
+   "name": "CCTV老故事",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://42.176.185.28:9901/tsfile/live/1030_1.m3u8": {
+   "name": "CCTV风云剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://42.176.185.28:9901/tsfile/live/1031_1.m3u8": {
+   "name": "CCTV风云剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.196.25.171:808/hls/83/index.m3u8": {
+   "name": "CCTV风云剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://27.47.71.92:808/hls/42/index.m3u8": {
+   "name": "CCTV风云剧场",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://42.176.185.28:9901/tsfile/live/1017_1.m3u8": {
+   "name": "CCTV风云足球",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://27.47.71.92:808/hls/41/index.m3u8": {
+   "name": "CCTV风云足球",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://42.176.185.28:9901/tsfile/live/1024_1.m3u8": {
+   "name": "CCTV风云音乐",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.196.25.171:808/hls/59/index.m3u8": {
+   "name": "CCTV风云音乐",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://27.47.71.92:808/hls/39/index.m3u8": {
+   "name": "CCTV风云音乐",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225775/index.m3u8": {
+   "name": "CETV-01",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226153/index.m3u8": {
+   "name": "CETV-04",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226722/1.m3u8": {
+   "name": "CETV-3 教育服务",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226724/1.m3u8": {
+   "name": "CETV-4 职业教育",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live.cgtn.com/1000/prog_index.m3u8": {
+   "name": "CGTN",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://russian-livews.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd.m3u8": {
+   "name": "CGTN俄语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://liveru.cgtn.com/1000r/prog_index.m3u8": {
+   "name": "CGTN俄语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://news.cgtn.com/resource/live/french/cgtn-f.m3u8": {
+   "name": "CGTN法语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livefr.cgtn.com/1000f/prog_index.m3u8": {
+   "name": "CGTN法语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://news.cgtn.com/resource/live/document/cgtn-doc.m3u8": {
+   "name": "CGTN纪录",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livedoc.cgtn.com/1000d/prog_index.m3u8": {
+   "name": "CGTN纪录",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8": {
+   "name": "CGTN西语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livear.cgtn.com/200a/prog_index.m3u8": {
+   "name": "CGTN阿拉伯语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8": {
+   "name": "CGTN阿拉伯语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://livear.cgtn.com/1000a/prog_index.m3u8": {
+   "name": "CGTN阿语",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://gcksc.v.kcdnvip.com/gc/ztd_1/index.m3u8#http://gccncc.v.wscdns.com/gc/ztd_1/index.m3u8#http://gcbsc.v.live.baishancdnx.cn/gc/ztd_1/index.m3u8#http://gcalic.v.myalicdn.com/gc/ztd_1/index.m3u8#http://gctxyc.liveplay.myqcloud.com/gc/ztd_1/index.m3u8": {
+   "name": "中央电视塔东",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://gcksc.v.kcdnvip.com/gc/ztb_1/index.m3u8#http://gccncc.v.wscdns.com/gc/ztb_1/index.m3u8#http://gcbsc.v.live.baishancdnx.cn/gc/ztb_1/index.m3u8#http://gcalic.v.myalicdn.com/gc/ztb_1/index.m3u8#http://gctxyc.liveplay.myqcloud.com/gc/ztb_1/index.m3u8": {
+   "name": "中央电视塔北",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://gcksc.v.kcdnvip.com/gc/ztn_1/index.m3u8#http://gccncc.v.wscdns.com/gc/ztn_1/index.m3u8#http://gcbsc.v.live.baishancdnx.cn/gc/ztn_1/index.m3u8#http://gcalic.v.myalicdn.com/gc/ztn_1/index.m3u8#http://gctxyc.liveplay.myqcloud.com/gc/ztn_1/index.m3u8": {
+   "name": "中央电视塔南",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://nn.7x9d.cn/地方台8563/海南.php?id=ssws": {
+   "name": "三沙卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://pullsstv90080111.ssws.tv/live/SSTV20220729.m3u8": {
+   "name": "三沙卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://pull2.ssws.tv/live/SswsTV20210803.m3u8": {
+   "name": "三沙卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://stream3.hnntv.cn/ssws/sd/live.m3u8?_upt=75a376881649866476?zhaind": {
+   "name": "三沙卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://pull2.ssws.tv/live/SswsTV20210803.m3u8?zhaind": {
+   "name": "三沙卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://112.27.235.94:8000/hls/28/index.m3u8": {
+   "name": "上海卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/dnhd.m3u8": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=dnws": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://148.135.93.213/live.php?id=东南卫视": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225745/index.m3u8": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://8.138.7.223/tv/fjtv1.php?id=dnws": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/44/live.m3u8": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "东南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/dfhd.m3u8": {
+   "name": "东方卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=dfws": {
+   "name": "东方卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8": {
+   "name": "新纪实",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225725/index.m3u8": {
+   "name": "东方卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://222.71.90.218:8888/newlive/live/hls/19/live.m3u8": {
+   "name": "东方卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "东方卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=ynws": {
+   "name": "云南卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovL3d3dy5kc2suY2MvcGhwL3N4Z2QucGhwP2lkPXlud3M=": {
+   "name": "云南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226109/index.m3u8": {
+   "name": "云南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.213.43.82:8888/newlive/live/hls/27/live.m3u8": {
+   "name": "云南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "云南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u": {
+   "name": "人间卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://liveout.btzx.com.cn/62ds9e/yil08g.m3u8": {
+   "name": "兵团卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226214/index.m3u8": {
+   "name": "兵团卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://test5.btzx.com.cn/live/btxjbtws.stream/playlist.m3u8": {
+   "name": "兵团卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=nmws": {
+   "name": "内蒙古卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=内蒙古卫视": {
+   "name": "内蒙古卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.76.248.139/live/bfgd/4200000110.m3u8": {
+   "name": "内蒙古卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8": {
+   "name": "内蒙古卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://219.142.151.179:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "内蒙古卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.76.248.139/live/bfgd/4200000122.m3u8": {
+   "name": "农林卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226229/1.m3u8#http://39.136.18.76/cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225696/1/index.m3u8?fmt=ts2hls": {
+   "name": "农林卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/btv1hd.m3u8": {
+   "name": "北京卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://112.27.235.94:8000/hls/27/index.m3u8": {
+   "name": "北京卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225724/index.m3u8": {
+   "name": "北京卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.134.115.163:8080/PLTV/88888910/224/3221225722/index.m3u8#http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226212/index.m3u8?fmt=ts2hls#http://39.135.49.209:6610/PLTV/88888888/224/3221227216/1.m3u8?servicetype=1#http://39.135.55.105:6610/PLTV/88888888/224/3221225855/index.m3u8?servicetype=1#http://dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225769/index.m3u8#http://171.108.239.90:8181/tsfile/live/1075_1.m3u8#http://39.135.55.105:6610/PLTV/88888888/224/3221227216/index.m3u8?servicetype=1#http://39.135.55.105:6610/PLTV/88888888/224/3221227216/index.m3u8?servicetype=1#http://39.134.115.163:8080/PLTV/88888910/224/3221225722/index.m3u8": {
+   "name": "卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://e2.woc.iiiya.cn:28888/rtp/239.61.2.11:8060": {
+   "name": "厦门卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://8.138.7.223/tv/fjtv1.php?id=xmws": {
+   "name": "厦门卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.41:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226695/1.m3u8": {
+   "name": "厦门卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=jlws": {
+   "name": "吉林卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://148.135.93.213/live.php?id=吉林卫视": {
+   "name": "吉林卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226149/index.m3u8": {
+   "name": "吉林卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "吉林卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://221.213.43.82:8888/newlive/live/hls/35/live.m3u8": {
+   "name": "吉林卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "吉林卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.196.232.53:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226703/1.m3u8": {
+   "name": "哈哈炫动卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/schd.m3u8": {
+   "name": "四川卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=四川卫视": {
+   "name": "四川卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226152/index.m3u8": {
+   "name": "四川卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/32/live.m3u8": {
+   "name": "四川卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "四川卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=dwqws": {
+   "name": "大湾区卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=大湾区卫视": {
+   "name": "大湾区卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://ali.hlspull.yximgs.com/live/b027460e580a463cb7e44eebexcvhnddggdfsdg.flv": {
+   "name": "大湾区卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/tjhd.m3u8": {
+   "name": "天津卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=天津卫视": {
+   "name": "天津卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225742/index.m3u8": {
+   "name": "天津卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "天津卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=nxws": {
+   "name": "宁夏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.76.248.139/live/bfgd/4200000118.m3u8": {
+   "name": "宁夏卫视",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://219.142.151.179:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "宁夏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://stream.qhbtv.com/adws/playlist.m3u8?_upt=c23aebfc1701518082": {
+   "name": "安多卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226195/index.m3u8": {
+   "name": "安多卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.40.196.9/PLTV/88888888/224/3221225666/index.m3u8": {
+   "name": "安多卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/ahhd.m3u8": {
+   "name": "安徽卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=安徽卫视": {
+   "name": "安徽卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225739/index.m3u8": {
+   "name": "安徽卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/25/live.m3u8": {
+   "name": "安徽卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "安徽卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/sdhd.m3u8": {
+   "name": "山东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=sdws": {
+   "name": "山东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=山东卫视": {
+   "name": "山东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225733/index.m3u8": {
+   "name": "山东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "山东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://feiyuegang.ufycb.com:808/hls/19/index.m3u8": {
+   "name": "山东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=山西卫视": {
+   "name": "山西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226113/index.m3u8": {
+   "name": "山西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "山西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/gdhd.m3u8": {
+   "name": "广东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=gdws": {
+   "name": "广东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=广东卫视": {
+   "name": "广东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225731/index.m3u8": {
+   "name": "广东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4": {
+   "name": "广东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/21/live.m3u8": {
+   "name": "广东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "广东卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=gxws": {
+   "name": "广西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=广西卫视": {
+   "name": "广西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226084/index.m3u8": {
+   "name": "广西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.213.43.82:8888/newlive/live/hls/26/live.m3u8": {
+   "name": "广西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "广西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8": {
+   "name": "延边卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live.ybtvyun.com/video/s10006-90fe76c52091/index.m3u8": {
+   "name": "延边卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=xjws": {
+   "name": "新疆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=新疆卫视": {
+   "name": "新疆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/38/live.m3u8": {
+   "name": "新疆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "新疆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.50:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.55:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.61:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.62:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.63:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.65:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.66:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.158:808/hls/79/index.m3u8": {
+   "name": "星空卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/jshd.m3u8": {
+   "name": "江苏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=江苏卫视": {
+   "name": "江苏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225720/index.m3u8": {
+   "name": "江苏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/22/live.m3u8": {
+   "name": "江苏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "江苏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/jxhd.m3u8": {
+   "name": "江西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=jxws": {
+   "name": "江西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=江西卫视": {
+   "name": "江西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225740/index.m3u8": {
+   "name": "江西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/48/live.m3u8": {
+   "name": "江西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "江西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "江西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/hebhd.m3u8": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=河北卫视": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226107/index.m3u8": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=2510710360&k=3d44740039027301acf8341d7361ab59": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.196.25.171:808/hls/16/index.m3u8": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=2510710360&k=3944fff7fdd8f8caf6adce2c9a0ef126": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://tv.pull.hebtv.com/jishi/weishipindao.flv?t=2510710360&k=14376f1bfbae59edda8d6e8de3ceb0c6": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://event.pull.hebtv.com/jishi/weishipindao.m3u8": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://event.pull.hebtv.com/jishi/weishipindao.flv": {
+   "name": "河北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=河南卫视": {
+   "name": "河南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226132/index.m3u8": {
+   "name": "河南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://1.94.31.214/php/hntv.php?id=hnws": {
+   "name": "河南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/33/live.m3u8": {
+   "name": "河南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "河南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://play-qukan.cztv.com/live/1746687519046362.m3u8": {
+   "name": "浙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/zjhd.m3u8": {
+   "name": "浙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=浙江卫视": {
+   "name": "浙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225727/index.m3u8": {
+   "name": "浙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://hw-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8": {
+   "name": "浙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "浙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=海南卫视": {
+   "name": "海南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://nn.7x9d.cn/地方台8563/海南.php?id=hnws": {
+   "name": "海南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226154/index.m3u8": {
+   "name": "海南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=hxws": {
+   "name": "海峡卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/szhd.m3u8": {
+   "name": "深圳卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=深圳卫视": {
+   "name": "深圳卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8": {
+   "name": "深圳卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/28/live.m3u8": {
+   "name": "深圳卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "深圳卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/hbhd.m3u8": {
+   "name": "湖北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=hubws": {
+   "name": "湖北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=湖北卫视": {
+   "name": "湖北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225729/index.m3u8": {
+   "name": "湖北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/34/live.m3u8": {
+   "name": "湖北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "湖北卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/hunanhd.m3u8": {
+   "name": "湖南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=hunws": {
+   "name": "湖南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=湖南卫视": {
+   "name": "湖南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225726/index.m3u8": {
+   "name": "湖南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8": {
+   "name": "湖南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8": {
+   "name": "湖南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "湖南卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cdn9.163189.xyz/live/as/stream.m3u8": {
+   "name": "澳亚卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://live.mastvnet.com/lsdream/lY44pmm/2000/live.m3u8": {
+   "name": "澳亚卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=gsws": {
+   "name": "甘肃卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=甘肃卫视": {
+   "name": "甘肃卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8": {
+   "name": "甘肃卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.213.43.82:8888/newlive/live/hls/36/live.m3u8": {
+   "name": "甘肃卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "甘肃卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://shbu.live.bestvcdn.com.cn:8080/live/program/live/dnwshd/4000000/mnf.m3u8": {
+   "name": "福建卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livestream-bt.nmtv.cn/nmtv/2315general.m3u8?txSecret=4971666599ef9411629213c9a300bf66&txTime=771EF880": {
+   "name": "蒙语卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=xzws": {
+   "name": "西藏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=西藏卫视": {
+   "name": "西藏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "西藏卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://media.vtibet.com/masvod/HLSLive/7/zangyuTV_q1.m3u8": {
+   "name": "西藏藏语卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=gzws": {
+   "name": "贵州卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=贵州卫视": {
+   "name": "贵州卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226173/index.m3u8": {
+   "name": "贵州卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/29/live.m3u8": {
+   "name": "贵州卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "贵州卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/lnhd.m3u8": {
+   "name": "辽宁卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=辽宁卫视": {
+   "name": "辽宁卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221225747/index.m3u8": {
+   "name": "辽宁卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "辽宁卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/cqhd.m3u8": {
+   "name": "重庆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=重庆卫视": {
+   "name": "重庆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226171/index.m3u8": {
+   "name": "重庆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/31/live.m3u8": {
+   "name": "重庆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "重庆卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://t.061899.xyz/tl/tl.php?id=sxws": {
+   "name": "陕西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=陕西卫视": {
+   "name": "陕西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.213.43.82:8888/newlive/live/hls/41/live.m3u8": {
+   "name": "陕西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "陕西卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=青海卫视": {
+   "name": "青海卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://zby.130519.xyz/PLTV/11/224/3221226105/index.m3u8": {
+   "name": "青海卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.2.36.34:8888/newlive/live/hls/39/live.m3u8": {
+   "name": "青海卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "青海卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://idclive.hljtv.com:4430/live/hljws_own.m3u8": {
+   "name": "黑龙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.huuc.edu.cn/hls/hljhd.m3u8": {
+   "name": "黑龙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://148.135.93.213/live.php?id=黑龙江卫视": {
+   "name": "黑龙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://219.142.151.179:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "黑龙江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://r.jdshipin.com/nWaZO": {
+   "name": "南国都市",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4": {
+   "name": "南国都市",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/LiYdg": {
+   "name": "广东体育",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://cdn2.163189.xyz/live/gdty/stream.m3u8": {
+   "name": "广东体育",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://180.97.123.180/4403-txt.otvstream.otvcloud.com/otv/skcc/live/channel34/index.m3u8": {
+   "name": "广东体育",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.103:2004": {
+   "name": "广东体育频道",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://218.13.14.6:60050/tsfile/live/1020_1.m3u8": {
+   "name": "广东公共",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.239.206.232:9901/tsfile/live/1007_1.m3u8": {
+   "name": "广东公共",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://119.32.12.17:2901/udp/224.1.100.11:11111": {
+   "name": "广东影视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://183.239.206.232:9901/tsfile/live/1013_1.m3u8": {
+   "name": "广东影视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.21.0.85:3680": {
+   "name": "广东影视频道",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://119.32.12.17:2901/udp/224.1.100.5:11111": {
+   "name": "广东新闻",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.21.0.93:3712": {
+   "name": "广东新闻频道",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://r.jdshipin.com/sE5vO": {
+   "name": "广东珠江",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://cdn2.163189.xyz/live/gdzj/stream.m3u8": {
+   "name": "广东珠江",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://39.135.32.6:6610/PLTV/77777777/224/3221225717/index.m3u8?servicetype=1&IASHttpSessionId=OTT": {
+   "name": "广东珠江",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.106.171.234:8899/rtp/239.20.0.64:3144": {
+   "name": "广东珠江频道",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tencentplay.gztv.com/live/yingshi.m3u8?txSecret=1bd3a1082ab5b89f48c1bff9a3760da4&txTime=18d57929bd4": {
+   "name": "广州影视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://aplay.gztv.com/sec/yingshi.m3u8": {
+   "name": "广州影视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3": {
+   "name": "广州新闻",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://aplay.gztv.com/sec/xinwen.m3u8": {
+   "name": "广州新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tencentplay.gztv.com/live/fazhi.m3u8?txSecret=3e84cd8eba844b5dc2150612295c7a52&txTime=18d578f4493": {
+   "name": "广州法治",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://aplay.gztv.com/sec/fazhi.m3u8": {
+   "name": "广州法治",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://8.138.7.223/tv/gzjs.m3u8": {
+   "name": "广州竞赛",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/iR6Gq": {
+   "name": "广州综合",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/snhya": {
+   "name": "广州综合",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8": {
+   "name": "广州综合",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "https://aplay.gztv.com/sec/zhonghe.m3u8": {
+   "name": "广州综合",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://qjrhc.jydjd.top:2911/udp/224.1.100.24:11111": {
+   "name": "珠江卫视",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://iptv.4666888.xyz/iptv2A.php?id=19": {
+   "name": "珠江卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://106.53.212.251/daili/bili.php?id=23666899": {
+   "name": "粤语4K电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8": {
+   "name": "HOY Infotainment",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://r.jdshipin.com/sFw4S": {
+   "name": "HOY TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://php.jdshipin.com/TVOD/iptv.php?id=hoytv": {
+   "name": "HOY TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "https://hoytv-live-stream.hoy.tv/ch77/index.m3u8": {
+   "name": "HOY TV",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cdn.163189.xyz/live/hoy/stream.m3u8": {
+   "name": "HOY78",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://api.kkitv.itv888.vip:8080/streams/o6fp2zqodp/index.m3u8": {
+   "name": "HOY资讯台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cdn3.163189.xyz/live/j1/stream.m3u8": {
+   "name": "TVB J1",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://r.jdshipin.com/Nr5jq": {
+   "name": "TVB Plus",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/ndGgS": {
+   "name": "TVB Plus",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://bxtv.3a.ink/api.php?id=tvbp": {
+   "name": "TVB Plus",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://php.jdshipin.com/TVOD/iptv.php?id=j2": {
+   "name": "TVB Plus",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://seb.sason.top/sc/tvbsxw_fhd.m3u8": {
+   "name": "TVBS News",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8": {
+   "name": "TVBS-Asia",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://61.221.215.25:8800/hls/9/index.m3u8": {
+   "name": "TVBS新闻台",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://litv.zapi.us.kg/?id=4gtv-4gtv068": {
+   "name": "TVBS欢乐台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://117.148.179.157/PLTV/88888888/224/3221231733/index.m3u8": {
+   "name": "TVB剧场",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://ali.hlspull.yximgs.com/live/6425965d63a08c85ca806bfcc8c75cf4.flv": {
+   "name": "TVB娱乐新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw": {
+   "name": "TVB娱乐新闻台",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://cdn9.163189.xyz/smt1.1.php?id=inews_twn": {
+   "name": "TVB无线新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://erp.giihgtidg.com:8080/live/wxxw01.m3u8": {
+   "name": "TVB无线新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://php.jdshipin.com:8880/smt.php?id=Xinhe": {
+   "name": "TVB无线星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn": {
+   "name": "TVB明珠台",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/sXuuD": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/Voac4": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://php.jdshipin.com/TVOD/iptv.php?id=xinghe": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://113.64.147.13:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.16:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.20:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.23:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.69:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.76:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.82:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.84:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.91:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.99:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.127:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.139:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.152:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.171:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.180:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.186:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.230:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://113.64.147.236:808/hls/135/index.m3u8": {
+   "name": "TVB星河",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh": {
+   "name": "TVB生活台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/live.php?id=翡翠台": {
+   "name": "TVB翡翠台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://cdn9.163189.xyz/smt1.1.php?id=jade_twn": {
+   "name": "TVB翡翠台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://erp.giihgtidg.com:8080/live/jade01.m3u8": {
+   "name": "TVB翡翠台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3": {
+   "name": "TVB翡翠台 1080P",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/vSJvl": {
+   "name": "ViuTV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://r.jdshipin.com/TcKr2": {
+   "name": "ViuTV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://php.jdshipin.com/TVOD/iptv.php?id=viutv": {
+   "name": "VIUTV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://111.22.153.159:35455/itv/2000000004000000046.m3u8?cdn=hnbblive": {
+   "name": "iHOY 爱历史",
+   "mobile": true,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://61.221.215.25:8800/hls/41/index.m3u8": {
+   "name": "三立戏剧",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://live4play.uk/livehttpplay?channel_id=10126": {
+   "name": "三立新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live4play.uk/livehttpplay?channel_id=12038": {
+   "name": "三立综合",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live4play.uk/livehttpplay?channel_id=20100": {
+   "name": "三立都会",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live4play.uk/livehttpplay?channel_id=20072": {
+   "name": "东森戏剧",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://gdfire2.67890123.cn:8088/live/dsxw01.m3u8": {
+   "name": "东森新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live4play.uk/livehttpplay?channel_id=20080": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.50:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.55:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.61:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.62:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.63:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.65:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.66:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.158:808/hls/33/index.m3u8": {
+   "name": "东森洋片",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://mytv.cdn.com.mp/live/dsdy/stream.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live4play.uk/livehttpplay?channel_id=20077": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.50:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.55:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.61:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.62:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.63:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.65:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.66:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://120.84.96.158:808/hls/32/index.m3u8": {
+   "name": "东森电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live4play.uk/livehttpplay?channel_id=20104": {
+   "name": "东森综合",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://live4play.uk/livehttpplay?channel_id=20078": {
+   "name": "东森财经",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://livetv.skycf.eu.org/live.m3u8?c=3": {
+   "name": "中天亚洲台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://gdfire2.67890123.cn:8088/live/ztxw201.m3u8": {
+   "name": "中天娱乐",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://v.hystudio.cn:8088/live/yifatv-ztxw0.m3u8": {
+   "name": "中天新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://198.16.100.186:8278/zhongshinews_twn/playlist.m3u8?tid=MD0D3377711133777111&ct=19249&tsum=ffaee3fe7040c96643b3c7f12bf2de8d": {
+   "name": "中视新闻",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://litv.zapi.us.kg/?id=4gtv-4gtv064": {
+   "name": "中视菁采",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://r.jdshipin.com/cCCzW": {
+   "name": "凤凰中文",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv": {
+   "name": "凤凰中文",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://playtv-live.ifeng.com/live/06OLEGEGM4G.m3u8": {
+   "name": "凤凰中文",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://playtv-live.ifeng.com/live/06OLEGEGM4G_tv2.m3u8": {
+   "name": "凤凰中文",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://playtv-live.ifeng.com:80/live/06OLEGEGM4G.m3u8": {
+   "name": "凤凰中文",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://101.35.240.114:88/phenix.php?id=fhzw": {
+   "name": "凤凰中文台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.7.175.154:85/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "凤凰中文高清",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://api.kkitv.itv888.vip:8080/streams/vny1wblsnch/index.m3u8": {
+   "name": "凤凰卫视",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://php.jdshipin.com/TVOD/iptv.php?id=fhzw": {
+   "name": "凤凰卫视台",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": "2026-11-28"
+  },
+  "http://gcksc.v.kcdnvip.com/gc/fhgcdgm_1/index.m3u8#http://gccncc.v.wscdns.com/gc/fhgcdgm_1/index.m3u8#http://gcbsc.v.live.baishancdnx.cn/gc/fhgcdgm_1/index.m3u8#http://gcalic.v.myalicdn.com/gc/fhgcdgm_1/index.m3u8#http://gctxyc.liveplay.myqcloud.com/gc/fhgcdgm_1/index.m3u8": {
+   "name": "凤凰古城东关门",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://gcksc.v.kcdnvip.com/gc/fhgcdnhs_1/index.m3u8#http://gccncc.v.wscdns.com/gc/fhgcdnhs_1/index.m3u8#http://gcbsc.v.live.baishancdnx.cn/gc/fhgcdnhs_1/index.m3u8#http://gcalic.v.myalicdn.com/gc/fhgcdnhs_1/index.m3u8#http://gctxyc.liveplay.myqcloud.com/gc/fhgcdnhs_1/index.m3u8": {
+   "name": "凤凰古城南华山",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://liveplay.rednet.cn/live/fenghuang_tv_cq4jaka.m3u8": {
+   "name": "凤凰时政频道",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.7.175.154:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "凤凰电影",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://api.kkitv.itv888.vip:8080/streams/wzt3qbit80m/index.m3u8": {
+   "name": "凤凰资讯",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv": {
+   "name": "凤凰资讯",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://playtv-live.ifeng.com/live/06OLEEWQKN4_tv1.m3u8": {
+   "name": "凤凰资讯",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://101.35.240.114:88/phenix.php?id=fhzx": {
+   "name": "凤凰资讯台",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://221.7.175.154:85/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0": {
+   "name": "凤凰资讯高清",
+   "mobile": false,
+   "streak": 1,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://diyp-diyp.tk/youtube.php?id=w_Ma8oQLmSM": {
+   "name": "ABC News",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626": {
+   "name": "ABC News Live",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8": {
+   "name": "ABC News Live 1",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8": {
+   "name": "ABC News Live 10",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8": {
+   "name": "ABC News Live 2",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8": {
+   "name": "ABC News Live 3",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8": {
+   "name": "ABC News Live 4",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8": {
+   "name": "ABC News Live 5",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8": {
+   "name": "ABC News Live 6",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8": {
+   "name": "ABC News Live 7",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8": {
+   "name": "ABC News Live 8",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8": {
+   "name": "ABC News Live 9",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://diyp-diyp.tk/youtube.php?id=vOTiJkg1voo": {
+   "name": "ABC News-AU",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8": {
+   "name": "AccuWeather NOW",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8": {
+   "name": "Autentic History",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8": {
+   "name": "Autentic Travel",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8": {
+   "name": "BET Cinema",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8": {
+   "name": "BET Classics Pluto TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8": {
+   "name": "BET Comedy Movies",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8": {
+   "name": "BET Pluto TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-61326275b3c86a00078e4833.m3u8": {
+   "name": "BET Throwbacks",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8": {
+   "name": "BET Visionaries",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8": {
+   "name": "Bloomberg Asia",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://diyp-diyp.tk/youtube.php?id=dp8PhLsUcFE": {
+   "name": "Bloomberg Global Financial News",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://i.mjh.nz/SamsungTVPlus/GBBC900012J9.m3u8": {
+   "name": "Bloomberg Originals",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://bloomberg.com/media-manifest/streams/qt.m3u8": {
+   "name": "Bloomberg Originals",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8": {
+   "name": "Bloomberg Originals SD",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8": {
+   "name": "Bloomberg TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://bloomberg.com/media-manifest/streams/us-event.m3u8": {
+   "name": "Bloomberg TV Live Event",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://bloomberg.com/media-manifest/streams/politics.m3u8": {
+   "name": "Bloomberg TV Politics Live Event",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://23.237.104.106:8080/USA_BOUNCE/index.m3u8": {
+   "name": "Bounce",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8": {
+   "name": "Bounce XL",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://41.205.93.154/BRAVO/index.m3u8": {
+   "name": "Bravo",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8": {
+   "name": "CBS News 24/7",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8": {
+   "name": "CBS News Baltimore",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8": {
+   "name": "CBS News Bay Area",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8": {
+   "name": "CBS News Boston",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8": {
+   "name": "CBS News Chicago",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8": {
+   "name": "CBS News Colorado",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8": {
+   "name": "CBS News Detroit",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8": {
+   "name": "CBS News Los Angeles",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8": {
+   "name": "CBS News Miami",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8": {
+   "name": "CBS News Minnesota",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8": {
+   "name": "CBS News New York",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8": {
+   "name": "CBS News Philly",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8": {
+   "name": "CBS News Pittsburgh",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8": {
+   "name": "CBS News Sacramento",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livecdn.fptplay.net/sdb/cnbc_hls.smil/chunklist_b2500000.m3u8": {
+   "name": "CNBC",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/sam-GBBD8000016N.m3u8": {
+   "name": "CNN",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://tvsen6.aynaott.com/cnn/index.m3u8": {
+   "name": "CNN",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://212.5.144.156:8080/cnn/index.m3u8": {
+   "name": "CNN HD",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8": {
+   "name": "CNN Headlines",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8": {
+   "name": "CNN Originals",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8": {
+   "name": "CNN en Espanol",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8": {
+   "name": "Charge!",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8": {
+   "name": "Comedy Central Animation",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8": {
+   "name": "Comedy Central Pluto TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8": {
+   "name": "Comedy Central en Espanol",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8": {
+   "name": "Crunchyroll",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livecdn.fptplay.net/hda2/discovery_vhls.smil/chunklist_b2500000.m3u8": {
+   "name": "Discovery",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livecdn.fptplay.net/hda2/discovery_vhls.smil/chunklist_b5000000.m3u8": {
+   "name": "Discovery",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://vips-livecdn.fptplay.net/hda2/discovery_vhls.smil/chunklist_b5000000.m3u8": {
+   "name": "Discovery",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livecdn.fptplay.net/hda2/discoveryasia_vhls.smil/chunklist_b2500000.m3u8": {
+   "name": "Discovery Asia",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://vips-livecdn.fptplay.net/hda2/discoveryasia_vhls.smil/chunklist_b5000000.m3u8": {
+   "name": "Discovery Asia",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://livecdn.fptplay.net/hda2/discoveryasia_vhls.smil/chunklist_b5000000.m3u8": {
+   "name": "Discovery Asia",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://125.227.210.55:1004/VideoInput/play.ts": {
+   "name": "Discovery Asia Taiwan",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://212.5.144.156:8080/discovery/index.m3u8": {
+   "name": "Discovery Channel",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://41.205.93.154/ESPNNEWS/index.m3u8": {
+   "name": "Discovery Turbo",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://tvsen7.aynascope.net/espn/index.m3u8": {
+   "name": "ESPN",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8": {
+   "name": "ESPN 2 HD",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://168.228.44.241:9998/play/a0dz/index.m3u8": {
+   "name": "ESPN Deportes HD",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8": {
+   "name": "ESPN HD",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://tvsen6.aynaott.com/foxnews/index.m3u8": {
+   "name": "Fox News Channel",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://103.253.74.210:7070/stream/124/index.m3u8": {
+   "name": "Fox News International",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8": {
+   "name": "Fox News Radio",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8": {
+   "name": "Fox Weather",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8": {
+   "name": "Fox Weather KTVU",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8": {
+   "name": "Fox Weather WFLD",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8": {
+   "name": "Fox Weather WOFL",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709": {
+   "name": "Hallmark Movies & More",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://41.205.93.154/HALLMARK/index.m3u8": {
+   "name": "Hallmark Mystery",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://212.5.144.156:8080/history/index.m3u8": {
+   "name": "History",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8": {
+   "name": "History Hit",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://i.mjh.nz/SamsungTVPlus/USBD300002TU.m3u8": {
+   "name": "ION",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8": {
+   "name": "ION Mystery",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://i.mjh.nz/SamsungTVPlus/USBD300003LK.m3u8": {
+   "name": "ION Plus",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8": {
+   "name": "ION Plus",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8": {
+   "name": "ION TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://212.5.144.156:8080/id/index.m3u8": {
+   "name": "Investigation Discovery",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8": {
+   "name": "Logo Pluto TV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8": {
+   "name": "MLB",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://23.237.104.106:8080/USA_MTV/index.m3u8": {
+   "name": "MTV",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8": {
+   "name": "MTV Biggest Pop",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "https://jmp2.uk/plu-5d3609cd6a6c78d7672f2a81.m3u8": {
+   "name": "MTV Flow Latino",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  },
+  "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8": {
+   "name": "MTV Live",
+   "mobile": false,
+   "streak": 0,
+   "missed": 0,
+   "last_seen": "2026-11-28",
+   "last_ok": null
+  }
+ }
+}
