@@ -1,9 +1,9 @@
 4K超高清,#genre#
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-苏州4K,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8#https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8#https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
-欢笑剧场4K,http://demo.medrun.cn:4022/rtp/233.18.204.115:5140#http://demo.medrun.cn:4022/rtp/233.18.204.50:5140#http://cloud.sunrisecom.cn:8888/rtp/233.18.204.50:5140
+苏州4K,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8#https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8#https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
+欢笑剧场4K,http://demo.medrun.cn:4022/rtp/233.18.204.115:5140#http://demo.medrun.cn:4022/rtp/233.18.204.50:5140#http://demo.medrun.cn:4022/rtp/233.18.204.115:5140#http://demo.medrun.cn:4022/rtp/233.18.204.50:5140#http://cloud.sunrisecom.cn:8888/rtp/233.18.204.50:5140
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
 央视,#genre#
 CCTV1,http://home.szjim.top:4000/rtp/239.77.1.17:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.86:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.129:5146
@@ -229,16 +229,16 @@ CCV13,http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/rtp/233.50.201.24
 道县综合高清,http://220.169.100.41:10087/rtp/239.76.255.28:9000
 NXTV高清,http://220.169.100.41:10087/rtp/239.76.255.57:9000
 港澳台,#genre#
-凤凰中文,http://220.169.100.41:10087/rtp/239.76.253.134:9000#http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
+凤凰中文,http://220.169.100.41:10087/rtp/239.76.253.134:9000#http://220.169.100.41:10087/rtp/239.76.253.134:9000#http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv#https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 港台电视32,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
 港台电视31,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 NBC News NOW (1080p),https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003#https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 NBC Sports NOW (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-翡翠台,http://61.145.188.90:50055/rtp/239.77.1.107:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.107:5146#http://121.10.7.16:4000/rtp/239.77.1.107:5146
-明珠台,http://61.145.188.90:50055/rtp/239.77.1.189:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.189:5146#http://home.szjim.top:4000/rtp/239.77.1.189:5146
-明珠,http://nas.dous.cc:4023/rtp/233.50.201.174:5140#http://www.nlmxy.top:4000/rtp/233.50.201.174:5140#http://tony.f3322.net:4023/rtp/233.50.201.174:5140
+翡翠台,http://61.145.188.90:50055/rtp/239.77.1.107:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.107:5146#http://61.145.188.90:50055/rtp/239.77.1.107:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.107:5146#http://121.10.7.16:4000/rtp/239.77.1.107:5146
+明珠台,http://61.145.188.90:50055/rtp/239.77.1.189:5146#http://61.145.188.90:50055/rtp/239.77.1.189:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.189:5146#http://home.szjim.top:4000/rtp/239.77.1.189:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.189:5146
+明珠,http://nas.dous.cc:4023/rtp/233.50.201.174:5140#http://nas.dous.cc:4023/rtp/233.50.201.174:5140#http://www.nlmxy.top:4000/rtp/233.50.201.174:5140#http://tony.f3322.net:4023/rtp/233.50.201.174:5140#http://www.nlmxy.top:4000/rtp/233.50.201.174:5140
 凤凰资讯高清,http://220.169.100.41:10087/rtp/239.76.253.135:9000
 美国,#genre#
 ABC News Live,https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
