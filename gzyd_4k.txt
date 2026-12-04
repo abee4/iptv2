@@ -50,7 +50,7 @@ BRTV北京卫视,http://demo.medrun.cn:4022/rtp/233.18.204.87:5140#http://home.c
 山西卫视,http://893224162.synology.me:8188/rtp/239.94.0.93:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.93:5140#http://yulang132.cn:58888/rtp/239.94.0.93:5140#http://xmzj.f3322.net:8188/rtp/239.94.0.93:5140
 陕西卫视,http://893224162.synology.me:8188/rtp/239.94.0.92:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.92:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.92:5140#http://xmzj.f3322.net:8188/rtp/239.94.0.92:5140
 甘肃卫视,http://demo.medrun.cn:4022/rtp/233.18.204.110:5140#http://893224162.synology.me:8188/rtp/239.94.0.99:5140#http://home.chyyun.com:33988/rtp/233.18.204.110:5140#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.189:5146
-青海卫视,http://demo.lbs.eeue.net:8888/rtp/239.253.43.125:5146#http://demo.medrun.cn:4022/rtp/233.18.204.112:5140#http://wap.4pu.com:9988/rtp/239.253.43.125:5146#http://home.chyyun.com:33988/rtp/233.18.204.112:5140
+青海卫视,http://demo.lbs.eeue.net:8888/rtp/239.253.43.125:5146#http://demo.medrun.cn:4022/rtp/233.18.204.112:5140#http://home.chyyun.com:33988/rtp/233.18.204.112:5140#http://klh950.3322.org:4000/rtp/239.120.1.249:9444
 新疆卫视,http://t.zjhuct.icu:8888/rtp/233.50.202.46:5140#http://tony.f3322.net:4023/rtp/233.50.202.46:5140#http://xnnas.com:4023/rtp/233.50.202.46:5140#http://893224162.synology.me:8188/rtp/239.94.0.98:5140
 云南卫视,http://61.145.188.90:50055/rtp/239.253.43.100:5146#http://demo.lbs.eeue.net:8888/rtp/239.253.43.100:5146#http://demo.medrun.cn:4022/rtp/233.18.204.106:5140#http://demo.lbs.eeue.net:8888/rtp/239.253.43.37:5146
 贵州卫视,http://demo.lbs.eeue.net:8888/rtp/239.77.0.230:5146#http://demo.medrun.cn:4022/rtp/233.18.204.101:5140#http://home.chyyun.com:33988/rtp/233.18.204.101:5140#http://800128.xyz:62888/rtp/233.18.204.101:5140
