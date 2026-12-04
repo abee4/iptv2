@@ -277,7 +277,7 @@ CBA 青岛崂山啤酒VS广州智都集团 赛场原声 19:25「待确认·连�
 英超 曼联VS考文垂 智能解说 22:55,http://115.62.15.16:3000/970050525
 英超 利兹联VS伊普斯维奇 刘焕 22:45,http://115.62.15.16:3000/970011153
 英超 利兹联VS伊普斯维奇 英文原声 22:45「待确认·连不上」,http://115.62.15.16:3000/970011171
-英超 阿斯顿维拉VS水晶宫 黄航 22:45「待确认·慢」,http://115.62.15.16:3000/970009933
+英超 阿斯顿维拉VS水晶宫 黄航 22:45,http://115.62.15.16:3000/970009933
 英超 阿斯顿维拉VS水晶宫 英文原声 22:45「待确认·连不上」,http://115.62.15.16:3000/970009970
 英超 伯恩茅斯VS赫尔城 郭灿亮 22:45,http://115.62.15.16:3000/970010306
 英超 伯恩茅斯VS赫尔城 英文原声 22:45「待确认·连不上」,http://115.62.15.16:3000/970010336
@@ -293,7 +293,7 @@ CCTV-3「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1002_1.m3u8?key
 CCTV-4「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-7「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-7「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-8「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-9「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-10「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -304,7 +304,7 @@ CCTV-14「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1024_1.m3u8?ke
 CCTV-15「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 河南都市频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
-河南民生频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+河南民生频道「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 河南法制频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 河南电视剧频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 河南新闻频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -323,18 +323,18 @@ CCTV-15「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1025_1.m3u8?ke
 陕西卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 广西卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 云南卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-四川卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+四川卫视「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 江西卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
+山西卫视「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 新疆卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-黑龙江卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-金鹰卡通「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-北京卡通「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+黑龙江卫视「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
+金鹰卡通「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+北京卡通「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 河南郑州酒店 河南电信,#genre#
 CCTV1-综合「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2-财经「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -355,7 +355,7 @@ CCTV15-音乐「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0015_1.m
 北京卫视「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-辽宁卫视「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+辽宁卫视,http://1.192.243.148:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 江西卫视「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳卫视「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 广西卫视「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -385,42 +385,42 @@ CCTV15-音乐「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0015_1.m
 河北卫视「待确认·慢」,https://event.pull.hebtv.com/live/live101.m3u8
 央视,#genre#
 CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-CCTV-9,http://74.91.26.218:82/live/cctv9hd.m3u8
-CCTV-1,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
-CCTV-1,http://74.91.26.218:82/live/cctv1hd.m3u8
-CCTV-5+,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-12,http://74.91.26.218:82/live/cctv12hd.m3u8
-CCTV-4 Europe,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-CCTV-10 (576i),https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-CCTV-1,http://204.12.221.218:8181/3m1080p/cctv1.m3u8
-CCTV-2,http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-CCTV-2,http://107.150.60.122/live/cctv2hd.m3u8
-CCTV-3,http://107.150.60.122/live/cctv3hd.m3u8
-CCTV-3,http://74.91.26.218:82/live/cctv3hd.m3u8
-CCTV-4,http://74.91.26.218:82/live/cctv4hd.m3u8
-CCTV-2,http://192.151.150.154/live/cctv2hd.m3u8
-CCTV-4,http://107.150.60.122/live/cctv4hd.m3u8
-CCTV-4,http://173.208.212.130:8181/1080p/cctv4.m3u8
-CCTV-5,http://107.150.60.122/live/cctv5hd.m3u8
-CCTV-3,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
-CCTV-6,http://74.91.26.218:82/live/cctv6hd.m3u8
-CCTV-7,http://74.91.26.218:82/live/cctv7hd.m3u8
-CCTV-7,http://107.150.60.122/live/cctv7hd.m3u8
-CCTV-8,http://74.91.26.218:82/live/cctv8hd.m3u8
-CCTV-9,http://107.150.60.122/live/cctv9hd.m3u8
-CCTV-9,http://192.151.150.154/live/cctv9hd.m3u8
-CCTV-6,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-CCTV-7,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
-CCTV-8,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
-CCTV-5,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-CCTV-5+,http://120.76.248.139/live/bfgd/4200000246.m3u8
-CCTV-10,http://74.91.26.218:82/live/cctv10hd.m3u8
-CCTV-11,http://74.91.26.218:82/live/cctv11hd.m3u8
-CCTV-11,http://198.204.228.26/live/cctv11hd.m3u8
-CCTV-13,http://120.76.248.139/live/bfgd/4200000067.m3u8
-CCTV-5+,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
-CCTV-10,http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
-CCTV-11,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+CCTV-9「待确认·慢」,http://74.91.26.218:82/live/cctv9hd.m3u8
+CCTV-1「待确认·连不上」,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+CCTV-1「待确认·连不上」,http://74.91.26.218:82/live/cctv1hd.m3u8
+CCTV-5+「待确认·连不上」,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-12「待确认·连不上」,http://74.91.26.218:82/live/cctv12hd.m3u8
+CCTV-4 Europe「待确认·慢」,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+CCTV-10 (576i)「待确认·慢」,https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
+CCTV-1「待确认·连不上」,http://204.12.221.218:8181/3m1080p/cctv1.m3u8
+CCTV-2「待确认·连不上」,http://204.12.221.218:8181/3m1080p/cctv2.m3u8
+CCTV-2「待确认·连不上」,http://107.150.60.122/live/cctv2hd.m3u8
+CCTV-3「待确认·连不上」,http://107.150.60.122/live/cctv3hd.m3u8
+CCTV-3「待确认·连不上」,http://74.91.26.218:82/live/cctv3hd.m3u8
+CCTV-4「待确认·连不上」,http://74.91.26.218:82/live/cctv4hd.m3u8
+CCTV-2「待确认·连不上」,http://192.151.150.154/live/cctv2hd.m3u8
+CCTV-4「待确认·连不上」,http://107.150.60.122/live/cctv4hd.m3u8
+CCTV-4「待确认·连不上」,http://173.208.212.130:8181/1080p/cctv4.m3u8
+CCTV-5「待确认·连不上」,http://107.150.60.122/live/cctv5hd.m3u8
+CCTV-3「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+CCTV-6「待确认·连不上」,http://74.91.26.218:82/live/cctv6hd.m3u8
+CCTV-7「待确认·连不上」,http://74.91.26.218:82/live/cctv7hd.m3u8
+CCTV-7「待确认·连不上」,http://107.150.60.122/live/cctv7hd.m3u8
+CCTV-8「待确认·连不上」,http://74.91.26.218:82/live/cctv8hd.m3u8
+CCTV-9「待确认·连不上」,http://107.150.60.122/live/cctv9hd.m3u8
+CCTV-9「待确认·连不上」,http://192.151.150.154/live/cctv9hd.m3u8
+CCTV-6「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+CCTV-7「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
+CCTV-8「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+CCTV-5「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+CCTV-5+「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000246.m3u8
+CCTV-10「待确认·连不上」,http://74.91.26.218:82/live/cctv10hd.m3u8
+CCTV-11「待确认·连不上」,http://74.91.26.218:82/live/cctv11hd.m3u8
+CCTV-11「待确认·连不上」,http://198.204.228.26/live/cctv11hd.m3u8
+CCTV-13「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000067.m3u8
+CCTV-5+「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+CCTV-10「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
+CCTV-11「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 省台卫视,#genre#
 东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
@@ -428,11 +428,11 @@ CCTV-11,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 吉林卫视,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-江西卫视,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+江西卫视「待确认·慢」,http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+山西卫视「待确认·慢」,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 西藏卫视,http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视,http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
+山西卫视「待确认·慢」,http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
 延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
@@ -440,30 +440,30 @@ CCTV-11,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
 延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
 河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
+人间卫视「待确认·慢」,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 海峡卫视,http://r.jdshipin.com/WtYt3
 湖南卫视,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 青海卫视,https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
 海峡卫视,http://8.138.7.223/tv/hxws.m3u8
-人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+人间卫视「待确认·连不上」,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
-海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
-农林卫视,http://120.76.248.139/live/bfgd/4200000122.m3u8
-北京卫视,http://120.76.248.139/live/bfgd/4200000083.m3u8
-东南卫视,http://120.76.248.139/live/bfgd/4200000483.m3u8
-甘肃卫视,http://120.76.248.139/live/bfgd/4200000119.m3u8
-广东卫视,http://120.76.248.139/live/bfgd/4200000092.m3u8
-广西卫视,http://120.76.248.139/live/bfgd/4200000116.m3u8
-湖北卫视,http://120.76.248.139/live/bfgd/4200000102.m3u8
-山东卫视,http://120.76.248.139/live/bfgd/4200000099.m3u8
-深圳卫视,http://120.76.248.139/live/bfgd/4200000100.m3u8
-青海卫视,http://120.76.248.139/live/bfgd/4200000111.m3u8
-西藏卫视,http://120.76.248.139/live/bfgd/4200000121.m3u8
-云南卫视,http://120.76.248.139/live/bfgd/4200000482.m3u8
-内蒙古卫视,http://120.76.248.139/live/bfgd/4200000110.m3u8
-黑龙江卫视,http://120.76.248.139/live/bfgd/4200000095.m3u8
+海南卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000473.m3u8
+农林卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000122.m3u8
+北京卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000083.m3u8
+东南卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000483.m3u8
+甘肃卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000119.m3u8
+广东卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000092.m3u8
+广西卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000116.m3u8
+湖北卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000102.m3u8
+山东卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000099.m3u8
+深圳卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000100.m3u8
+青海卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000111.m3u8
+西藏卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000121.m3u8
+云南卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000482.m3u8
+内蒙古卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000110.m3u8
+黑龙江卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000095.m3u8
 广州·广东本地,#genre#
 广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 广州综合,http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
@@ -472,210 +472,210 @@ CCTV-11,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
 广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
 南国都市,http://r.jdshipin.com/nWaZO
-广东珠江,http://r.jdshipin.com/sE5vO
-广东体育,http://r.jdshipin.com/LiYdg
+广东珠江「待确认·慢」,http://r.jdshipin.com/sE5vO
+广东体育「待确认·慢」,http://r.jdshipin.com/LiYdg
 番禺综合,http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
-广东珠江,http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
-广东珠江,http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
-广东体育,http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
+广东珠江「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
+广东珠江「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
+广东体育「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 港澳台,#genre#
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
-TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
-TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-港台电视32,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
-港台电视31,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
-The Now Network (480p) [Not 24/7],https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8
-NowMedia Television Spanish (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
-特种兵之火凤凰,https://live.metshop.top/huya/29982636
+台视新闻「待确认·连不上」,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+东森超视「待确认·连不上」,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+凤凰香港「待确认·慢」,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
+TVBS亚洲「待确认·连不上」,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+TVBS亚洲「待确认·连不上」,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+港台电视32「待确认·慢」,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
+港台电视31「待确认·慢」,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
+The Now Network (480p) [Not 24/7]「待确认·连不上」,https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8
+NowMedia Television Spanish (1080p)「待确认·连不上」,https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
+特种兵之火凤凰「待确认·连不上」,https://live.metshop.top/huya/29982636
 美国,#genre#
 AMC音乐「待确认·连不上」,https://AMChls.wns.live/hls/stream.m3u8
 CNN (720p)「待确认·连不上」,https://tvsen6.aynaott.com/cnn/index.m3u8
-OWN (720p)「待确认·慢」,http://23.237.104.106:8080/USA_OWN/index.m3u8
-MTV (1080p)「待确认·慢」,http://23.237.104.106:8080/USA_MTV/index.m3u8
-IFC (1080p)「待确认·慢」,http://23.237.104.106:8080/USA_IFC/index.m3u8
-Bravo (720p)「待确认·慢」,http://41.205.93.154/BRAVO/index.m3u8
+OWN (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_OWN/index.m3u8
+MTV (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_MTV/index.m3u8
+IFC (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_IFC/index.m3u8
+Bravo (720p)「待确认·连不上」,http://41.205.93.154/BRAVO/index.m3u8
 ABC News Live,https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
 NBA TV (720p)「待确认·慢」,http://23.237.104.106:8080/USA_NBA/index.m3u8
-Bloomberg Asia「待确认·慢」,https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
+Bloomberg Asia「待确认·连不上」,https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
 ESPN HD (720p)「待确认·慢」,http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 PBS Kids (720p)「待确认·连不上」,https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 ESPN 2 HD (720p)「待确认·慢」,http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-MTV Live (1080p)「待确认·慢」,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
-CNN International「待确认·慢」,http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
-Starz West (720p)「待确认·慢」,http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+MTV Live (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+CNN International「待确认·连不上」,http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
+Starz West (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 Fox Weather (720p)「待确认·慢」,https://247wlive.foxweather.com/stream/index.m3u8
 NBC LX Home (720p),https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
 NFL Network (576p)「待确认·连不上」,https://tvsen6.aynaott.com/nfl/index.m3u8
-Cinemax West (720p)「待确认·慢」,http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
-Bloomberg TV (720p),https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
-Fox Sports 1 (720p),http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+Cinemax West (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+Bloomberg TV (720p)「待确认·连不上」,https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
+Fox Sports 1 (720p)「待确认·慢」,http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 NBC LX Home (1080p),https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 History Asia (720p),https://freem3u.xyz/api/live/play.m3u8?vid=9856
-TNT Novelas (1080p),http://190.93.224.42/TNT-NOVELAS/index.m3u8
-Food Network (720p),http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
-Fox Weather (1080p),https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
-Animal Planet (720p),http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-Cinemax Hits (1080p),http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-Bloomberg TV (1080p),http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+TNT Novelas (1080p)「待确认·连不上」,http://190.93.224.42/TNT-NOVELAS/index.m3u8
+Food Network (720p)「待确认·慢」,http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+Fox Weather (1080p)「待确认·慢」,https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
+Animal Planet (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+Cinemax Hits (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+Bloomberg TV (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 NBC News NOW (1080p),https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 NBC News NOW (1080p),https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
-Starz Comedy (1080p),http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+Starz Comedy (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 Fox News Radio (720p),https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
-CNN en Espanol (1080p),https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
-Discovery Turbo (720p),http://41.205.93.154/ESPNNEWS/index.m3u8
-CNN en Espanol (1080p),https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
+CNN en Espanol (1080p)「待确认·慢」,https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
+Discovery Turbo (720p)「待确认·连不上」,http://41.205.93.154/ESPNNEWS/index.m3u8
+CNN en Espanol (1080p)「待确认·连不上」,https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 NBC Sports NOW (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-PBS Kids Hawaii (720p),https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+PBS Kids Hawaii (720p)「待确认·慢」,https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
 ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 ABC News Live 1 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
 ABC News Live 6 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
-Cartoon Cartoons (720p),https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
-Telemundo Internacional,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
+Cartoon Cartoons (720p)「待确认·连不上」,https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+Telemundo Internacional「待确认·慢」,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
 ABC News Live 7 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
-Discovery Family (720p),https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
-ABC News Live 3 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+Discovery Family (720p)「待确认·连不上」,https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
+ABC News Live 3 (1080p)「待确认·慢」,https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
 ABC News Live 4 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
 ABC News Live 5 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
 ABC News Live 2 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
 ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
-Cinemax Classics (1080p),http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
-CNN International (576p),https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
-FX Latin America (1080p),http://190.93.224.42/FX/index.m3u8
-FX Latin America (1080p),http://168.196.127.137:6001/play/a05u/index.m3u8
-Fox News Channel (1080p),https://tvsen6.aynaott.com/foxnews/index.m3u8
-A&E Latin America (1080p),http://190.93.224.42/AYE/index.m3u8
+Cinemax Classics (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+CNN International (576p)「待确认·连不上」,https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
+FX Latin America (1080p)「待确认·连不上」,http://190.93.224.42/FX/index.m3u8
+FX Latin America (1080p)「待确认·连不上」,http://168.196.127.137:6001/play/a05u/index.m3u8
+Fox News Channel (1080p)「待确认·连不上」,https://tvsen6.aynaott.com/foxnews/index.m3u8
+A&E Latin America (1080p)「待确认·连不上」,http://190.93.224.42/AYE/index.m3u8
 CNN International (1080p),https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-HGTV Latin America (720p),https://streaming.onnethn.com/HGTV/index.m3u8
-HBO Latin America (1080p),https://streaming.onnethn.com/HBO/playlist.m3u8
-Paramount Network (1080p),http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-TNT Latin America (1080p),http://45.171.64.30:6060/play/a03i/index.m3u8
-AMC Latin America (1080p),http://138.121.15.230:9002/AMC/index.m3u8
-CND Film Discovery Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
-Fox Business Network (480p),https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
-History Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
-Showtime Family Zone (720p),http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-Starz Kids & Family (1080p),http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+HGTV Latin America (720p)「待确认·连不上」,https://streaming.onnethn.com/HGTV/index.m3u8
+HBO Latin America (1080p)「待确认·连不上」,https://streaming.onnethn.com/HBO/playlist.m3u8
+Paramount Network (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+TNT Latin America (1080p)「待确认·连不上」,http://45.171.64.30:6060/play/a03i/index.m3u8
+AMC Latin America (1080p)「待确认·连不上」,http://138.121.15.230:9002/AMC/index.m3u8
+CND Film Discovery Channel「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+Fox Business Network (480p)「待确认·慢」,https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+History Latin America South「待确认·慢」,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+Showtime Family Zone (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+Starz Kids & Family (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 The Weather Channel (1080p),https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
-Fox Business Network (576p),https://tvsen6.aynaott.com/foxbusiness/index.m3u8
-Crime + Investigation (720p),http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
-TVS Hollywood History (582p),https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
-Cinemax Latin America (720p),https://streaming.onnethn.com/CINEMAX/playlist.m3u8
-History Latin America (1080p),http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
-History Latin America (1080p),http://190.93.224.42/HISTORY/index.m3u8
-Hallmark Movies & More (1080p),https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-Lifetime Latin America (1080p),http://138.121.15.230:9002/LIFETIME/index.m3u8
-History 2 Latin America (1080p),http://190.93.224.42/HISTORY-2/index.m3u8
-History 2 Latin America (1080p),http://138.121.15.230:9002/HISTORY-2/index.m3u8
+Fox Business Network (576p)「待确认·连不上」,https://tvsen6.aynaott.com/foxbusiness/index.m3u8
+Crime + Investigation (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+TVS Hollywood History (582p)「待确认·连不上」,https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+Cinemax Latin America (720p)「待确认·连不上」,https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+History Latin America (1080p)「待确认·慢」,http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
+History Latin America (1080p)「待确认·连不上」,http://190.93.224.42/HISTORY/index.m3u8
+Hallmark Movies & More (1080p)「待确认·慢」,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+Lifetime Latin America (1080p)「待确认·连不上」,http://138.121.15.230:9002/LIFETIME/index.m3u8
+History 2 Latin America (1080p)「待确认·连不上」,http://190.93.224.42/HISTORY-2/index.m3u8
+History 2 Latin America (1080p)「待确认·连不上」,http://138.121.15.230:9002/HISTORY-2/index.m3u8
 NBC 5 Chicago Live News (1080p),https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
 贵州遵义酒店 贵州电信,#genre#
-CCTV1-综合,http://106.32.132.115:9999/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV2-财经,http://106.32.132.115:9999/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3-综艺,http://106.32.132.115:9999/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV4-国际,http://106.32.132.115:9999/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV5-体育,http://106.32.132.115:9999/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV6-电影,http://106.32.132.115:9999/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV7-军农,http://106.32.132.115:9999/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV8-电视剧,http://106.32.132.115:9999/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV9-纪录,http://106.32.132.115:9999/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV10-科教,http://106.32.132.115:9999/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV11-戏曲,http://106.32.132.115:9999/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV12-社会与法,http://106.32.132.115:9999/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV13-新闻,http://106.32.132.115:9999/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV14-少儿,http://106.32.132.115:9999/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV15-音乐,http://106.32.132.115:9999/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV5+,http://106.32.132.115:9999/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-1,http://106.32.132.115:9999/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-2,http://106.32.132.115:9999/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-4,http://106.32.132.115:9999/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-5,http://106.32.132.115:9999/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0
-贵阳-1,http://106.32.132.115:9999/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
-湖南卫视,http://106.32.132.115:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
-浙江卫视,http://106.32.132.115:9999/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
-北京卫视,http://106.32.132.115:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
-江苏卫视,http://106.32.132.115:9999/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
-东方卫视,http://106.32.132.115:9999/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
-湖北卫视,http://106.32.132.115:9999/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
-山东卫视,http://106.32.132.115:9999/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-安徽卫视,http://106.32.132.115:9999/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
-辽宁卫视,http://106.32.132.115:9999/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
-广东卫视,http://106.32.132.115:9999/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
-重庆卫视,http://106.32.132.115:9999/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-黑龙江卫视,http://106.32.132.115:9999/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
-云南卫视,http://106.32.132.115:9999/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
-吉林卫视,http://106.32.132.115:9999/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-甘肃卫视,http://106.32.132.115:9999/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
-天津卫视,http://106.32.132.115:9999/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
-河南卫视,http://106.32.132.115:9999/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
-江西卫视,http://106.32.132.115:9999/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-广西卫视,http://106.32.132.115:9999/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
-四川卫视,http://106.32.132.115:9999/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
-金鹰卡通,http://106.32.132.115:9999/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
-嘉佳卡通,http://106.32.132.115:9999/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV1-综合「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV2-财经「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV3-综艺「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4-国际「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5-体育「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV6-电影「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV7-军农「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV8-电视剧「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9-纪录「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV10-科教「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV11-戏曲「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV12-社会与法「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV13-新闻「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV14-少儿「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV15-音乐「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV5+「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
+贵州卫视-1「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
+贵州卫视-2「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
+贵州卫视-4「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
+贵州卫视-5「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0
+贵阳-1「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
+湖南卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
+浙江卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
+北京卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
+江苏卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
+东方卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
+湖北卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+山东卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+安徽卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+辽宁卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
+广东卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
+重庆卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
+黑龙江卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
+云南卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+吉林卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+甘肃卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
+天津卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+河南卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
+江西卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
+广西卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
+四川卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
+金鹰卡通「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
+嘉佳卡通「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
 湖北十堰酒店 湖北电信,#genre#
-CCTV1-综合,http://171.43.64.66:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV2-财经,http://171.43.64.66:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3-综艺,http://171.43.64.66:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV4-国际,http://171.43.64.66:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV5-体育,http://171.43.64.66:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV6-电影,http://171.43.64.66:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV7-军农,http://171.43.64.66:85/tsfile/live/faacts/0007_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV8-电视剧,http://171.43.64.66:85/tsfile/live/faacts/0008_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV9-纪录,http://171.43.64.66:85/tsfile/live/faacts/0009_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV10-科教,http://171.43.64.66:85/tsfile/live/faacts/0010_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV11-戏曲,http://171.43.64.66:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV12-社会与法,http://171.43.64.66:85/tsfile/live/faacts/0012_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13-新闻,http://171.43.64.66:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV14-少儿,http://171.43.64.66:85/tsfile/live/faacts/0014_2.m3u8?key=txiptv&playlive=1&authid=0
-十堰新闻,http://171.43.64.66:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV15-音乐,http://171.43.64.66:85/tsfile/live/faacts/0015_2.m3u8?key=txiptv&playlive=1&authid=0
-十堰经济旅游,http://171.43.64.66:85/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-中央教育,http://171.43.64.66:85/tsfile/live/faacts/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北公共新闻,http://171.43.64.66:85/tsfile/live/faacts/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北卫视,http://171.43.64.66:85/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-云南卫视,http://171.43.64.66:85/tsfile/live/faacts/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北垄上,http://171.43.64.66:85/tsfile/live/faacts/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北影视,http://171.43.64.66:85/tsfile/live/faacts/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-嘉佳卡通,http://171.43.64.66:85/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北电视台,http://171.43.64.66:85/tsfile/live/faacts/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北经视,http://171.43.64.66:85/tsfile/live/faacts/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-浙江卫视,http://171.43.64.66:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-湖南卫视,http://171.43.64.66:85/tsfile/live/faacts/0128_2.m3u8?key=txiptv&playlive=1&authid=0
-广东卫视,http://171.43.64.66:85/tsfile/live/faacts/0125_2.m3u8?key=txiptv&playlive=1&authid=0
-江苏卫视,http://171.43.64.66:85/tsfile/live/faacts/0127_2.m3u8?key=txiptv&playlive=1&authid=0
-山东卫视,http://171.43.64.66:85/tsfile/live/faacts/0131_2.m3u8?key=txiptv&playlive=1&authid=0
-安徽卫视,http://171.43.64.66:85/tsfile/live/faacts/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-甘肃卫视,http://171.43.64.66:85/tsfile/live/faacts/0141_1.m3u8?key=txiptv&playlive=1&authid=0
-重庆卫视,http://171.43.64.66:85/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-上海卫视,http://171.43.64.66:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV1-综合「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV2-财经「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV3-综艺「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4-国际「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5-体育「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV6-电影「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV7-军农「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0007_2.m3u8?key=txiptv&playlive=1&authid=0
+CCTV8-电视剧「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0008_2.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9-纪录「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0009_2.m3u8?key=txiptv&playlive=1&authid=0
+CCTV10-科教「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0010_2.m3u8?key=txiptv&playlive=1&authid=0
+CCTV11-戏曲「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV12-社会与法「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0012_2.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13-新闻「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV14-少儿「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0014_2.m3u8?key=txiptv&playlive=1&authid=0
+十堰新闻「待确认·连不上」,http://171.43.64.66:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV15-音乐「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0015_2.m3u8?key=txiptv&playlive=1&authid=0
+十堰经济旅游「待确认·连不上」,http://171.43.64.66:85/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+中央教育「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北公共新闻「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+云南卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北垄上「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北影视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+嘉佳卡通「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北电视台「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+湖北经视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+浙江卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0128_2.m3u8?key=txiptv&playlive=1&authid=0
+广东卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0125_2.m3u8?key=txiptv&playlive=1&authid=0
+江苏卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0127_2.m3u8?key=txiptv&playlive=1&authid=0
+山东卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0131_2.m3u8?key=txiptv&playlive=1&authid=0
+安徽卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+甘肃卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0141_1.m3u8?key=txiptv&playlive=1&authid=0
+重庆卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+上海卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江舟山酒店 浙江联通,#genre#
 CCTV1-综合,http://101.66.198.121:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV2-财经,http://101.66.198.121:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV3-综艺,http://101.66.198.121:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV4-国际,http://101.66.198.121:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4-国际「待确认·连不上」,http://101.66.198.121:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5-体育,http://101.66.198.121:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV6-电影,http://101.66.198.121:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV7-军农,http://101.66.198.121:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV8-电视剧,http://101.66.198.121:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV9-纪录,http://101.66.198.121:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV10-科教,http://101.66.198.121:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV11-戏曲,http://101.66.198.121:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV12-社会与法,http://101.66.198.121:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV13-新闻,http://101.66.198.121:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV14-少儿,http://101.66.198.121:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV15-音乐,http://101.66.198.121:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-北京卫视,http://101.66.198.121:85/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
-江苏卫视,http://101.66.198.121:85/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV10-科教「待确认·慢」,http://101.66.198.121:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV11-戏曲「待确认·慢」,http://101.66.198.121:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV12-社会与法「待确认·慢」,http://101.66.198.121:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV13-新闻「待确认·慢」,http://101.66.198.121:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV14-少儿「待确认·慢」,http://101.66.198.121:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV15-音乐「待确认·慢」,http://101.66.198.121:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+北京卫视「待确认·慢」,http://101.66.198.121:85/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
+江苏卫视「待确认·慢」,http://101.66.198.121:85/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
 东方卫视,http://101.66.198.121:85/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
-湖南卫视,http://101.66.198.121:85/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
-安徽卫视,http://101.66.198.121:85/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
-重庆卫视,http://101.66.198.121:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-广东卫视,http://101.66.198.121:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
+湖南卫视「待确认·慢」,http://101.66.198.121:85/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
+安徽卫视「待确认·慢」,http://101.66.198.121:85/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+重庆卫视「待确认·慢」,http://101.66.198.121:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
+广东卫视「待确认·慢」,http://101.66.198.121:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
 四川卫视,http://101.66.198.121:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 江西卫视,http://101.66.198.121:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
 贵州卫视,http://101.66.198.121:85/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -692,7 +692,7 @@ CCTV15-音乐,http://101.66.198.121:85/tsfile/live/0015_1.m3u8?key=txiptv&playli
 云南卫视,http://101.66.198.121:85/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 河北卫视,http://101.66.198.121:85/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
 金鹰卡通,http://101.66.198.121:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
-宁夏卫视,http://101.66.198.121:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
+宁夏卫视「待确认·连不上」,http://101.66.198.121:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
 浙江卫视,http://101.66.198.121:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
 浙江新闻,http://101.66.198.121:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
 杭州影视,http://101.66.198.121:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -711,7 +711,7 @@ CGTN,http://113.232.28.153:1234/609017205
 兵团卫视,http://113.232.28.153:1234/956923145
 三沙卫视,http://113.232.28.153:1234/961023778
 上视新闻综合,http://113.232.28.153:1234/651632657
-上视东方影视,http://113.232.28.153:1234/617290047
+上视东方影视「待确认·连不上」,http://113.232.28.153:1234/617290047
 上海第一财经,http://113.232.28.153:1234/608780988
 南京新闻综合频道,http://113.232.28.153:1234/838109047
 南京教科频道,http://113.232.28.153:1234/838153729
@@ -760,8 +760,8 @@ CGTN,http://113.232.28.153:1234/609017205
 经典香港电影,http://113.232.28.153:1234/625703337
 新片放映厅,http://113.232.28.153:1234/619495952
 CHC影迷电影,http://113.232.28.153:1234/952383261
-CHC动作电影,http://113.232.28.153:1234/644368714
-CHC家庭影院,http://113.232.28.153:1234/644368373
+CHC动作电影「待确认·连不上」,http://113.232.28.153:1234/644368714
+CHC家庭影院「待确认·连不上」,http://113.232.28.153:1234/644368373
 和美乡途轮播台,http://113.232.28.153:1234/713591450
 南方影视,http://113.232.28.153:1234/614961829
 CETV1,http://113.232.28.153:1234/923287154
@@ -787,19 +787,19 @@ CETV4,http://113.232.28.153:1234/923287339
 环球旅游,http://113.232.28.153:1234/958475356
 梨园频道,http://113.232.28.153:1234/961930369
 BWF 羽毛球经典回顾-刘圣书/谭宁赛季精选 羽毛球经典回顾-刘圣书/谭宁赛季精选 18:00,http://113.232.28.153:1234/969818529
-国际乒联混合团体世界杯 第六日热身区 热身区 09:00,http://113.232.28.153:1234/969876659
+国际乒联混合团体世界杯 第六日热身区 热身区 09:00「待确认·连不上」,http://113.232.28.153:1234/969876659
 滑冰系列赛 短道世巡赛北京站 解说 09:00,http://113.232.28.153:1234/969973797
 游泳世锦赛 男女混合4X50米自由泳接力预赛等 2026年世界泳联短池游泳锦标赛-男女混合4X50米自由泳接力预赛等 10:00,http://113.232.28.153:1234/970026069
 永劫无间世界冠军赛 小组赛三排败者组第一轮 清流播出 16:00,http://113.232.28.153:1234/969665876
 CBDL 天津83-99北京 赛场原声 16:50,http://113.232.28.153:1234/970022613
 UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00,http://113.232.28.153:1234/969788373
-国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 1号桌 17:30,http://113.232.28.153:1234/969802998
-国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 混采区 10:20,http://113.232.28.153:1234/969801996
-国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 2号桌 17:30,http://113.232.28.153:1234/969803125
+国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 1号桌 17:30「待确认·连不上」,http://113.232.28.153:1234/969802998
+国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 混采区 10:20「待确认·连不上」,http://113.232.28.153:1234/969801996
+国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 2号桌 17:30「待确认·连不上」,http://113.232.28.153:1234/969803125
 国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 张靖松 19:00,http://113.232.28.153:1234/969882674
 国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 侯英超 19:00,http://113.232.28.153:1234/969882735
 BWF 经典回顾-全英站四强赛王祉怡亮相 伪直播 18:00,http://113.232.28.153:1234/969921953
-NBA经典赛事 NBA精彩重播：奇才vs热火 李天宇 于德豪 王羽希 18:00,http://113.232.28.153:1234/969926525
+NBA经典赛事 NBA精彩重播：奇才vs热火 李天宇 于德豪 王羽希 18:00「待确认·连不上」,http://113.232.28.153:1234/969926525
 CBDL 浙江vs浙证 赛场原声 17:50,http://113.232.28.153:1234/970022590
 游泳世锦赛 徐嘉余、潘展乐全力冲金 CCTV5 18:55,http://113.232.28.153:1234/970026492
 CBDL 青岛vs江苏 赛场原声 18:50,http://113.232.28.153:1234/970022954
@@ -1809,6 +1809,7 @@ CCTV卫生健康,http://49.71.118.61:9005/relay/ysp-vip-cctvwsjk.m3u8
 CNA,http://49.71.118.61:9005/asian-live-cna
 France 24 English,http://49.71.118.61:9005/asian-live-france24-en
 France 24 Français,http://49.71.118.61:9005/asian-live-france24-fr
+CNN,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 GB News,https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
 RT News,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 TV Brics,https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8
@@ -1889,6 +1890,7 @@ YTN News,http://49.71.118.61:9005/proxy/asian-live-ytn.m3u8
 苏州文化生活,https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 苏州电影娱乐,https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
 苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 香港卫视,http://49.71.118.61:9005/proxy/hkstv-live.m3u8
 耀才财经,https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 TVB新闻,https://cdn6.cc.cd/163189/wxxw
