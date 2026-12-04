@@ -1,9 +1,8 @@
 4K超高清,#genre#
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-苏州4K,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8#https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8#https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
+苏州4K,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
-欢笑剧场4K,http://demo.medrun.cn:4022/rtp/233.18.204.115:5140#http://800128.xyz:62888/rtp/233.18.204.115:5140#http://home.chyyun.com:33988/rtp/233.18.204.115:5140#http://demo.medrun.cn:4022/rtp/233.18.204.50:5140
+欢笑剧场4K,http://demo.medrun.cn:4022/rtp/233.18.204.115:5140#http://800128.xyz:62888/rtp/233.18.204.115:5140#http://home.chyyun.com:33988/rtp/233.18.204.115:5140#http://cloud.sunrisecom.cn:8888/rtp/233.18.204.50:5140
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
 央视,#genre#
 CCTV1,http://home.szjim.top:4000/rtp/239.77.1.17:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.86:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.129:5146#http://demo.lbs.eeue.net:8888/rtp/239.77.0.86:5146
