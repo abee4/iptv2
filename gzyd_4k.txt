@@ -9,11 +9,11 @@ CGTN俄语,http://115.62.15.16:3000/609006446
 发现之旅,http://115.62.15.16:3000/624878970
 CGTN,http://115.62.15.16:3000/609017205
 大湾区卫视,http://115.62.15.16:3000/608917627
+海南卫视,http://115.62.15.16:3000/947472502
 中国农林卫视,http://115.62.15.16:3000/956904896
 兵团卫视,http://115.62.15.16:3000/956923145
 三沙卫视,http://115.62.15.16:3000/961023778
 上视新闻综合,http://115.62.15.16:3000/651632657
-上视东方影视「待确认·连不上」,http://115.62.15.16:3000/617290047
 上海第一财经,http://115.62.15.16:3000/608780988
 南京新闻综合频道,http://115.62.15.16:3000/838109047
 南京教科频道,http://115.62.15.16:3000/838153729
@@ -46,6 +46,7 @@ CGTN,http://115.62.15.16:3000/609017205
 海南广播电视总台社会与法频道,http://115.62.15.16:3000/962045223
 海南广播电视总台文旅频道,http://115.62.15.16:3000/962067526
 海南广播电视总台少儿频道,http://115.62.15.16:3000/962067523
+广东珠江频道,http://115.62.15.16:3000/639731952
 吉林生活频道,http://115.62.15.16:3000/968553133
 吉林综艺文化频道,http://115.62.15.16:3000/968553163
 吉林乡村频道,http://115.62.15.16:3000/968553176
@@ -62,8 +63,6 @@ CGTN,http://115.62.15.16:3000/609017205
 经典香港电影,http://115.62.15.16:3000/625703337
 新片放映厅,http://115.62.15.16:3000/619495952
 CHC影迷电影,http://115.62.15.16:3000/952383261
-CHC动作电影「待确认·连不上」,http://115.62.15.16:3000/644368714
-CHC家庭影院「待确认·连不上」,http://115.62.15.16:3000/644368373
 和美乡途轮播台,http://115.62.15.16:3000/713591450
 南方影视,http://115.62.15.16:3000/614961829
 CETV1,http://115.62.15.16:3000/923287154
@@ -89,7 +88,6 @@ CETV4,http://115.62.15.16:3000/923287339
 环球旅游,http://115.62.15.16:3000/958475356
 梨园频道,http://115.62.15.16:3000/961930369
 BWF 羽毛球经典回顾-刘圣书/谭宁赛季精选 羽毛球经典回顾-刘圣书/谭宁赛季精选 18:00,http://115.62.15.16:3000/969818529
-国际乒联混合团体世界杯 第六日热身区 热身区 09:00「待确认·连不上」,http://115.62.15.16:3000/969876659
 滑冰系列赛 短道世巡赛北京站 解说 09:00,http://115.62.15.16:3000/969973797
 江湖狂想·咪咕自制垂钓IP 揭幕战序章·钓友选拔赛 现场解说 09:15,http://115.62.15.16:3000/969809239
 江湖狂想·咪咕自制垂钓IP 揭幕战序章·钓友选拔赛 清流播出 09:15,http://115.62.15.16:3000/969840325
@@ -101,11 +99,7 @@ CBDL 山东vs山西 赛场原声 16:50,http://115.62.15.16:3000/970022925
 国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 马特 17:30,http://115.62.15.16:3000/969882652
 国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 张靖松 19:00,http://115.62.15.16:3000/969882674
 国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 侯英超 19:00,http://115.62.15.16:3000/969882735
-国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 1号桌 17:30「待确认·连不上」,http://115.62.15.16:3000/969802998
-国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 2号桌 17:30「待确认·连不上」,http://115.62.15.16:3000/969803125
-国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 混采区 10:20「待确认·连不上」,http://115.62.15.16:3000/969801996
 BWF 经典回顾-全英站四强赛王祉怡亮相 伪直播 18:00,http://115.62.15.16:3000/969921953
-NBA经典赛事 NBA精彩重播：奇才vs热火 李天宇 于德豪 王羽希 18:00「待确认·连不上」,http://115.62.15.16:3000/969926525
 CBDL 浙江vs浙证 赛场原声 17:50,http://115.62.15.16:3000/970022590
 CBA 篮球公园丨对话——张子宇 CCTV5 18:00,http://115.62.15.16:3000/970027437
 CBDL 青岛vs江苏 赛场原声 18:50,http://115.62.15.16:3000/970022954
@@ -120,86 +114,30 @@ WCBA 河南豫光金铅VS合肥文旅 赛场原声 19:20,http://115.62.15.16:300
 浙BA 安吉VS余姚 赛场原声 19:30,http://115.62.15.16:3000/969912578
 CBDL 广东vs深圳 赛场原声 19:20,http://115.62.15.16:3000/970023451
 CBA 江苏肯帝亚VS四川锦城 刘圳展 19:20,http://115.62.15.16:3000/969983774
-CBA 江苏肯帝亚VS四川锦城 江苏主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983771
-CBA 江苏肯帝亚VS四川锦城 四川主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983757
-CBA 江苏肯帝亚VS四川锦城 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983747
 CBA 长白山恩都里VS辽宁本钢 姜帆 刘铁 曾令旭 19:00,http://115.62.15.16:3000/969983819
-CBA 长白山恩都里VS辽宁本钢 吉林主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983809
-CBA 长白山恩都里VS辽宁本钢 辽宁主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983797
-CBA 长白山恩都里VS辽宁本钢 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983791
-CBA 宁波町渥VS南京同曦宙光 连睿 19:20「待确认·连不上」,http://115.62.15.16:3000/969983852
-CBA 宁波町渥VS南京同曦宙光 宁波主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983841
-CBA 宁波町渥VS南京同曦宙光 南京主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983835
-CBA 宁波町渥VS南京同曦宙光 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983829
 CBA 浙江浙商证券VS山东高速 孙博 闫宇峰 19:20,http://115.62.15.16:3000/969983913
-CBA 浙江浙商证券VS山东高速 浙证主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983909
-CBA 浙江浙商证券VS山东高速 山东主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983899
-CBA 浙江浙商证券VS山东高速 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983890
 永川国际女足锦标赛 中国女足VS马拉维女足 林梦鸽 赵宇 19:20,http://115.62.15.16:3000/969777583
-永川国际女足锦标赛 中国女足VS马拉维女足 赛场原声 19:20「待确认·连不上」,http://115.62.15.16:3000/969777851
-CBA 广东东阳光VS深圳马可波罗 吕程 霍楠 19:40「待确认·连不上」,http://115.62.15.16:3000/969983726
-CBA 广东东阳光VS深圳马可波罗 广东主队 19:50「待确认·连不上」,http://115.62.15.16:3000/969983722
-CBA 广东东阳光VS深圳马可波罗 深圳主队 19:50「待确认·连不上」,http://115.62.15.16:3000/969983716
-CBA 广东东阳光VS深圳马可波罗 赛场原声 19:50「待确认·连不上」,http://115.62.15.16:3000/969983698
 CBA 新疆广汇能源VS上海久事 李天宇 于德豪 陈正昊 19:30,http://115.62.15.16:3000/969983906
-CBA 新疆广汇能源VS上海久事 新疆主队 19:50「待确认·连不上」,http://115.62.15.16:3000/969983880
-CBA 新疆广汇能源VS上海久事 上海主队 19:50「待确认·连不上」,http://115.62.15.16:3000/969983869
-CBA 新疆广汇能源VS上海久事 赛场原声 19:50「待确认·连不上」,http://115.62.15.16:3000/969983859
 WCBA 新疆天山VS山西竹叶青酒 解说 19:50,http://115.62.15.16:3000/969323523
 WCBA 新疆天山VS山西竹叶青酒 赛场原声 19:50,http://115.62.15.16:3000/969323563
 CBDL 辽宁vs吉林 赛场原声 19:50,http://115.62.15.16:3000/970022917
 CBDL 宁波vs福建 赛场原声 19:50,http://115.62.15.16:3000/970023061
-斯诺克 特鲁姆普VS罗尼·奥沙利文 解说：小罗 21:00「待确认·连不上」,http://115.62.15.16:3000/970043569
-斯诺克 特鲁姆普VS罗尼·奥沙利文 AI智慧观赛 21:00「待确认·连不上」,http://115.62.15.16:3000/970034115
 斯诺克 特鲁姆普VS罗尼·奥沙利文 现场原声 21:00,http://115.62.15.16:3000/969810427
-斯诺克 特鲁姆普VS罗尼·奥沙利文 同播2号桌 21:00「待确认·连不上」,http://115.62.15.16:3000/969810368
-斯诺克 常冰玉VS马克·威廉姆斯 演播室：秦正 庞卫国 20:00「待确认·连不上」,http://115.62.15.16:3000/969951262
-斯诺克 常冰玉VS马克·威廉姆斯 粤语解说：麦特威 21:00「待确认·连不上」,http://115.62.15.16:3000/970043587
-斯诺克 常冰玉VS马克·威廉姆斯 解说：柏林 21:00「待确认·连不上」,http://115.62.15.16:3000/970043621
-斯诺克 常冰玉VS马克·威廉姆斯 AI智慧观赛 21:00「待确认·连不上」,http://115.62.15.16:3000/970033819
 ONE冠军赛 ONE周五格斗夜181：佩桑万VS宗霍 李威蓄 21:25,http://115.62.15.16:3000/969951470
 ONE冠军赛 ONE周五格斗夜181：佩桑万VS宗霍 英文原声 21:25,http://115.62.15.16:3000/969951458
 Zuffa拳击 Zuffa拳击第14期：麦肯纳VS阿列克谢耶夫斯 王琰博 21:30,http://115.62.15.16:3000/969951388
 Zuffa拳击 Zuffa拳击第14期：麦肯纳VS阿列克谢耶夫斯 英文原声 21:30,http://115.62.15.16:3000/969951374
 CBA 《球你别说了》前瞻NBA杯四分之一决赛 蔡凯臣 季孟年 贾磊 22:00,http://115.62.15.16:3000/969912949
-斯诺克 肖恩·墨菲VS吴宜泽 解说：朱峰立 03:00「待确认·连不上」,http://115.62.15.16:3000/970043542
-斯诺克 肖恩·墨菲VS吴宜泽 AI智慧观赛 03:00「待确认·连不上」,http://115.62.15.16:3000/969810495
-斯诺克 肖恩·墨菲VS吴宜泽 现场原声 03:00「待确认·连不上」,http://115.62.15.16:3000/969810474
 斯诺克 肖恩·墨菲VS吴宜泽 同播2号桌 03:00,http://115.62.15.16:3000/969810550
-斯诺克 张安达VS马克·艾伦 解说：陶哲铭 03:00「待确认·连不上」,http://115.62.15.16:3000/970043612
-斯诺克 张安达VS马克·艾伦 AI智慧观赛 03:00「待确认·连不上」,http://115.62.15.16:3000/970034090
 德甲 拜仁慕尼黑VS帕德博恩 胡小凡 张力 03:15,http://115.62.15.16:3000/970010011
-德甲 拜仁慕尼黑VS帕德博恩 赛场原声 03:15「待确认·连不上」,http://115.62.15.16:3000/970009967
-德甲 拜仁慕尼黑VS帕德博恩 智能解说 03:25「待确认·连不上」,http://115.62.15.16:3000/970052668
 法甲 图卢兹VS巴黎圣日耳曼 鹿中原 王宇 03:30,http://115.62.15.16:3000/970009715
-法甲 图卢兹VS巴黎圣日耳曼 赛场原声 03:30「待确认·连不上」,http://115.62.15.16:3000/970009803
-法甲 图卢兹VS巴黎圣日耳曼 智能解说 03:40「待确认·连不上」,http://115.62.15.16:3000/970052666
-意甲 博洛尼亚VS罗马 刘焕 03:30「待确认·连不上」,http://115.62.15.16:3000/970011438
-意甲 博洛尼亚VS罗马 赛场原声 03:30「待确认·连不上」,http://115.62.15.16:3000/970011424
-意甲 博洛尼亚VS罗马 智能解说 03:40「待确认·连不上」,http://115.62.15.16:3000/970052650
 西甲 阿拉维斯VS西班牙人 洪宇青 03:45,http://115.62.15.16:3000/970009527
-西甲 阿拉维斯VS西班牙人 赛场原声 03:45「待确认·连不上」,http://115.62.15.16:3000/970009939
-NBA 老鹰VS76人 杨健 曾令旭 霍楠 07:30「待确认·连不上」,http://115.62.15.16:3000/969946073
-NBA 老鹰VS76人 莫俊祺 07:55「待确认·连不上」,http://115.62.15.16:3000/969946103
-NBA 老鹰VS76人 洪荒 07:55「待确认·连不上」,http://115.62.15.16:3000/969946124
-NBA 老鹰VS76人 英文原声 07:55「待确认·连不上」,http://115.62.15.16:3000/969946141
-NBA 老鹰VS76人 智能字幕 07:30「待确认·连不上」,http://115.62.15.16:3000/969951230
 咪咕体育日报 undefined 咪咕体育日报 第262期 08:00,http://115.62.15.16:3000/969920754
-国际乒联混合团体世界杯 第七日热身区 热身区 08:30「待确认·连不上」,http://115.62.15.16:3000/969876666
 中国乒协会员联赛 团体总决赛第一日 赛场原声 08:30,http://115.62.15.16:3000/969970389
 国际乒联混合团体世界杯 半决赛、5-16名排位赛 侯英超 杨硕 小马哥 10:30,http://115.62.15.16:3000/969883206
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 1号桌 09:30「待确认·连不上」,http://115.62.15.16:3000/969803345
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 2号桌 09:30「待确认·连不上」,http://115.62.15.16:3000/969803593
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 3号桌 09:30「待确认·连不上」,http://115.62.15.16:3000/969803700
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 混采区 10:00「待确认·连不上」,http://115.62.15.16:3000/969801992
 滑冰系列赛 短道世巡赛北京站 解说 09:30,http://115.62.15.16:3000/969973819
 BWF 经典回顾-2026尤伯杯决赛 伪直播 10:00,http://115.62.15.16:3000/969921978
 BWF 经典回顾-2026尤伯杯决赛 伪直播 18:00,http://115.62.15.16:3000/969922009
-NBA 独行侠VS马刺 徐秦威 于德豪 徐咏 10:00「待确认·连不上」,http://115.62.15.16:3000/969946290
-NBA 独行侠VS马刺 朱立宇 10:25「待确认·连不上」,http://115.62.15.16:3000/969946348
-NBA 独行侠VS马刺 英文原声 10:25「待确认·连不上」,http://115.62.15.16:3000/969946371
-NBA 独行侠VS马刺 王晓晨 10:25「待确认·连不上」,http://115.62.15.16:3000/969950105
-NBA 独行侠VS马刺 智能字幕 10:00「待确认·连不上」,http://115.62.15.16:3000/969951219
 江湖狂想·咪咕自制垂钓IP 揭幕战上篇·两队相争 现场解说 10:30,http://115.62.15.16:3000/969809219
 江湖狂想·咪咕自制垂钓IP 揭幕战上篇·两队相争 清流播出 10:30,http://115.62.15.16:3000/969840319
 滑雪系列赛 国际雪联单板及自由式滑雪大跳台世界杯北京站 北京站 13:30,http://115.62.15.16:3000/969944194
@@ -210,8 +148,6 @@ NBA 独行侠VS马刺 智能字幕 10:00「待确认·连不上」,http://115.62
 逐马计划 各自为王--李美珍对话赵丽娜 清流播出 17:00,http://115.62.15.16:3000/969783806
 国际乒联混合团体世界杯 半决赛、11-16名排位赛 侯英超 杨硕 小马哥 17:00,http://115.62.15.16:3000/969882803
 国际乒联混合团体世界杯 半决赛、11-16名排位赛 侯英超 徐晨皓 周冠达 19:00,http://115.62.15.16:3000/969882812
-国际乒联混合团体世界杯 半决赛、11-16名排位赛 1号桌 18:00「待确认·连不上」,http://115.62.15.16:3000/969804190
-国际乒联混合团体世界杯 半决赛、11-16名排位赛 2号桌 18:30「待确认·连不上」,http://115.62.15.16:3000/969804500
 川超 自贡灯城燊龙队VS绵阳九洲长虹队 赛场原声 18:35,http://115.62.15.16:3000/969735345
 川超 成都锦城队VS乐山味道非常队 赛场原声 18:35,http://115.62.15.16:3000/969735389
 川超 凉山好医生队VS宜宾长江首城队 赛场原声 18:35,http://115.62.15.16:3000/970009321
@@ -224,68 +160,23 @@ WCBA 晋江众腾VS厦门银行 赛场原声 19:20,http://115.62.15.16:3000/9693
 浙BA 海宁VS诸暨 赛场原声 19:30,http://115.62.15.16:3000/969912607
 浙BA 宁海VS金华 赛场原声 19:30,http://115.62.15.16:3000/969912621
 浙BA 衢州VS玉环 赛场原声 19:30,http://115.62.15.16:3000/969912640
-CBA 浙江稠州金租VS天津先行者 孙博 19:20「待确认·连不上」,http://115.62.15.16:3000/969983883
-CBA 浙江稠州金租VS天津先行者 浙江主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983936
-CBA 浙江稠州金租VS天津先行者 天津主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983849
-CBA 浙江稠州金租VS天津先行者 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983844
-CBA 北京控股VS北京首钢 邵化谦 王仕鹏 周鹏 19:00「待确认·连不上」,http://115.62.15.16:3000/969983833
-CBA 北京控股VS北京首钢 北控主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983828
-CBA 北京控股VS北京首钢 北京主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983821
-CBA 北京控股VS北京首钢 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983813
 CBA 福建晋江文旅VS山西汾酒 石楷文 刘铁 19:20,http://115.62.15.16:3000/969983803
-CBA 福建晋江文旅VS山西汾酒 山西主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983792
-CBA 福建晋江文旅VS山西汾酒 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983786
-CBA 青岛崂山啤酒VS广州智都集团 徐秦威 于德豪 王羽希 19:15「待确认·连不上」,http://115.62.15.16:3000/969983776
-CBA 青岛崂山啤酒VS广州智都集团 青岛主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983743
-CBA 青岛崂山啤酒VS广州智都集团 广州主队 19:25「待确认·连不上」,http://115.62.15.16:3000/969983735
-CBA 青岛崂山啤酒VS广州智都集团 赛场原声 19:25「待确认·连不上」,http://115.62.15.16:3000/969983724
 琼超 白沙VS澄迈 赛场原声 19:35,http://115.62.15.16:3000/969913896
 琼超 海口VS定安 赛场原声 19:35,http://115.62.15.16:3000/969913935
 琼超 琼海VS儋州 赛场原声 19:35,http://115.62.15.16:3000/969913957
 琼超 琼中VS万宁 赛场原声 19:35,http://115.62.15.16:3000/969913969
 琼超 三亚VS乐东 赛场原声 19:35,http://115.62.15.16:3000/969913992
 湘超 长沙队VS湘潭队 赛场原声 19:38,http://115.62.15.16:3000/969913122
-英超 切尔西VS利物浦 詹俊 张路 李子琪 19:30「待确认·连不上」,http://115.62.15.16:3000/970009629
-英超 切尔西VS利物浦 娄一晨 刘越 20:15「待确认·连不上」,http://115.62.15.16:3000/970009674
-英超 切尔西VS利物浦 陆毅隽 何辉 20:15「待确认·连不上」,http://115.62.15.16:3000/970009681
-英超 切尔西VS利物浦 陈渤胄 20:15「待确认·连不上」,http://115.62.15.16:3000/970009718
-英超 切尔西VS利物浦 英文原声 20:15「待确认·连不上」,http://115.62.15.16:3000/970009772
-英超 切尔西VS利物浦 4K赛场原声 20:15「待确认·连不上」,http://115.62.15.16:3000/970009801
-英超 切尔西VS利物浦 智能字幕 20:15「待确认·连不上」,http://115.62.15.16:3000/970012370
-英超 切尔西VS利物浦 智能解说 20:25「待确认·连不上」,http://115.62.15.16:3000/970050496
-西甲 桑坦德竞技VS拉科鲁尼亚 周楚雄 20:45「待确认·连不上」,http://115.62.15.16:3000/970010038
-西甲 桑坦德竞技VS拉科鲁尼亚 赛场原声 20:45「待确认·连不上」,http://115.62.15.16:3000/970010077
-西甲 桑坦德竞技VS拉科鲁尼亚 智能解说 20:55「待确认·连不上」,http://115.62.15.16:3000/970050511
-斯诺克 斯诺克英锦赛半决赛晚场 秦正 庞卫国 苏小玎 20:00「待确认·连不上」,http://115.62.15.16:3000/969951229
-斯诺克 斯诺克英锦赛半决赛晚场 苏小玎 20:00「待确认·连不上」,http://115.62.15.16:3000/970019626
 意甲 蒙扎VS科莫 谭逸雄 21:45,http://115.62.15.16:3000/970011273
-意甲 蒙扎VS科莫 赛场原声 21:45「待确认·连不上」,http://115.62.15.16:3000/970011042
 德甲 柏林联VS汉堡 赵宇 22:15,http://115.62.15.16:3000/970010410
-德甲 柏林联VS汉堡 赛场原声 22:15「待确认·连不上」,http://115.62.15.16:3000/970010375
 德甲 奥格斯堡VS科隆 刘洪新 22:15,http://115.62.15.16:3000/970010351
-德甲 奥格斯堡VS科隆 赛场原声 22:15「待确认·连不上」,http://115.62.15.16:3000/970010315
 德甲 弗赖堡VS霍芬海姆 马延峰 22:15,http://115.62.15.16:3000/970010283
-德甲 弗赖堡VS霍芬海姆 赛场原声 22:15「待确认·连不上」,http://115.62.15.16:3000/970010254
-德甲 勒沃库森VS门兴格拉德巴赫 吴子越 22:15「待确认·连不上」,http://115.62.15.16:3000/970010221
-德甲 勒沃库森VS门兴格拉德巴赫 赛场原声 22:15「待确认·连不上」,http://115.62.15.16:3000/970010162
-德甲 RB莱比锡VS美因茨 刘洋 22:15「待确认·连不上」,http://115.62.15.16:3000/970010104
-德甲 RB莱比锡VS美因茨 赛场原声 22:15「待确认·连不上」,http://115.62.15.16:3000/970010069
 英超 曼联VS考文垂 孙雨轩 颜强 程思钦 22:30,http://115.62.15.16:3000/970011268
-英超 曼联VS考文垂 夏景俊 任锴 22:45「待确认·连不上」,http://115.62.15.16:3000/970011307
-英超 曼联VS考文垂 英文原声 22:45「待确认·连不上」,http://115.62.15.16:3000/970011320
-英超 曼联VS考文垂 智能字幕 22:45「待确认·连不上」,http://115.62.15.16:3000/970012357
 英超 曼联VS考文垂 智能解说 22:55,http://115.62.15.16:3000/970050525
 英超 利兹联VS伊普斯维奇 刘焕 22:45,http://115.62.15.16:3000/970011153
-英超 利兹联VS伊普斯维奇 英文原声 22:45「待确认·连不上」,http://115.62.15.16:3000/970011171
 英超 阿斯顿维拉VS水晶宫 黄航 22:45,http://115.62.15.16:3000/970009933
-英超 阿斯顿维拉VS水晶宫 英文原声 22:45「待确认·连不上」,http://115.62.15.16:3000/970009970
 英超 伯恩茅斯VS赫尔城 郭灿亮 22:45,http://115.62.15.16:3000/970010306
-英超 伯恩茅斯VS赫尔城 英文原声 22:45「待确认·连不上」,http://115.62.15.16:3000/970010336
-UFC格斗之夜 UFC格斗之夜沙特站：阿迪萨亚VS科皮洛夫 陈瑞阳 22:55「待确认·连不上」,http://115.62.15.16:3000/969951279
-UFC格斗之夜 UFC格斗之夜沙特站：阿迪萨亚VS科皮洛夫 英文原声 22:55「待确认·连不上」,http://115.62.15.16:3000/969951270
-UFC格斗之夜 UFC格斗之夜沙特站：阿迪萨亚VS科皮洛夫 智能字幕 22:55「待确认·连不上」,http://115.62.15.16:3000/969954125
 西甲 巴列卡诺VS莱万特 梁祥宇 23:00,http://115.62.15.16:3000/970010139
-西甲 巴列卡诺VS莱万特 赛场原声 23:00「待确认·连不上」,http://115.62.15.16:3000/970010210
 河南濮阳酒店 河南电信,#genre#
 CCTV-1「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-2「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -293,7 +184,6 @@ CCTV-3「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1002_1.m3u8?key
 CCTV-4「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-7「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-8「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-9「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-10「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -304,7 +194,6 @@ CCTV-14「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1024_1.m3u8?ke
 CCTV-15「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 河南都市频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
-河南民生频道「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 河南法制频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 河南电视剧频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 河南新闻频道「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -323,18 +212,13 @@ CCTV-15「待确认·慢」,http://1.192.152.252:9901/tsfile/live/1025_1.m3u8?ke
 陕西卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 广西卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 云南卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-四川卫视「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 湖北卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 江西卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 内蒙古卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 宁夏卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 新疆卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 广东卫视「待确认·慢」,http://1.192.152.252:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-黑龙江卫视「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-金鹰卡通「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-北京卡通「待确认·连不上」,http://1.192.152.252:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 河南郑州酒店 河南电信,#genre#
 CCTV1-综合「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2-财经「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -386,41 +270,8 @@ CCTV15-音乐「待确认·慢」,http://1.192.243.148:9901/tsfile/live/0015_1.m
 央视,#genre#
 CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 CCTV-9「待确认·慢」,http://74.91.26.218:82/live/cctv9hd.m3u8
-CCTV-1「待确认·连不上」,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
-CCTV-1「待确认·连不上」,http://74.91.26.218:82/live/cctv1hd.m3u8
-CCTV-5+「待确认·连不上」,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-12「待确认·连不上」,http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV-4 Europe「待确认·慢」,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 CCTV-10 (576i)「待确认·慢」,https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-CCTV-1「待确认·连不上」,http://204.12.221.218:8181/3m1080p/cctv1.m3u8
-CCTV-2「待确认·连不上」,http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-CCTV-2「待确认·连不上」,http://107.150.60.122/live/cctv2hd.m3u8
-CCTV-3「待确认·连不上」,http://107.150.60.122/live/cctv3hd.m3u8
-CCTV-3「待确认·连不上」,http://74.91.26.218:82/live/cctv3hd.m3u8
-CCTV-4「待确认·连不上」,http://74.91.26.218:82/live/cctv4hd.m3u8
-CCTV-2「待确认·连不上」,http://192.151.150.154/live/cctv2hd.m3u8
-CCTV-4「待确认·连不上」,http://107.150.60.122/live/cctv4hd.m3u8
-CCTV-4「待确认·连不上」,http://173.208.212.130:8181/1080p/cctv4.m3u8
-CCTV-5「待确认·连不上」,http://107.150.60.122/live/cctv5hd.m3u8
-CCTV-3「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
-CCTV-6「待确认·连不上」,http://74.91.26.218:82/live/cctv6hd.m3u8
-CCTV-7「待确认·连不上」,http://74.91.26.218:82/live/cctv7hd.m3u8
-CCTV-7「待确认·连不上」,http://107.150.60.122/live/cctv7hd.m3u8
-CCTV-8「待确认·连不上」,http://74.91.26.218:82/live/cctv8hd.m3u8
-CCTV-9「待确认·连不上」,http://107.150.60.122/live/cctv9hd.m3u8
-CCTV-9「待确认·连不上」,http://192.151.150.154/live/cctv9hd.m3u8
-CCTV-6「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-CCTV-7「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
-CCTV-8「待确认·连不上」,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
-CCTV-5「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-CCTV-5+「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000246.m3u8
-CCTV-10「待确认·连不上」,http://74.91.26.218:82/live/cctv10hd.m3u8
-CCTV-11「待确认·连不上」,http://74.91.26.218:82/live/cctv11hd.m3u8
-CCTV-11「待确认·连不上」,http://198.204.228.26/live/cctv11hd.m3u8
-CCTV-13「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000067.m3u8
-CCTV-5+「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
-CCTV-10「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
-CCTV-11「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 省台卫视,#genre#
 东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
@@ -446,24 +297,8 @@ CCTV-11「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 青海卫视,https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
 海峡卫视,http://8.138.7.223/tv/hxws.m3u8
-人间卫视「待确认·连不上」,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
-海南卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000473.m3u8
-农林卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000122.m3u8
-北京卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000083.m3u8
-东南卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000483.m3u8
-甘肃卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000119.m3u8
-广东卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000092.m3u8
-广西卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000116.m3u8
-湖北卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000102.m3u8
-山东卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000099.m3u8
-深圳卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000100.m3u8
-青海卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000111.m3u8
-西藏卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000121.m3u8
-云南卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000482.m3u8
-内蒙古卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000110.m3u8
-黑龙江卫视「待确认·连不上」,http://120.76.248.139/live/bfgd/4200000095.m3u8
 广州·广东本地,#genre#
 广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 广州综合,http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
@@ -475,189 +310,53 @@ CCTV-11「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m
 广东珠江「待确认·慢」,http://r.jdshipin.com/sE5vO
 广东体育「待确认·慢」,http://r.jdshipin.com/LiYdg
 番禺综合,http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
-广东珠江「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
-广东珠江「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
-广东体育「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 港澳台,#genre#
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-台视新闻「待确认·连不上」,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-东森超视「待确认·连不上」,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 凤凰香港「待确认·慢」,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
-TVBS亚洲「待确认·连不上」,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
-TVBS亚洲「待确认·连不上」,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 港台电视32「待确认·慢」,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
 港台电视31「待确认·慢」,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
-The Now Network (480p) [Not 24/7]「待确认·连不上」,https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8
-NowMedia Television Spanish (1080p)「待确认·连不上」,https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
-特种兵之火凤凰「待确认·连不上」,https://live.metshop.top/huya/29982636
 美国,#genre#
-AMC音乐「待确认·连不上」,https://AMChls.wns.live/hls/stream.m3u8
-CNN (720p)「待确认·连不上」,https://tvsen6.aynaott.com/cnn/index.m3u8
-OWN (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_OWN/index.m3u8
-MTV (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_MTV/index.m3u8
-IFC (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_IFC/index.m3u8
-Bravo (720p)「待确认·连不上」,http://41.205.93.154/BRAVO/index.m3u8
 ABC News Live,https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
 NBA TV (720p)「待确认·慢」,http://23.237.104.106:8080/USA_NBA/index.m3u8
-Bloomberg Asia「待确认·连不上」,https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
 ESPN HD (720p)「待确认·慢」,http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-PBS Kids (720p)「待确认·连不上」,https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 ESPN 2 HD (720p)「待确认·慢」,http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-MTV Live (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
-CNN International「待确认·连不上」,http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
-Starz West (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 Fox Weather (720p)「待确认·慢」,https://247wlive.foxweather.com/stream/index.m3u8
 NBC LX Home (720p),https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
-NFL Network (576p)「待确认·连不上」,https://tvsen6.aynaott.com/nfl/index.m3u8
-Cinemax West (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
-Bloomberg TV (720p)「待确认·连不上」,https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
 Fox Sports 1 (720p)「待确认·慢」,http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 NBC LX Home (1080p),https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 History Asia (720p),https://freem3u.xyz/api/live/play.m3u8?vid=9856
-TNT Novelas (1080p)「待确认·连不上」,http://190.93.224.42/TNT-NOVELAS/index.m3u8
 Food Network (720p)「待确认·慢」,http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 Fox Weather (1080p)「待确认·慢」,https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
-Animal Planet (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-Cinemax Hits (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-Bloomberg TV (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 NBC News NOW (1080p),https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
 NBC News NOW (1080p),https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
-Starz Comedy (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 Fox News Radio (720p),https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 CNN en Espanol (1080p)「待确认·慢」,https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
-Discovery Turbo (720p)「待确认·连不上」,http://41.205.93.154/ESPNNEWS/index.m3u8
-CNN en Espanol (1080p)「待确认·连不上」,https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 NBC Sports NOW (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 PBS Kids Hawaii (720p)「待确认·慢」,https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
 ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 ABC News Live 1 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
 ABC News Live 6 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
-Cartoon Cartoons (720p)「待确认·连不上」,https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 Telemundo Internacional「待确认·慢」,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
 ABC News Live 7 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
-Discovery Family (720p)「待确认·连不上」,https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 ABC News Live 3 (1080p)「待确认·慢」,https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
 ABC News Live 4 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
 ABC News Live 5 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
 ABC News Live 2 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
 ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
-Cinemax Classics (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
-CNN International (576p)「待确认·连不上」,https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
-FX Latin America (1080p)「待确认·连不上」,http://190.93.224.42/FX/index.m3u8
-FX Latin America (1080p)「待确认·连不上」,http://168.196.127.137:6001/play/a05u/index.m3u8
-Fox News Channel (1080p)「待确认·连不上」,https://tvsen6.aynaott.com/foxnews/index.m3u8
-A&E Latin America (1080p)「待确认·连不上」,http://190.93.224.42/AYE/index.m3u8
 CNN International (1080p),https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-HGTV Latin America (720p)「待确认·连不上」,https://streaming.onnethn.com/HGTV/index.m3u8
-HBO Latin America (1080p)「待确认·连不上」,https://streaming.onnethn.com/HBO/playlist.m3u8
-Paramount Network (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-TNT Latin America (1080p)「待确认·连不上」,http://45.171.64.30:6060/play/a03i/index.m3u8
-AMC Latin America (1080p)「待确认·连不上」,http://138.121.15.230:9002/AMC/index.m3u8
-CND Film Discovery Channel「待确认·连不上」,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 Fox Business Network (480p)「待确认·慢」,https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 History Latin America South「待确认·慢」,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
-Showtime Family Zone (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-Starz Kids & Family (1080p)「待确认·连不上」,http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 The Weather Channel (1080p),https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
-Fox Business Network (576p)「待确认·连不上」,https://tvsen6.aynaott.com/foxbusiness/index.m3u8
-Crime + Investigation (720p)「待确认·连不上」,http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
-TVS Hollywood History (582p)「待确认·连不上」,https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
-Cinemax Latin America (720p)「待确认·连不上」,https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 History Latin America (1080p)「待确认·慢」,http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
-History Latin America (1080p)「待确认·连不上」,http://190.93.224.42/HISTORY/index.m3u8
 Hallmark Movies & More (1080p)「待确认·慢」,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-Lifetime Latin America (1080p)「待确认·连不上」,http://138.121.15.230:9002/LIFETIME/index.m3u8
-History 2 Latin America (1080p)「待确认·连不上」,http://190.93.224.42/HISTORY-2/index.m3u8
-History 2 Latin America (1080p)「待确认·连不上」,http://138.121.15.230:9002/HISTORY-2/index.m3u8
 NBC 5 Chicago Live News (1080p),https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
-贵州遵义酒店 贵州电信,#genre#
-CCTV1-综合「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV2-财经「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3-综艺「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV4-国际「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV5-体育「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV6-电影「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV7-军农「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV8-电视剧「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV9-纪录「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV10-科教「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV11-戏曲「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV12-社会与法「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV13-新闻「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV14-少儿「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV15-音乐「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV5+「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-1「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-2「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-4「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
-贵州卫视-5「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0
-贵阳-1「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
-湖南卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
-浙江卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
-北京卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
-江苏卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
-东方卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
-湖北卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
-山东卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-安徽卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
-辽宁卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
-广东卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
-重庆卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-黑龙江卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
-云南卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
-吉林卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-甘肃卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
-天津卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
-河南卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
-江西卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
-广西卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
-四川卫视「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
-金鹰卡通「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
-嘉佳卡通「待确认·连不上」,http://106.32.132.115:9999/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0
-湖北十堰酒店 湖北电信,#genre#
-CCTV1-综合「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV2-财经「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3-综艺「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV4-国际「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV5-体育「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV6-电影「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV7-军农「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0007_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV8-电视剧「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0008_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV9-纪录「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0009_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV10-科教「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0010_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV11-戏曲「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV12-社会与法「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0012_2.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13-新闻「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV14-少儿「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0014_2.m3u8?key=txiptv&playlive=1&authid=0
-十堰新闻「待确认·连不上」,http://171.43.64.66:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV15-音乐「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0015_2.m3u8?key=txiptv&playlive=1&authid=0
-十堰经济旅游「待确认·连不上」,http://171.43.64.66:85/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-中央教育「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北公共新闻「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-云南卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北垄上「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北影视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-嘉佳卡通「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北电视台「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北经视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-浙江卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-湖南卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0128_2.m3u8?key=txiptv&playlive=1&authid=0
-广东卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0125_2.m3u8?key=txiptv&playlive=1&authid=0
-江苏卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0127_2.m3u8?key=txiptv&playlive=1&authid=0
-山东卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0131_2.m3u8?key=txiptv&playlive=1&authid=0
-安徽卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-甘肃卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0141_1.m3u8?key=txiptv&playlive=1&authid=0
-重庆卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/faacts/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-上海卫视「待确认·连不上」,http://171.43.64.66:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江舟山酒店 浙江联通,#genre#
 CCTV1-综合,http://101.66.198.121:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV2-财经,http://101.66.198.121:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV3-综艺,http://101.66.198.121:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV4-国际「待确认·连不上」,http://101.66.198.121:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5-体育,http://101.66.198.121:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV6-电影,http://101.66.198.121:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV7-军农,http://101.66.198.121:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -692,7 +391,6 @@ CCTV15-音乐「待确认·慢」,http://101.66.198.121:85/tsfile/live/0015_1.m3
 云南卫视,http://101.66.198.121:85/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 河北卫视,http://101.66.198.121:85/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
 金鹰卡通,http://101.66.198.121:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
-宁夏卫视「待确认·连不上」,http://101.66.198.121:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
 浙江卫视,http://101.66.198.121:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
 浙江新闻,http://101.66.198.121:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
 杭州影视,http://101.66.198.121:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -707,11 +405,11 @@ CGTN俄语,http://113.232.28.153:1234/609006446
 发现之旅,http://113.232.28.153:1234/624878970
 CGTN,http://113.232.28.153:1234/609017205
 大湾区卫视,http://113.232.28.153:1234/608917627
+海南卫视,http://113.232.28.153:1234/947472502
 中国农林卫视,http://113.232.28.153:1234/956904896
 兵团卫视,http://113.232.28.153:1234/956923145
 三沙卫视,http://113.232.28.153:1234/961023778
 上视新闻综合,http://113.232.28.153:1234/651632657
-上视东方影视「待确认·连不上」,http://113.232.28.153:1234/617290047
 上海第一财经,http://113.232.28.153:1234/608780988
 南京新闻综合频道,http://113.232.28.153:1234/838109047
 南京教科频道,http://113.232.28.153:1234/838153729
@@ -744,6 +442,7 @@ CGTN,http://113.232.28.153:1234/609017205
 海南广播电视总台社会与法频道,http://113.232.28.153:1234/962045223
 海南广播电视总台文旅频道,http://113.232.28.153:1234/962067526
 海南广播电视总台少儿频道,http://113.232.28.153:1234/962067523
+广东珠江频道,http://113.232.28.153:1234/639731952
 吉林生活频道,http://113.232.28.153:1234/968553133
 吉林综艺文化频道,http://113.232.28.153:1234/968553163
 吉林乡村频道,http://113.232.28.153:1234/968553176
@@ -760,8 +459,6 @@ CGTN,http://113.232.28.153:1234/609017205
 经典香港电影,http://113.232.28.153:1234/625703337
 新片放映厅,http://113.232.28.153:1234/619495952
 CHC影迷电影,http://113.232.28.153:1234/952383261
-CHC动作电影「待确认·连不上」,http://113.232.28.153:1234/644368714
-CHC家庭影院「待确认·连不上」,http://113.232.28.153:1234/644368373
 和美乡途轮播台,http://113.232.28.153:1234/713591450
 南方影视,http://113.232.28.153:1234/614961829
 CETV1,http://113.232.28.153:1234/923287154
@@ -787,19 +484,14 @@ CETV4,http://113.232.28.153:1234/923287339
 环球旅游,http://113.232.28.153:1234/958475356
 梨园频道,http://113.232.28.153:1234/961930369
 BWF 羽毛球经典回顾-刘圣书/谭宁赛季精选 羽毛球经典回顾-刘圣书/谭宁赛季精选 18:00,http://113.232.28.153:1234/969818529
-国际乒联混合团体世界杯 第六日热身区 热身区 09:00「待确认·连不上」,http://113.232.28.153:1234/969876659
 滑冰系列赛 短道世巡赛北京站 解说 09:00,http://113.232.28.153:1234/969973797
 游泳世锦赛 男女混合4X50米自由泳接力预赛等 2026年世界泳联短池游泳锦标赛-男女混合4X50米自由泳接力预赛等 10:00,http://113.232.28.153:1234/970026069
 永劫无间世界冠军赛 小组赛三排败者组第一轮 清流播出 16:00,http://113.232.28.153:1234/969665876
 CBDL 天津83-99北京 赛场原声 16:50,http://113.232.28.153:1234/970022613
 UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00,http://113.232.28.153:1234/969788373
-国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 1号桌 17:30「待确认·连不上」,http://113.232.28.153:1234/969802998
-国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 混采区 10:20「待确认·连不上」,http://113.232.28.153:1234/969801996
-国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 2号桌 17:30「待确认·连不上」,http://113.232.28.153:1234/969803125
 国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 张靖松 19:00,http://113.232.28.153:1234/969882674
 国际乒联混合团体世界杯 日本迎九连胜 勒布伦兄弟率队战韩国 侯英超 19:00,http://113.232.28.153:1234/969882735
 BWF 经典回顾-全英站四强赛王祉怡亮相 伪直播 18:00,http://113.232.28.153:1234/969921953
-NBA经典赛事 NBA精彩重播：奇才vs热火 李天宇 于德豪 王羽希 18:00「待确认·连不上」,http://113.232.28.153:1234/969926525
 CBDL 浙江vs浙证 赛场原声 17:50,http://113.232.28.153:1234/970022590
 游泳世锦赛 徐嘉余、潘展乐全力冲金 CCTV5 18:55,http://113.232.28.153:1234/970026492
 CBDL 青岛vs江苏 赛场原声 18:50,http://113.232.28.153:1234/970022954
@@ -814,87 +506,31 @@ WCBA 河南豫光金铅VS合肥文旅 赛场原声 19:20,http://113.232.28.153:1
 浙BA 安吉VS余姚 赛场原声 19:30,http://113.232.28.153:1234/969912578
 CBDL 广东vs深圳 赛场原声 19:20,http://113.232.28.153:1234/970023451
 CBA 江苏肯帝亚VS四川锦城 刘圳展 19:20,http://113.232.28.153:1234/969983774
-CBA 江苏肯帝亚VS四川锦城 江苏主队 19:25,http://113.232.28.153:1234/969983771
-CBA 江苏肯帝亚VS四川锦城 四川主队 19:25,http://113.232.28.153:1234/969983757
-CBA 江苏肯帝亚VS四川锦城 赛场原声 19:25,http://113.232.28.153:1234/969983747
 CBA 长白山恩都里VS辽宁本钢 姜帆 刘铁 曾令旭 19:00,http://113.232.28.153:1234/969983819
-CBA 长白山恩都里VS辽宁本钢 吉林主队 19:25,http://113.232.28.153:1234/969983809
-CBA 长白山恩都里VS辽宁本钢 辽宁主队 19:25,http://113.232.28.153:1234/969983797
-CBA 长白山恩都里VS辽宁本钢 赛场原声 19:25,http://113.232.28.153:1234/969983791
-CBA 宁波町渥VS南京同曦宙光 连睿 19:20,http://113.232.28.153:1234/969983852
-CBA 宁波町渥VS南京同曦宙光 宁波主队 19:25,http://113.232.28.153:1234/969983841
-CBA 宁波町渥VS南京同曦宙光 南京主队 19:25,http://113.232.28.153:1234/969983835
-CBA 宁波町渥VS南京同曦宙光 赛场原声 19:25,http://113.232.28.153:1234/969983829
 CBA 浙江浙商证券VS山东高速 孙博 闫宇峰 19:20,http://113.232.28.153:1234/969983913
-CBA 浙江浙商证券VS山东高速 浙证主队 19:25,http://113.232.28.153:1234/969983909
-CBA 浙江浙商证券VS山东高速 山东主队 19:25,http://113.232.28.153:1234/969983899
-CBA 浙江浙商证券VS山东高速 赛场原声 19:25,http://113.232.28.153:1234/969983890
 永川国际女足锦标赛 中国女足VS马拉维女足 林梦鸽 赵宇 19:20,http://113.232.28.153:1234/969777583
-永川国际女足锦标赛 中国女足VS马拉维女足 赛场原声 19:20,http://113.232.28.153:1234/969777851
-CBA 广东东阳光VS深圳马可波罗 吕程 霍楠 19:40,http://113.232.28.153:1234/969983726
-CBA 广东东阳光VS深圳马可波罗 广东主队 19:50,http://113.232.28.153:1234/969983722
-CBA 广东东阳光VS深圳马可波罗 深圳主队 19:50,http://113.232.28.153:1234/969983716
-CBA 广东东阳光VS深圳马可波罗 赛场原声 19:50,http://113.232.28.153:1234/969983698
 CBA 新疆广汇能源VS上海久事 李天宇 于德豪 陈正昊 19:30,http://113.232.28.153:1234/969983906
-CBA 新疆广汇能源VS上海久事 新疆主队 19:50,http://113.232.28.153:1234/969983880
-CBA 新疆广汇能源VS上海久事 上海主队 19:50,http://113.232.28.153:1234/969983869
-CBA 新疆广汇能源VS上海久事 赛场原声 19:50,http://113.232.28.153:1234/969983859
 WCBA 新疆天山VS山西竹叶青酒 解说 19:50,http://113.232.28.153:1234/969323523
 WCBA 新疆天山VS山西竹叶青酒 赛场原声 19:50,http://113.232.28.153:1234/969323563
 CBDL 辽宁vs吉林 赛场原声 19:50,http://113.232.28.153:1234/970022917
 CBDL 宁波vs福建 赛场原声 19:50,http://113.232.28.153:1234/970023061
-斯诺克 特鲁姆普VS罗尼·奥沙利文 解说：小罗 21:00,http://113.232.28.153:1234/970043569
-斯诺克 特鲁姆普VS罗尼·奥沙利文 AI智慧观赛 21:00,http://113.232.28.153:1234/970034115
 斯诺克 特鲁姆普VS罗尼·奥沙利文 现场原声 21:00,http://113.232.28.153:1234/969810427
-斯诺克 特鲁姆普VS罗尼·奥沙利文 同播2号桌 21:00,http://113.232.28.153:1234/969810368
-斯诺克 常冰玉VS马克·威廉姆斯 演播室：秦正 庞卫国 20:00,http://113.232.28.153:1234/969951262
-斯诺克 常冰玉VS马克·威廉姆斯 粤语解说：麦特威 21:00,http://113.232.28.153:1234/970043587
-斯诺克 常冰玉VS马克·威廉姆斯 解说：柏林 21:00,http://113.232.28.153:1234/970043621
-斯诺克 常冰玉VS马克·威廉姆斯 AI智慧观赛 21:00,http://113.232.28.153:1234/970033819
 ONE冠军赛 ONE周五格斗夜181：佩桑万VS宗霍 李威蓄 21:25,http://113.232.28.153:1234/969951470
 ONE冠军赛 ONE周五格斗夜181：佩桑万VS宗霍 英文原声 21:25,http://113.232.28.153:1234/969951458
 Zuffa拳击 Zuffa拳击第14期：麦肯纳VS阿列克谢耶夫斯 王琰博 21:30,http://113.232.28.153:1234/969951388
 Zuffa拳击 Zuffa拳击第14期：麦肯纳VS阿列克谢耶夫斯 英文原声 21:30,http://113.232.28.153:1234/969951374
 CBA 《球你别说了》前瞻NBA杯四分之一决赛 蔡凯臣 季孟年 贾磊 22:00,http://113.232.28.153:1234/969912949
-斯诺克 肖恩·墨菲VS吴宜泽 解说：朱峰立 03:00,http://113.232.28.153:1234/970043542
-斯诺克 肖恩·墨菲VS吴宜泽 AI智慧观赛 03:00,http://113.232.28.153:1234/969810495
-斯诺克 肖恩·墨菲VS吴宜泽 现场原声 03:00,http://113.232.28.153:1234/969810474
 斯诺克 肖恩·墨菲VS吴宜泽 同播2号桌 03:00,http://113.232.28.153:1234/969810550
-斯诺克 张安达VS马克·艾伦 解说：陶哲铭 03:00,http://113.232.28.153:1234/970043612
-斯诺克 张安达VS马克·艾伦 AI智慧观赛 03:00,http://113.232.28.153:1234/970034090
 德甲 拜仁慕尼黑VS帕德博恩 胡小凡 张力 03:15,http://113.232.28.153:1234/970010011
-德甲 拜仁慕尼黑VS帕德博恩 赛场原声 03:15,http://113.232.28.153:1234/970009967
-德甲 拜仁慕尼黑VS帕德博恩 智能解说 03:25,http://113.232.28.153:1234/970052668
 法甲 图卢兹VS巴黎圣日耳曼 鹿中原 王宇 03:30,http://113.232.28.153:1234/970009715
-法甲 图卢兹VS巴黎圣日耳曼 赛场原声 03:30,http://113.232.28.153:1234/970009803
-法甲 图卢兹VS巴黎圣日耳曼 智能解说 03:40,http://113.232.28.153:1234/970052666
-意甲 博洛尼亚VS罗马 刘焕 03:30,http://113.232.28.153:1234/970011438
-意甲 博洛尼亚VS罗马 赛场原声 03:30,http://113.232.28.153:1234/970011424
-意甲 博洛尼亚VS罗马 智能解说 03:40,http://113.232.28.153:1234/970052650
 西甲 阿拉维斯VS西班牙人 洪宇青 03:45,http://113.232.28.153:1234/970009527
-西甲 阿拉维斯VS西班牙人 赛场原声 03:45,http://113.232.28.153:1234/970009939
 国际自盟场地自行车世锦赛 国际自盟场地自行车世锦赛-2 解说 07:30,http://113.232.28.153:1234/970057318
-NBA 老鹰VS76人 杨健 曾令旭 霍楠 07:30,http://113.232.28.153:1234/969946073
-NBA 老鹰VS76人 莫俊祺 07:55,http://113.232.28.153:1234/969946103
-NBA 老鹰VS76人 洪荒 07:55,http://113.232.28.153:1234/969946124
-NBA 老鹰VS76人 英文原声 07:55,http://113.232.28.153:1234/969946141
-NBA 老鹰VS76人 智能字幕 07:30,http://113.232.28.153:1234/969951230
 咪咕体育日报 undefined 咪咕体育日报 第262期 08:00,http://113.232.28.153:1234/969920754
-国际乒联混合团体世界杯 第七日热身区 热身区 08:30,http://113.232.28.153:1234/969876666
 中国乒协会员联赛 团体总决赛第一日 赛场原声 08:30,http://113.232.28.153:1234/969970389
 国际乒联混合团体世界杯 半决赛、5-16名排位赛 侯英超 杨硕 小马哥 10:30,http://113.232.28.153:1234/969883206
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 1号桌 09:30,http://113.232.28.153:1234/969803345
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 2号桌 09:30,http://113.232.28.153:1234/969803593
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 3号桌 09:30,http://113.232.28.153:1234/969803700
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 混采区 10:00,http://113.232.28.153:1234/969801992
 滑冰系列赛 短道世巡赛北京站 解说 09:30,http://113.232.28.153:1234/969973819
 BWF 经典回顾-2026尤伯杯决赛 伪直播 10:00,http://113.232.28.153:1234/969921978
 BWF 经典回顾-2026尤伯杯决赛 伪直播 18:00,http://113.232.28.153:1234/969922009
-NBA 独行侠VS马刺 徐秦威 于德豪 徐咏 10:00,http://113.232.28.153:1234/969946290
-NBA 独行侠VS马刺 朱立宇 10:25,http://113.232.28.153:1234/969946348
-NBA 独行侠VS马刺 英文原声 10:25,http://113.232.28.153:1234/969946371
-NBA 独行侠VS马刺 王晓晨 10:25,http://113.232.28.153:1234/969950105
-NBA 独行侠VS马刺 智能字幕 10:00,http://113.232.28.153:1234/969951219
 江湖狂想·咪咕自制垂钓IP 揭幕战上篇·两队相争 现场解说 10:30,http://113.232.28.153:1234/969809219
 江湖狂想·咪咕自制垂钓IP 揭幕战上篇·两队相争 清流播出 10:30,http://113.232.28.153:1234/969840319
 速度滑冰世界杯 荷兰海伦芬站 解说 10:30,http://113.232.28.153:1234/970057174
@@ -907,8 +543,6 @@ NBA 独行侠VS马刺 智能字幕 10:00,http://113.232.28.153:1234/969951219
 CBDL 山西vs南京 赛场原声 16:50,http://113.232.28.153:1234/970022980
 国际乒联混合团体世界杯 半决赛、11-16名排位赛 侯英超 杨硕 小马哥 17:00,http://113.232.28.153:1234/969882803
 国际乒联混合团体世界杯 半决赛、11-16名排位赛 侯英超 徐晨皓 周冠达 19:00,http://113.232.28.153:1234/969882812
-国际乒联混合团体世界杯 半决赛、11-16名排位赛 1号桌 18:00,http://113.232.28.153:1234/969804190
-国际乒联混合团体世界杯 半决赛、11-16名排位赛 2号桌 18:30,http://113.232.28.153:1234/969804500
 CBDL 吉林vs北控 赛场原声 17:50,http://113.232.28.153:1234/970022685
 CBDL 浙江vs宁波 赛场原声 17:50,http://113.232.28.153:1234/970022660
 川超 自贡灯城燊龙队VS绵阳九洲长虹队 赛场原声 18:35,http://113.232.28.153:1234/969735345
@@ -924,21 +558,7 @@ WCBA 晋江众腾VS厦门银行 赛场原声 19:20,http://113.232.28.153:1234/96
 浙BA 海宁VS诸暨 赛场原声 19:30,http://113.232.28.153:1234/969912607
 浙BA 宁海VS金华 赛场原声 19:30,http://113.232.28.153:1234/969912621
 浙BA 衢州VS玉环 赛场原声 19:30,http://113.232.28.153:1234/969912640
-CBA 浙江稠州金租VS天津先行者 孙博 19:20,http://113.232.28.153:1234/969983883
-CBA 浙江稠州金租VS天津先行者 浙江主队 19:25,http://113.232.28.153:1234/969983936
-CBA 浙江稠州金租VS天津先行者 天津主队 19:25,http://113.232.28.153:1234/969983849
-CBA 浙江稠州金租VS天津先行者 赛场原声 19:25,http://113.232.28.153:1234/969983844
-CBA 北京控股VS北京首钢 邵化谦 王仕鹏 周鹏 19:00,http://113.232.28.153:1234/969983833
-CBA 北京控股VS北京首钢 北控主队 19:25,http://113.232.28.153:1234/969983828
-CBA 北京控股VS北京首钢 北京主队 19:25,http://113.232.28.153:1234/969983821
-CBA 北京控股VS北京首钢 赛场原声 19:25,http://113.232.28.153:1234/969983813
 CBA 福建晋江文旅VS山西汾酒 石楷文 刘铁 19:20,http://113.232.28.153:1234/969983803
-CBA 福建晋江文旅VS山西汾酒 山西主队 19:25,http://113.232.28.153:1234/969983792
-CBA 福建晋江文旅VS山西汾酒 赛场原声 19:25,http://113.232.28.153:1234/969983786
-CBA 青岛崂山啤酒VS广州智都集团 徐秦威 于德豪 王羽希 19:15,http://113.232.28.153:1234/969983776
-CBA 青岛崂山啤酒VS广州智都集团 青岛主队 19:25,http://113.232.28.153:1234/969983743
-CBA 青岛崂山啤酒VS广州智都集团 广州主队 19:25,http://113.232.28.153:1234/969983735
-CBA 青岛崂山啤酒VS广州智都集团 赛场原声 19:25,http://113.232.28.153:1234/969983724
 琼超 白沙VS澄迈 赛场原声 19:35,http://113.232.28.153:1234/969913896
 琼超 海口VS定安 赛场原声 19:35,http://113.232.28.153:1234/969913935
 琼超 琼海VS儋州 赛场原声 19:35,http://113.232.28.153:1234/969913957
@@ -947,47 +567,15 @@ CBA 青岛崂山啤酒VS广州智都集团 赛场原声 19:25,http://113.232.28.
 湘超 长沙队VS湘潭队 赛场原声 19:38,http://113.232.28.153:1234/969913122
 CBDL 天津vs辽宁 赛场原声 19:50,http://113.232.28.153:1234/970022945
 CBDL 浙证vs上海 赛场原声 19:50,http://113.232.28.153:1234/970023119
-英超 切尔西VS利物浦 詹俊 张路 李子琪 19:30,http://113.232.28.153:1234/970009629
-英超 切尔西VS利物浦 娄一晨 刘越 20:15,http://113.232.28.153:1234/970009674
-英超 切尔西VS利物浦 陆毅隽 何辉 20:15,http://113.232.28.153:1234/970009681
-英超 切尔西VS利物浦 陈渤胄 20:15,http://113.232.28.153:1234/970009718
-英超 切尔西VS利物浦 英文原声 20:15,http://113.232.28.153:1234/970009772
-英超 切尔西VS利物浦 4K赛场原声 20:15,http://113.232.28.153:1234/970009801
-英超 切尔西VS利物浦 智能字幕 20:15,http://113.232.28.153:1234/970012370
-英超 切尔西VS利物浦 智能解说 20:25,http://113.232.28.153:1234/970050496
-西甲 桑坦德竞技VS拉科鲁尼亚 周楚雄 20:45,http://113.232.28.153:1234/970010038
-西甲 桑坦德竞技VS拉科鲁尼亚 赛场原声 20:45,http://113.232.28.153:1234/970010077
-西甲 桑坦德竞技VS拉科鲁尼亚 智能解说 20:55,http://113.232.28.153:1234/970050511
-斯诺克 斯诺克英锦赛半决赛晚场 秦正 庞卫国 苏小玎 20:00,http://113.232.28.153:1234/969951229
-斯诺克 斯诺克英锦赛半决赛晚场 苏小玎 20:00,http://113.232.28.153:1234/970019626
 意甲 蒙扎VS科莫 谭逸雄 21:45,http://113.232.28.153:1234/970011273
-意甲 蒙扎VS科莫 赛场原声 21:45,http://113.232.28.153:1234/970011042
 德甲 柏林联VS汉堡 赵宇 22:15,http://113.232.28.153:1234/970010410
-德甲 柏林联VS汉堡 赛场原声 22:15,http://113.232.28.153:1234/970010375
 德甲 奥格斯堡VS科隆 刘洪新 22:15,http://113.232.28.153:1234/970010351
-德甲 奥格斯堡VS科隆 赛场原声 22:15,http://113.232.28.153:1234/970010315
 德甲 弗赖堡VS霍芬海姆 马延峰 22:15,http://113.232.28.153:1234/970010283
-德甲 弗赖堡VS霍芬海姆 赛场原声 22:15,http://113.232.28.153:1234/970010254
-德甲 勒沃库森VS门兴格拉德巴赫 吴子越 22:15,http://113.232.28.153:1234/970010221
-德甲 勒沃库森VS门兴格拉德巴赫 赛场原声 22:15,http://113.232.28.153:1234/970010162
-德甲 RB莱比锡VS美因茨 刘洋 22:15,http://113.232.28.153:1234/970010104
-德甲 RB莱比锡VS美因茨 赛场原声 22:15,http://113.232.28.153:1234/970010069
 英超 曼联VS考文垂 孙雨轩 颜强 程思钦 22:30,http://113.232.28.153:1234/970011268
-英超 曼联VS考文垂 夏景俊 任锴 22:45,http://113.232.28.153:1234/970011307
-英超 曼联VS考文垂 英文原声 22:45,http://113.232.28.153:1234/970011320
-英超 曼联VS考文垂 智能字幕 22:45,http://113.232.28.153:1234/970012357
-英超 曼联VS考文垂 智能解说 22:55,http://113.232.28.153:1234/970050525
 英超 利兹联VS伊普斯维奇 刘焕 22:45,http://113.232.28.153:1234/970011153
-英超 利兹联VS伊普斯维奇 英文原声 22:45,http://113.232.28.153:1234/970011171
 英超 阿斯顿维拉VS水晶宫 黄航 22:45,http://113.232.28.153:1234/970009933
-英超 阿斯顿维拉VS水晶宫 英文原声 22:45,http://113.232.28.153:1234/970009970
 英超 伯恩茅斯VS赫尔城 郭灿亮 22:45,http://113.232.28.153:1234/970010306
-英超 伯恩茅斯VS赫尔城 英文原声 22:45,http://113.232.28.153:1234/970010336
-UFC格斗之夜 UFC格斗之夜沙特站：阿迪萨亚VS科皮洛夫 陈瑞阳 22:55,http://113.232.28.153:1234/969951279
-UFC格斗之夜 UFC格斗之夜沙特站：阿迪萨亚VS科皮洛夫 英文原声 22:55,http://113.232.28.153:1234/969951270
-UFC格斗之夜 UFC格斗之夜沙特站：阿迪萨亚VS科皮洛夫 智能字幕 22:55,http://113.232.28.153:1234/969954125
 西甲 巴列卡诺VS莱万特 梁祥宇 23:00,http://113.232.28.153:1234/970010139
-西甲 巴列卡诺VS莱万特 赛场原声 23:00,http://113.232.28.153:1234/970010210
 江西宜春咪咕 江西电信,#genre#
 CCTV17农业农村,http://182.103.209.251:7788/673168256
 CGTN外语纪录,http://182.103.209.251:7788/609006487
@@ -999,11 +587,11 @@ CGTN俄语,http://182.103.209.251:7788/609006446
 发现之旅,http://182.103.209.251:7788/624878970
 CGTN,http://182.103.209.251:7788/609017205
 大湾区卫视,http://182.103.209.251:7788/608917627
+海南卫视,http://182.103.209.251:7788/947472502
 中国农林卫视,http://182.103.209.251:7788/956904896
 兵团卫视,http://182.103.209.251:7788/956923145
 三沙卫视,http://182.103.209.251:7788/961023778
 上视新闻综合,http://182.103.209.251:7788/651632657
-上视东方影视,http://182.103.209.251:7788/617290047
 上海第一财经,http://182.103.209.251:7788/608780988
 南京新闻综合频道,http://182.103.209.251:7788/838109047
 南京教科频道,http://182.103.209.251:7788/838153729
@@ -1036,6 +624,7 @@ CGTN,http://182.103.209.251:7788/609017205
 海南广播电视总台社会与法频道,http://182.103.209.251:7788/962045223
 海南广播电视总台文旅频道,http://182.103.209.251:7788/962067526
 海南广播电视总台少儿频道,http://182.103.209.251:7788/962067523
+广东珠江频道,http://182.103.209.251:7788/639731952
 吉林生活频道,http://182.103.209.251:7788/968553133
 吉林综艺文化频道,http://182.103.209.251:7788/968553163
 吉林乡村频道,http://182.103.209.251:7788/968553176
@@ -1052,8 +641,6 @@ CGTN,http://182.103.209.251:7788/609017205
 经典香港电影,http://182.103.209.251:7788/625703337
 新片放映厅,http://182.103.209.251:7788/619495952
 CHC影迷电影,http://182.103.209.251:7788/952383261
-CHC动作电影,http://182.103.209.251:7788/644368714
-CHC家庭影院,http://182.103.209.251:7788/644368373
 和美乡途轮播台,http://182.103.209.251:7788/713591450
 南方影视,http://182.103.209.251:7788/614961829
 CETV1,http://182.103.209.251:7788/923287154
@@ -1080,7 +667,6 @@ CETV4,http://182.103.209.251:7788/923287339
 梨园频道,http://182.103.209.251:7788/961930369
 BWF 羽毛球经典回顾-刘圣书/谭宁赛季精选 羽毛球经典回顾-刘圣书/谭宁赛季精选 18:00,http://182.103.209.251:7788/969818529
 中国乒协会员联赛 单打总决赛第二日 赛场原声 08:30,http://182.103.209.251:7788/969970405
-国际乒联混合团体世界杯 第六日热身区 热身区 09:00,http://182.103.209.251:7788/969876659
 滑冰系列赛 短道世巡赛北京站 解说 09:00,http://182.103.209.251:7788/969973797
 江湖狂想·咪咕自制垂钓IP 揭幕战序章·钓友选拔赛 现场解说 09:15,http://182.103.209.251:7788/969809239
 江湖狂想·咪咕自制垂钓IP 揭幕战序章·钓友选拔赛 清流播出 09:15,http://182.103.209.251:7788/969840325
@@ -1095,10 +681,6 @@ CBDL 山东vs山西 赛场原声 16:50,http://182.103.209.251:7788/970022925
 国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 马特 17:30,http://182.103.209.251:7788/969882652
 国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 张靖松 19:00,http://182.103.209.251:7788/969882674
 国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 侯英超 19:00,http://182.103.209.251:7788/969882735
-国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 1号桌 17:30,http://182.103.209.251:7788/969802998
-国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 2号桌 17:30,http://182.103.209.251:7788/969803125
-国际乒联混合团体世界杯 日本冲胜 勒布伦兄弟率队战韩国 混采区 10:20,http://182.103.209.251:7788/969801996
-NBA经典赛事 NBA精彩重播：奇才vs热火 李天宇 于德豪 王羽希 18:00,http://182.103.209.251:7788/969926525
 CBDL 浙江vs浙证 赛场原声 17:50,http://182.103.209.251:7788/970022590
 CBA 篮球公园丨对话——张子宇 CCTV5 18:00,http://182.103.209.251:7788/970027437
 CBDL 青岛vs江苏 赛场原声 18:50,http://182.103.209.251:7788/970022954
@@ -1113,87 +695,30 @@ WCBA 河南豫光金铅VS合肥文旅 赛场原声 19:20,http://182.103.209.251:
 浙BA 安吉VS余姚 赛场原声 19:30,http://182.103.209.251:7788/969912578
 CBDL 广东vs深圳 赛场原声 19:20,http://182.103.209.251:7788/970023451
 CBA 江苏肯帝亚VS四川锦城 刘圳展 19:20,http://182.103.209.251:7788/969983774
-CBA 江苏肯帝亚VS四川锦城 江苏主队 19:25,http://182.103.209.251:7788/969983771
-CBA 江苏肯帝亚VS四川锦城 四川主队 19:25,http://182.103.209.251:7788/969983757
-CBA 江苏肯帝亚VS四川锦城 赛场原声 19:25,http://182.103.209.251:7788/969983747
 CBA 长白山恩都里VS辽宁本钢 姜帆 刘铁 曾令旭 19:00,http://182.103.209.251:7788/969983819
-CBA 长白山恩都里VS辽宁本钢 吉林主队 19:25,http://182.103.209.251:7788/969983809
-CBA 长白山恩都里VS辽宁本钢 辽宁主队 19:25,http://182.103.209.251:7788/969983797
-CBA 长白山恩都里VS辽宁本钢 赛场原声 19:25,http://182.103.209.251:7788/969983791
-CBA 宁波町渥VS南京同曦宙光 连睿 19:20,http://182.103.209.251:7788/969983852
-CBA 宁波町渥VS南京同曦宙光 宁波主队 19:25,http://182.103.209.251:7788/969983841
-CBA 宁波町渥VS南京同曦宙光 南京主队 19:25,http://182.103.209.251:7788/969983835
-CBA 宁波町渥VS南京同曦宙光 赛场原声 19:25,http://182.103.209.251:7788/969983829
 CBA 浙江浙商证券VS山东高速 孙博 闫宇峰 19:20,http://182.103.209.251:7788/969983913
-CBA 浙江浙商证券VS山东高速 浙证主队 19:25,http://182.103.209.251:7788/969983909
-CBA 浙江浙商证券VS山东高速 山东主队 19:25,http://182.103.209.251:7788/969983899
-CBA 浙江浙商证券VS山东高速 赛场原声 19:25,http://182.103.209.251:7788/969983890
 永川国际女足锦标赛 中国女足VS马拉维女足 林梦鸽 赵宇 19:20,http://182.103.209.251:7788/969777583
-永川国际女足锦标赛 中国女足VS马拉维女足 赛场原声 19:20,http://182.103.209.251:7788/969777851
-CBA 广东东阳光VS深圳马可波罗 吕程 霍楠 19:40,http://182.103.209.251:7788/969983726
-CBA 广东东阳光VS深圳马可波罗 广东主队 19:50,http://182.103.209.251:7788/969983722
-CBA 广东东阳光VS深圳马可波罗 深圳主队 19:50,http://182.103.209.251:7788/969983716
-CBA 广东东阳光VS深圳马可波罗 赛场原声 19:50,http://182.103.209.251:7788/969983698
 CBA 新疆广汇能源VS上海久事 李天宇 于德豪 陈正昊 19:30,http://182.103.209.251:7788/969983906
-CBA 新疆广汇能源VS上海久事 新疆主队 19:50,http://182.103.209.251:7788/969983880
-CBA 新疆广汇能源VS上海久事 上海主队 19:50,http://182.103.209.251:7788/969983869
-CBA 新疆广汇能源VS上海久事 赛场原声 19:50,http://182.103.209.251:7788/969983859
 WCBA 新疆天山VS山西竹叶青酒 解说 19:50,http://182.103.209.251:7788/969323523
 WCBA 新疆天山VS山西竹叶青酒 赛场原声 19:50,http://182.103.209.251:7788/969323563
 CBDL 辽宁vs吉林 赛场原声 19:50,http://182.103.209.251:7788/970022917
 CBDL 宁波vs福建 赛场原声 19:50,http://182.103.209.251:7788/970023061
-斯诺克 特鲁姆普VS罗尼·奥沙利文 解说：小罗 21:00,http://182.103.209.251:7788/970043569
-斯诺克 特鲁姆普VS罗尼·奥沙利文 AI智慧观赛 21:00,http://182.103.209.251:7788/970034115
 斯诺克 特鲁姆普VS罗尼·奥沙利文 现场原声 21:00,http://182.103.209.251:7788/969810427
-斯诺克 特鲁姆普VS罗尼·奥沙利文 同播2号桌 21:00,http://182.103.209.251:7788/969810368
-斯诺克 常冰玉VS马克·威廉姆斯 演播室：秦正 庞卫国 20:00,http://182.103.209.251:7788/969951262
-斯诺克 常冰玉VS马克·威廉姆斯 粤语解说：麦特威 21:00,http://182.103.209.251:7788/970043587
-斯诺克 常冰玉VS马克·威廉姆斯 解说：柏林 21:00,http://182.103.209.251:7788/970043621
-斯诺克 常冰玉VS马克·威廉姆斯 AI智慧观赛 21:00,http://182.103.209.251:7788/970033819
 ONE冠军赛 ONE周五格斗夜181：佩桑万VS宗霍 李威蓄 21:25,http://182.103.209.251:7788/969951470
 ONE冠军赛 ONE周五格斗夜181：佩桑万VS宗霍 英文原声 21:25,http://182.103.209.251:7788/969951458
 Zuffa拳击 Zuffa拳击第14期：麦肯纳VS阿列克谢耶夫斯 王琰博 21:30,http://182.103.209.251:7788/969951388
 Zuffa拳击 Zuffa拳击第14期：麦肯纳VS阿列克谢耶夫斯 英文原声 21:30,http://182.103.209.251:7788/969951374
-斯诺克 肖恩·墨菲VS吴宜泽 解说：朱峰立 03:00,http://182.103.209.251:7788/970043542
-斯诺克 肖恩·墨菲VS吴宜泽 AI智慧观赛 03:00,http://182.103.209.251:7788/969810495
-斯诺克 肖恩·墨菲VS吴宜泽 现场原声 03:00,http://182.103.209.251:7788/969810474
 斯诺克 肖恩·墨菲VS吴宜泽 同播2号桌 03:00,http://182.103.209.251:7788/969810550
-斯诺克 张安达VS马克·艾伦 解说：陶哲铭 03:00,http://182.103.209.251:7788/970043612
-斯诺克 张安达VS马克·艾伦 AI智慧观赛 03:00,http://182.103.209.251:7788/970034090
 德甲 拜仁慕尼黑VS帕德博恩 胡小凡 张力 03:15,http://182.103.209.251:7788/970010011
-德甲 拜仁慕尼黑VS帕德博恩 赛场原声 03:15,http://182.103.209.251:7788/970009967
-德甲 拜仁慕尼黑VS帕德博恩 智能解说 03:25,http://182.103.209.251:7788/970052668
 法甲 图卢兹VS巴黎圣日耳曼 鹿中原 王宇 03:30,http://182.103.209.251:7788/970009715
-法甲 图卢兹VS巴黎圣日耳曼 赛场原声 03:30,http://182.103.209.251:7788/970009803
-法甲 图卢兹VS巴黎圣日耳曼 智能解说 03:40,http://182.103.209.251:7788/970052666
-意甲 博洛尼亚VS罗马 刘焕 03:30,http://182.103.209.251:7788/970011438
-意甲 博洛尼亚VS罗马 赛场原声 03:30,http://182.103.209.251:7788/970011424
-意甲 博洛尼亚VS罗马 智能解说 03:40,http://182.103.209.251:7788/970052650
 西甲 阿拉维斯VS西班牙人 洪宇青 03:45,http://182.103.209.251:7788/970009527
-西甲 阿拉维斯VS西班牙人 赛场原声 03:45,http://182.103.209.251:7788/970009939
-NBA 老鹰VS76人 杨健 曾令旭 霍楠 07:30,http://182.103.209.251:7788/969946073
-NBA 老鹰VS76人 莫俊祺 07:55,http://182.103.209.251:7788/969946103
-NBA 老鹰VS76人 洪荒 07:55,http://182.103.209.251:7788/969946124
-NBA 老鹰VS76人 英文原声 07:55,http://182.103.209.251:7788/969946141
-NBA 老鹰VS76人 智能字幕 07:30,http://182.103.209.251:7788/969951230
 咪咕体育日报 undefined 咪咕体育日报 第262期 08:00,http://182.103.209.251:7788/969920754
-国际乒联混合团体世界杯 第七日热身区 热身区 08:30,http://182.103.209.251:7788/969876666
 中国乒协会员联赛 团体总决赛第一日 赛场原声 08:30,http://182.103.209.251:7788/969970389
 国际乒联混合团体世界杯 半决赛、5-16名排位赛 侯英超 杨硕 小马哥 10:30,http://182.103.209.251:7788/969883206
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 1号桌 09:30,http://182.103.209.251:7788/969803345
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 2号桌 09:30,http://182.103.209.251:7788/969803593
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 3号桌 09:30,http://182.103.209.251:7788/969803700
-国际乒联混合团体世界杯 半决赛、5-16名排位赛 混采区 10:00,http://182.103.209.251:7788/969801992
 滑冰系列赛 短道世巡赛北京站 解说 09:30,http://182.103.209.251:7788/969973819
 BWF 经典回顾-2026尤伯杯决赛 伪直播 10:00,http://182.103.209.251:7788/969921978
 BWF 经典回顾-2026尤伯杯决赛 伪直播 18:00,http://182.103.209.251:7788/969922009
-NBA 独行侠VS马刺 徐秦威 于德豪 徐咏 10:00,http://182.103.209.251:7788/969946290
-NBA 独行侠VS马刺 朱立宇 10:25,http://182.103.209.251:7788/969946348
-NBA 独行侠VS马刺 英文原声 10:25,http://182.103.209.251:7788/969946371
-NBA 独行侠VS马刺 王晓晨 10:25,http://182.103.209.251:7788/969950105
-NBA 独行侠VS马刺 智能字幕 10:00,http://182.103.209.251:7788/969951219
 江湖狂想·咪咕自制垂钓IP 揭幕战上篇·两队相争 现场解说 10:30,http://182.103.209.251:7788/969809219
-江湖狂想·咪咕自制垂钓IP 揭幕战上篇·两队相争 清流播出 10:30,http://182.103.209.251:7788/969840319
 滑雪系列赛 国际雪联单板及自由式滑雪大跳台世界杯北京站 北京站 13:30,http://182.103.209.251:7788/969944194
 国际乒联混合团体世界杯 乒乓观察室特别节目：乒乓成都 小马哥 侯英超 杨硕 孙蕊 13:30,http://182.103.209.251:7788/969667000
 青岛城市足球争霸赛 西海岸新区vs市南区 清流播出 13:50,http://182.103.209.251:7788/969778713
@@ -1202,8 +727,6 @@ NBA 独行侠VS马刺 智能字幕 10:00,http://182.103.209.251:7788/969951219
 逐马计划 各自为王--李美珍对话赵丽娜 清流播出 17:00,http://182.103.209.251:7788/969783806
 国际乒联混合团体世界杯 半决赛、11-16名排位赛 侯英超 杨硕 小马哥 17:00,http://182.103.209.251:7788/969882803
 国际乒联混合团体世界杯 半决赛、11-16名排位赛 侯英超 徐晨皓 周冠达 19:00,http://182.103.209.251:7788/969882812
-国际乒联混合团体世界杯 半决赛、11-16名排位赛 1号桌 18:00,http://182.103.209.251:7788/969804190
-国际乒联混合团体世界杯 半决赛、11-16名排位赛 2号桌 18:30,http://182.103.209.251:7788/969804500
 川超 自贡灯城燊龙队VS绵阳九洲长虹队 赛场原声 18:35,http://182.103.209.251:7788/969735345
 川超 成都锦城队VS乐山味道非常队 赛场原声 18:35,http://182.103.209.251:7788/969735389
 川超 凉山好医生队VS宜宾长江首城队 赛场原声 18:35,http://182.103.209.251:7788/970009321
@@ -1289,6 +812,7 @@ CGTN俄语,http://171.83.141.82:1234/609006446
 发现之旅,http://171.83.141.82:1234/624878970
 CGTN,http://171.83.141.82:1234/609017205
 大湾区卫视,http://171.83.141.82:1234/608917627
+海南卫视,http://171.83.141.82:1234/947472502
 中国农林卫视,http://171.83.141.82:1234/956904896
 兵团卫视,http://171.83.141.82:1234/956923145
 三沙卫视,http://171.83.141.82:1234/961023778
@@ -1326,6 +850,7 @@ CGTN,http://171.83.141.82:1234/609017205
 海南广播电视总台社会与法频道,http://171.83.141.82:1234/962045223
 海南广播电视总台文旅频道,http://171.83.141.82:1234/962067526
 海南广播电视总台少儿频道,http://171.83.141.82:1234/962067523
+广东珠江频道,http://171.83.141.82:1234/639731952
 吉林生活频道,http://171.83.141.82:1234/968553133
 吉林综艺文化频道,http://171.83.141.82:1234/968553163
 吉林乡村频道,http://171.83.141.82:1234/968553176
@@ -1581,6 +1106,7 @@ CGTN俄语,http://8.137.20.208/609006446
 中学生,http://8.137.20.208/708869532
 CGTN,http://8.137.20.208/609017205
 大湾区卫视,http://8.137.20.208/608917627
+海南卫视,http://8.137.20.208/947472502
 中国农林卫视,http://8.137.20.208/956904896
 兵团卫视,http://8.137.20.208/956923145
 三沙卫视,http://8.137.20.208/961023778
@@ -1618,6 +1144,7 @@ CGTN,http://8.137.20.208/609017205
 海南广播电视总台社会与法频道,http://8.137.20.208/962045223
 海南广播电视总台文旅频道,http://8.137.20.208/962067526
 海南广播电视总台少儿频道,http://8.137.20.208/962067523
+广东珠江频道,http://8.137.20.208/639731952
 吉林生活频道,http://8.137.20.208/968553133
 吉林综艺文化频道,http://8.137.20.208/968553163
 吉林乡村频道,http://8.137.20.208/968553176
@@ -1786,6 +1313,7 @@ CGTN俄语,http://49.71.118.61:9005/609006446
 发现之旅,http://49.71.118.61:9005/624878970
 CGTN,http://49.71.118.61:9005/609017205
 大湾区卫视,http://49.71.118.61:9005/608917627
+海南卫视,http://49.71.118.61:9005/947472502
 中国农林卫视,http://49.71.118.61:9005/956904896
 兵团卫视,http://49.71.118.61:9005/956923145
 三沙卫视,http://49.71.118.61:9005/961023778
@@ -1969,6 +1497,7 @@ CGTN俄语,http://121.204.90.47:10000/609006446
 发现之旅,http://121.204.90.47:10000/624878970
 CGTN,http://121.204.90.47:10000/609017205
 大湾区卫视,http://121.204.90.47:10000/608917627
+海南卫视,http://121.204.90.47:10000/947472502
 中国农林卫视,http://121.204.90.47:10000/956904896
 兵团卫视,http://121.204.90.47:10000/956923145
 三沙卫视,http://121.204.90.47:10000/961023778
@@ -2006,6 +1535,7 @@ CGTN,http://121.204.90.47:10000/609017205
 海南广播电视总台社会与法频道,http://121.204.90.47:10000/962045223
 海南广播电视总台文旅频道,http://121.204.90.47:10000/962067526
 海南广播电视总台少儿频道,http://121.204.90.47:10000/962067523
+广东珠江频道,http://121.204.90.47:10000/639731952
 吉林生活频道,http://121.204.90.47:10000/968553133
 吉林综艺文化频道,http://121.204.90.47:10000/968553163
 吉林乡村频道,http://121.204.90.47:10000/968553176
@@ -2201,6 +1731,7 @@ CGTN俄语,http://218.71.177.176:20001/609006446
 发现之旅,http://218.71.177.176:20001/624878970
 CGTN,http://218.71.177.176:20001/609017205
 大湾区卫视,http://218.71.177.176:20001/608917627
+海南卫视,http://218.71.177.176:20001/947472502
 中国农林卫视,http://218.71.177.176:20001/956904896
 兵团卫视,http://218.71.177.176:20001/956923145
 三沙卫视,http://218.71.177.176:20001/961023778
@@ -2238,6 +1769,7 @@ CGTN,http://218.71.177.176:20001/609017205
 海南广播电视总台社会与法频道,http://218.71.177.176:20001/962045223
 海南广播电视总台文旅频道,http://218.71.177.176:20001/962067526
 海南广播电视总台少儿频道,http://218.71.177.176:20001/962067523
+广东珠江频道,http://218.71.177.176:20001/639731952
 吉林生活频道,http://218.71.177.176:20001/968553133
 吉林综艺文化频道,http://218.71.177.176:20001/968553163
 吉林乡村频道,http://218.71.177.176:20001/968553176
@@ -2496,6 +2028,7 @@ CGTN俄语,http://221.1.119.197:1234/609006446
 发现之旅,http://221.1.119.197:1234/624878970
 CGTN,http://221.1.119.197:1234/609017205
 大湾区卫视,http://221.1.119.197:1234/608917627
+海南卫视,http://221.1.119.197:1234/947472502
 中国农林卫视,http://221.1.119.197:1234/956904896
 兵团卫视,http://221.1.119.197:1234/956923145
 三沙卫视,http://221.1.119.197:1234/961023778
@@ -2533,6 +2066,7 @@ CGTN,http://221.1.119.197:1234/609017205
 海南广播电视总台社会与法频道,http://221.1.119.197:1234/962045223
 海南广播电视总台文旅频道,http://221.1.119.197:1234/962067526
 海南广播电视总台少儿频道,http://221.1.119.197:1234/962067523
+广东珠江频道,http://221.1.119.197:1234/639731952
 吉林生活频道,http://221.1.119.197:1234/968553133
 吉林综艺文化频道,http://221.1.119.197:1234/968553163
 吉林乡村频道,http://221.1.119.197:1234/968553176
@@ -2743,6 +2277,7 @@ CGTN俄语,http://101.206.76.203:3000/609006446
 发现之旅,http://101.206.76.203:3000/624878970
 CGTN,http://101.206.76.203:3000/609017205
 大湾区卫视,http://101.206.76.203:3000/608917627
+海南卫视,http://101.206.76.203:3000/947472502
 中国农林卫视,http://101.206.76.203:3000/956904896
 兵团卫视,http://101.206.76.203:3000/956923145
 三沙卫视,http://101.206.76.203:3000/961023778
@@ -2780,6 +2315,7 @@ CGTN,http://101.206.76.203:3000/609017205
 海南广播电视总台社会与法频道,http://101.206.76.203:3000/962045223
 海南广播电视总台文旅频道,http://101.206.76.203:3000/962067526
 海南广播电视总台少儿频道,http://101.206.76.203:3000/962067523
+广东珠江频道,http://101.206.76.203:3000/639731952
 吉林生活频道,http://101.206.76.203:3000/968553133
 吉林综艺文化频道,http://101.206.76.203:3000/968553163
 吉林乡村频道,http://101.206.76.203:3000/968553176
@@ -2989,6 +2525,7 @@ CGTN俄语,http://w.yyjn.top:3000/609006446
 发现之旅,http://w.yyjn.top:3000/624878970
 CGTN,http://w.yyjn.top:3000/609017205
 大湾区卫视,http://w.yyjn.top:3000/608917627
+海南卫视,http://w.yyjn.top:3000/947472502
 中国农林卫视,http://w.yyjn.top:3000/956904896
 兵团卫视,http://w.yyjn.top:3000/956923145
 三沙卫视,http://w.yyjn.top:3000/961023778
@@ -3026,6 +2563,7 @@ CGTN,http://w.yyjn.top:3000/609017205
 海南广播电视总台社会与法频道,http://w.yyjn.top:3000/962045223
 海南广播电视总台文旅频道,http://w.yyjn.top:3000/962067526
 海南广播电视总台少儿频道,http://w.yyjn.top:3000/962067523
+广东珠江频道,http://w.yyjn.top:3000/639731952
 吉林生活频道,http://w.yyjn.top:3000/968553133
 吉林综艺文化频道,http://w.yyjn.top:3000/968553163
 吉林乡村频道,http://w.yyjn.top:3000/968553176
@@ -3259,6 +2797,7 @@ CGTN,http://113.226.30.146:1234/609017205
 武术世界,http://113.226.30.146:1234/958475359
 快乐垂钓,http://113.226.30.146:1234/961930263
 大湾区卫视,http://113.226.30.146:1234/608917627
+海南卫视,http://113.226.30.146:1234/947472502
 中国农林卫视,http://113.226.30.146:1234/956904896
 兵团卫视,http://113.226.30.146:1234/956923145
 三沙卫视,http://113.226.30.146:1234/961023778
@@ -3296,6 +2835,7 @@ CGTN,http://113.226.30.146:1234/609017205
 海南广播电视总台社会与法频道,http://113.226.30.146:1234/962045223
 海南广播电视总台文旅频道,http://113.226.30.146:1234/962067526
 海南广播电视总台少儿频道,http://113.226.30.146:1234/962067523
+广东珠江频道,http://113.226.30.146:1234/639731952
 吉林生活频道,http://113.226.30.146:1234/968553133
 吉林综艺文化频道,http://113.226.30.146:1234/968553163
 吉林乡村频道,http://113.226.30.146:1234/968553176
@@ -3349,6 +2889,7 @@ CGTN,http://60.163.101.225:1234/609017205
 武术世界,http://60.163.101.225:1234/958475359
 快乐垂钓,http://60.163.101.225:1234/961930263
 大湾区卫视,http://60.163.101.225:1234/608917627
+海南卫视,http://60.163.101.225:1234/947472502
 中国农林卫视,http://60.163.101.225:1234/956904896
 兵团卫视,http://60.163.101.225:1234/956923145
 三沙卫视,http://60.163.101.225:1234/961023778
@@ -3386,6 +2927,7 @@ CGTN,http://60.163.101.225:1234/609017205
 海南广播电视总台社会与法频道,http://60.163.101.225:1234/962045223
 海南广播电视总台文旅频道,http://60.163.101.225:1234/962067526
 海南广播电视总台少儿频道,http://60.163.101.225:1234/962067523
+广东珠江频道,http://60.163.101.225:1234/639731952
 吉林生活频道,http://60.163.101.225:1234/968553133
 吉林综艺文化频道,http://60.163.101.225:1234/968553163
 吉林乡村频道,http://60.163.101.225:1234/968553176
