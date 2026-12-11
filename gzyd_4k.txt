@@ -1,6 +1,317 @@
 4K超高清,#genre#
+河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
+湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+苏州4K,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+欢笑剧场4K,http://demo.medrun.cn:4022/rtp/233.18.204.115:5140#http://800128.xyz:62888/rtp/233.18.204.115:5140
+江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
 央视,#genre#
+CCTV1,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.86:5146#http://home.szjim.top:4000/rtp/239.77.1.17:5146
+CCTV2,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.137:5146#http://61.145.188.90:50055/rtp/239.77.0.137:5146
+CCTV3,http://demo.lbs.eeue.net:8888/rtp/239.77.0.169:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.169:5146
+CCTV4,http://demo.lbs.eeue.net:8888/rtp/239.77.1.163:5146#http://121.10.7.16:4000/rtp/239.77.0.78:5146
+CCTV-4美洲高清,http://61.145.188.90:50055/rtp/239.253.43.121:5146#http://121.10.7.16:4000/rtp/239.253.43.121:5146
+CCTV-4欧洲高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.120:5146#http://61.145.188.90:50055/rtp/239.253.43.120:5146
+CCTV5,http://121.10.7.16:4000/rtp/239.77.0.170:5146#http://800128.xyz:62888/rtp/233.18.204.71:5140
+CCTV5+,http://demo.lbs.eeue.net:8888/rtp/239.77.1.31:5146#http://121.10.7.16:4000/rtp/239.77.1.31:5146
+CCTV6,http://121.10.7.16:4000/rtp/239.77.0.171:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.171:5146
+CCTV7,http://121.10.7.16:4000/rtp/239.77.1.159:5146#http://61.145.188.90:50055/rtp/239.77.0.138:5146
+CCTV8,http://121.10.7.16:4000/rtp/239.77.0.172:5146#http://61.145.188.90:50055/rtp/239.77.0.172:5146
+CCTV9,http://demo.lbs.eeue.net:8888/rtp/239.77.1.160:5146#http://61.145.188.90:50055/rtp/239.77.0.135:5146
+CCTV10,http://121.10.7.16:4000/rtp/239.77.0.134:5146#http://61.145.188.90:50055/rtp/239.77.0.134:5146
+CCTV11,http://demo.medrun.cn:4022/rtp/233.18.204.77:5140#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.238:5146
+CCTV12,http://121.10.7.16:4000/rtp/239.77.0.136:5146#http://demo.medrun.cn:4022/rtp/233.18.204.78:5140
+CCTV13,http://121.10.7.16:4000/rtp/239.77.0.188:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.188:5146
+CCTV14,http://121.10.7.16:4000/rtp/239.77.0.133:5146#http://121.10.7.16:4000/rtp/239.77.1.161:5146
+CCTV15,http://demo.medrun.cn:4022/rtp/233.18.204.81:5140#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.239:5146
+CCTV16,http://121.10.7.16:4000/rtp/239.77.0.165:5146#http://demo.medrun.cn:4022/rtp/233.18.204.82:5140
+CCTV-17高清,http://121.10.7.16:4000/rtp/239.77.1.121:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.198:5146
 卫视,#genre#
+湖南卫视,http://tools.hnwsx.cn:802/rtp/239.76.253.100:9000
+湖南卫视高清 12M,http://220.169.100.41:10087/rtp/239.76.252.115:9000#http://0000505.xyz:8888/rtp/239.76.252.115:9000
+浙江卫视,http://121.10.7.16:4000/rtp/239.77.0.89:5146#http://61.145.188.90:50055/rtp/239.77.1.33:5146
+江苏卫视,http://61.145.188.90:50055/rtp/239.77.0.90:5146
+东方卫视,http://demo.medrun.cn:4022/rtp/233.18.204.51:5140#http://demo.lbs.eeue.net:8888/rtp/239.77.0.98:5146
+BRTV北京卫视,http://home.chyyun.com:33988/rtp/233.18.204.87:5140#http://demo.medrun.cn:4022/rtp/233.18.204.87:5140
+北京卫视高清,http://demo.lbs.eeue.net:8888/rtp/239.77.1.151:5146#http://121.10.7.16:4000/rtp/239.77.1.4:5146
+安徽卫视,http://demo.lbs.eeue.net:8888/rtp/239.77.1.92:5146#http://121.10.7.16:4000/rtp/239.77.0.183:5146
+山东卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.94:5146#http://demo.medrun.cn:4022/rtp/233.18.204.91:5140
+广东卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.166:5146#http://61.145.188.90:50055/rtp/239.77.1.152:5146
+深圳卫视,http://121.10.7.16:4000/rtp/239.77.1.148:5146#http://home.szjim.top:4000/rtp/239.77.1.3:5146
+四川卫视,http://893224162.synology.me:8188/rtp/239.94.0.115:5140#http://demo.medrun.cn:4022/rtp/233.18.204.99:5140
+湖北卫视,http://demo.lbs.eeue.net:8888/rtp/239.77.0.128:5146#http://demo.lbs.eeue.net:8888/rtp/239.77.1.174:5146
+河南卫视,http://demo.medrun.cn:4022/rtp/233.18.204.105:5140#http://home.chyyun.com:33988/rtp/233.18.204.105:5140
+河北卫视,http://demo.lbs.eeue.net:8888/rtp/239.77.0.148:5146#http://demo.medrun.cn:4022/rtp/233.18.204.103:5140
+江西卫视,http://121.10.7.16:4000/rtp/239.77.0.149:5146#http://demo.lbs.eeue.net:8888/rtp/239.77.0.149:5146
+东南卫视,http://demo.lbs.eeue.net:8888/rtp/239.77.1.104:5146#http://home.chyyun.com:33988/rtp/233.18.204.94:5140
+福建东南卫视高清,http://121.10.7.16:4000/rtp/239.77.0.146:5146#http://61.145.188.90:50055/rtp/239.77.0.146:5146
+辽宁卫视,http://121.10.7.16:4000/rtp/239.77.1.103:5146#http://121.10.7.16:4000/rtp/239.77.0.123:5146
+黑龙江卫视,http://121.10.7.16:4000/rtp/239.77.0.124:5146#http://121.10.7.16:4000/rtp/239.77.1.179:5146
+吉林卫视,http://home.chyyun.com:33988/rtp/233.18.204.108:5140#http://demo.medrun.cn:4022/rtp/233.18.204.108:5140
+山西卫视,http://893224162.synology.me:8188/rtp/239.94.0.93:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.93:5140
+陕西卫视,http://893224162.synology.me:8188/rtp/239.94.0.92:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.92:5140
+甘肃卫视,http://demo.medrun.cn:4022/rtp/233.18.204.110:5140#http://893224162.synology.me:8188/rtp/239.94.0.99:5140
+青海卫视,http://demo.lbs.eeue.net:8888/rtp/239.253.43.125:5146#http://demo.medrun.cn:4022/rtp/233.18.204.112:5140
+新疆卫视,http://tony.f3322.net:4023/rtp/233.50.202.46:5140#http://t.zjhuct.icu:8888/rtp/233.50.202.46:5140
+云南卫视,http://demo.lbs.eeue.net:8888/rtp/239.253.43.100:5146#http://61.145.188.90:50055/rtp/239.253.43.100:5146
+贵州卫视,http://demo.lbs.eeue.net:8888/rtp/239.77.0.230:5146#http://demo.medrun.cn:4022/rtp/233.18.204.101:5140
+广西卫视,http://demo.lbs.eeue.net:8888/rtp/239.253.43.36:5146#http://demo.medrun.cn:4022/rtp/233.18.204.107:5140
+海南卫视,http://demo.lbs.eeue.net:8888/rtp/239.253.43.35:5146#http://demo.medrun.cn:4022/rtp/233.18.204.102:5140
+重庆卫视,http://demo.lbs.eeue.net:8888/rtp/239.77.0.182:5146#http://demo.medrun.cn:4022/rtp/233.18.204.100:5140
+三沙卫视,http://61.145.188.90:50055/rtp/239.253.43.113:5146#http://893224162.synology.me:8188/rtp/239.94.0.105:5140
+兵团卫视,http://tony.f3322.net:4023/rtp/233.50.202.44:5140#http://893224162.synology.me:8188/rtp/239.94.0.102:5140
+康巴卫视,http://893224162.synology.me:8188/rtp/239.94.0.78:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.78:5140
+安多卫视,http://893224162.synology.me:8188/rtp/239.94.0.110:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.110:5140
+大湾区卫视高清,http://61.145.188.90:50055/rtp/239.77.0.215:5146#http://121.10.7.16:4000/rtp/239.77.0.215:5146
+钱江卫视,http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/rtp/233.50.201.132:5140#http://tony.f3322.net:4023/rtp/233.50.201.132:5140
 地方频道,#genre#
+都市剧场,http://125.123.141.122:44022/rtp/233.50.200.11:5140#http://tony.f3322.net:4023/rtp/233.50.201.190:5140
+快乐垂钓,http://demo.medrun.cn:4022/rtp/233.18.204.42:5140#http://800128.xyz:62888/rtp/233.18.204.42:5140
+游戏风云,http://demo.medrun.cn:4022/rtp/233.18.204.44:5140#http://800128.xyz:62888/rtp/233.18.204.44:5140
+生活时尚,http://www.slq888.cn:9999/rtp/233.50.200.15:5140#http://t.zjhuct.icu:8888/rtp/233.50.200.15:5140
+动漫秀场,http://800128.xyz:62888/rtp/233.18.204.46:5140#http://demo.medrun.cn:4022/rtp/233.18.204.46:5140
+乐游,http://demo.medrun.cn:4022/rtp/233.18.204.47:5140#http://home.chyyun.com:33988/rtp/233.18.204.47:5140
+法治天地,http://demo.medrun.cn:4022/rtp/233.18.204.49:5140#http://www.slq888.cn:9999/rtp/233.50.201.191:5140
+东方财经,http://demo.medrun.cn:4022/rtp/233.18.204.65:5140#http://home.chyyun.com:33988/rtp/233.18.204.65:5140
+CCTTV3,http://demo.medrun.cn:4022/rtp/233.18.204.69:5140#http://800128.xyz:62888/rtp/233.18.204.69:5140
+CETV1,http://800128.xyz:62888/rtp/233.18.204.98:5140#http://demo.medrun.cn:4022/rtp/233.18.204.98:5140
+东方影视,http://demo.medrun.cn:4022/rtp/233.18.204.55:5140#http://home.chyyun.com:33988/rtp/233.18.204.55:5140
+新闻综合,http://893224162.synology.me:8188/rtp/239.94.0.166:5140#http://demo.medrun.cn:4022/rtp/233.18.204.57:5140
+五星体育,http://demo.medrun.cn:4022/rtp/233.18.204.58:5140#http://home.chyyun.com:33988/rtp/233.18.204.58:5140
+长助理,http://home.chyyun.com:33988/rtp/233.18.204.59:5140#http://demo.medrun.cn:4022/rtp/233.18.204.59:5140
+北京卡酷,http://demo.medrun.cn:4022/rtp/233.18.204.109:5140#http://home.chyyun.com:33988/rtp/233.18.204.109:5140
+CETV4,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.114:5146#http://demo.medrun.cn:4022/rtp/233.18.204.111:5140
+金鹰卡通,http://220.169.100.41:10087/rtp/239.76.253.107:9000#http://demo.medrun.cn:4022/rtp/233.18.204.113:5140
+BRTV,http://893224162.synology.me:8188/rtp/239.94.0.65:5140#http://893224162.synology.me:8188/rtp/239.94.0.109:5140
+经济,http://893224162.synology.me:8188/rtp/239.94.0.70:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.70:5140
+文化旅游,http://893224162.synology.me:8188/rtp/239.94.0.71:5140#http://xmzj.f3322.net:8188/rtp/239.94.0.71:5140
+新闻,http://893224162.synology.me:8188/rtp/239.94.0.72:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.72:5140
+影视文艺,http://893224162.synology.me:8188/rtp/239.94.0.73:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.73:5140
+星空购物,http://893224162.synology.me:8188/rtp/239.94.0.74:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.74:5140
+SCTV7,http://893224162.synology.me:8188/rtp/239.94.0.75:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.75:5140
+科教,http://893224162.synology.me:8188/rtp/239.94.0.76:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.76:5140
+四川乡村,http://893224162.synology.me:8188/rtp/239.94.0.77:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.77:5140
+中国交通,http://893224162.synology.me:8188/rtp/239.94.0.87:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.87:5140
+INNTV,http://893224162.synology.me:8188/rtp/239.94.0.94:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.94:5140
+宁夏,http://t.zjhuct.icu:8888/rtp/233.50.202.45:5140#http://893224162.synology.me:8188/rtp/239.94.0.96:5140
+XZTV,http://t.zjhuct.icu:8888/rtp/233.50.202.43:5140#http://xnnas.com:4023/rtp/233.50.202.43:5140
+峨眉电影,http://893224162.synology.me:8188/rtp/239.94.0.103:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.103:5140
+XAMENSIAR,http://893224162.synology.me:8188/rtp/239.94.0.104:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.104:5140
+父,http://893224162.synology.me:8188/rtp/239.94.0.106:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.106:5140
+抢购,http://893224162.synology.me:8188/rtp/239.94.0.107:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.107:5140
+CDTV1,http://893224162.synology.me:8188/rtp/239.94.0.154:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.154:5140
+内江综合,http://893224162.synology.me:8188/rtp/239.94.0.164:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.164:5140
+德阳文旅科教,http://893224162.synology.me:8188/rtp/239.94.0.165:5140#http://onlyoffice.yzs10000.com:17777/rtp/239.94.0.165:5140
+综合,http://893224162.synology.me:8188/rtp/239.94.0.167:5140#http://893224162.synology.me:8188/rtp/239.94.0.169:5140
+眉山综合,http://893224162.synology.me:8188/rtp/239.94.0.170:5140#http://yulang132.cn:58888/rtp/239.94.0.170:5140
+公共,http://893224162.synology.me:8188/rtp/239.94.0.172:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.172:5140
+文旅乡村,http://893224162.synology.me:8188/rtp/239.94.0.174:5140#http://nas.yzs10000.com:17777/rtp/239.94.0.174:5140
+广东珠江超清,http://demo.lbs.eeue.net:8888/rtp/239.77.0.114:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.114:5146
+广东新闻高清,http://demo.lbs.eeue.net:8888/rtp/239.77.0.173:5146#http://61.145.188.90:50055/rtp/239.77.0.173:5146
+广东少儿高清,http://121.10.7.16:4000/rtp/239.77.0.250:5146#http://demo.lbs.eeue.net:8888/rtp/239.77.0.250:5146
+嘉佳卡通高清,http://121.10.7.16:4000/rtp/239.77.0.179:5146#http://demo.lbs.eeue.net:8888/rtp/239.77.0.179:5146
+岭南戏曲高清,http://demo.lbs.eeue.net:8888/rtp/239.77.0.122:5146#http://home.szjim.top:4000/rtp/239.77.0.122:5146
+广州综合高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.71:5146#http://121.10.7.16:4000/rtp/239.253.43.71:5146
+广州新闻高清,http://121.10.7.16:4000/rtp/239.253.43.72:5146#http://home.szjim.top:4000/rtp/239.253.43.72:5146
+湛江新闻综合高清,http://demo.lbs.eeue.net:8888/rtp/239.77.0.141:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.141:5146
+汕尾新闻综合高清,http://121.10.7.16:4000/rtp/239.77.0.25:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.25:5146
+HZTV-2高清,http://demo.lbs.eeue.net:8888/rtp/239.77.1.233:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.233:5146
+珠海-1高清,http://demo.lbs.eeue.net:8888/rtp/239.77.0.155:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.155:5146
+河源综合高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.213:5146#http://61.145.188.90:50055/rtp/239.253.43.213:5146
+云浮综合高清,http://121.10.7.16:4000/rtp/239.77.0.253:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.253:5146
+茂名综合高清,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.206:5146#http://61.145.188.90:50055/rtp/239.77.0.206:5146
+汕头综合高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.45:5146#http://121.10.7.16:4000/rtp/239.253.43.45:5146
+汕头经济生活高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.46:5146#http://61.145.188.90:50055/rtp/239.253.43.46:5146
+佛山综合高清,http://121.10.7.16:4000/rtp/239.253.43.57:5146#http://61.145.188.90:50055/rtp/239.253.43.57:5146
+梅州-1高清,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.123:5146#http://121.10.7.16:4000/rtp/239.253.43.123:5146
+兵器科技高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.18:5146#http://home.szjim.top:4000/rtp/239.253.43.18:5146
+电视指南高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.10:5146#http://121.10.7.16:4000/rtp/239.253.43.19:5146
+风云足球高清,http://61.145.188.90:50055/rtp/239.253.43.20:5146#http://61.145.188.90:50055/rtp/239.253.43.14:5146
+央视台球高清,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.11:5146#http://61.145.188.90:50055/rtp/239.253.43.11:5146
+高尔夫网球高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.22:5146#http://home.szjim.top:4000/rtp/239.253.43.22:5146
+女性时尚高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.23:5146#http://61.145.188.90:50055/rtp/239.253.43.8:5146
+世界地理高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.7:5146#http://61.145.188.90:50055/rtp/239.253.43.7:5146
+怀旧剧场高清,http://demo.lbs.eeue.net:8888/rtp/239.253.43.25:5146#http://home.szjim.top:4000/rtp/239.253.43.25:5146
+风云剧场高清,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.16:5146#http://home.szjim.top:4000/rtp/239.253.43.16:5146
+央视文化精品高清,http://121.10.7.16:4000/rtp/239.253.43.27:5146#http://61.145.188.90:50055/rtp/239.253.43.13:5146
+风云音乐高清,http://121.10.7.16:4000/rtp/239.253.43.6:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.29:5146
+金鹰纪实,http://demo.lbs.eeue.net:8888/rtp/239.77.1.217:5146#http://demo.medrun.cn:4022/rtp/233.18.204.104:5140
+求索纪录高清,http://demo.lbs.eeue.net:8888/rtp/239.77.0.21:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.21:5146
+求索生活高清,http://demo.lbs.eeue.net:8888/rtp/239.77.0.153:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.153:5146
+武术世界高清,http://demo.lbs.eeue.net:8888/rtp/239.77.1.108:5146#http://121.10.7.16:4000/rtp/239.77.1.108:5146
+广东民生高清,http://121.10.7.16:4000/rtp/239.77.0.225:5146#http://61.145.188.90:50055/rtp/239.77.0.225:5146
+广东体育高清-测试,http://61.145.188.90:50055/rtp/239.77.0.112:5146#http://home.szjim.top:4000/rtp/239.77.0.112:5146
+广东体育超清,http://121.10.7.16:4000/rtp/239.77.0.168:5146#http://61.145.188.90:50055/rtp/239.77.0.168:5146
+经济科教高清,http://121.10.7.16:4000/rtp/239.77.0.167:5146#http://home.szjim.top:4000/rtp/239.77.0.167:5146
+广东影视高清,http://121.10.7.16:4000/rtp/239.77.0.217:5146#http://61.145.188.90:50055/rtp/239.77.0.217:5146
+深圳都市频道高清,http://121.10.7.16:4000/rtp/239.77.1.124:5146#http://home.szjim.top:4000/rtp/239.77.1.124:5146
+深圳少儿频道高清,http://121.10.7.16:4000/rtp/239.77.1.244:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.244:5146
+深圳龙岗频道高清,http://121.10.7.16:4000/rtp/239.77.1.223:5146#http://61.145.188.90:50055/rtp/239.77.1.223:5146
+深圳宜和购物高清,http://121.10.7.16:4000/rtp/239.77.1.87:5146#http://61.145.188.90:50055/rtp/239.77.1.87:5146
+韶关新闻综合高清,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.117:5146#http://61.145.188.90:50055/rtp/239.77.0.117:5146
+揭阳综合高清,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.229:5146#http://61.145.188.90:50055/rtp/239.77.0.229:5146
+清远新闻综合高清,http://121.10.7.16:4000/rtp/239.253.43.33:5146#http://61.145.188.90:50055/rtp/239.253.43.33:5146
+佛山公共高清,http://121.10.7.16:4000/rtp/239.253.43.53:5146#http://61.145.188.90:50055/rtp/239.253.43.53:5146
+佛山顺德高清,http://121.10.7.16:4000/rtp/239.253.43.55:5146#http://61.145.188.90:50055/rtp/239.253.43.55:5146
+东莞新闻综合高清,http://121.10.7.16:4000/rtp/239.253.43.104:5146#http://61.145.188.90:50055/rtp/239.253.43.104:5146
+潮州综合高清,http://rfx2025.shunderen.top:2345/rtp/239.253.43.70:5146#http://61.145.188.90:50055/rtp/239.253.43.70:5146
+潮州民生高清,http://121.10.7.16:4000/rtp/239.253.43.75:5146#http://rfx2025.shunderen.top:2345/rtp/239.253.43.75:5146
+客家生活高清,http://121.10.7.16:4000/rtp/239.253.43.124:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.124:5146
+第一剧场高清,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.15:5146#http://61.145.188.90:50055/rtp/239.253.43.28:5146
+早期教育高清,http://rfx2025.shunderen.top:2345/rtp/239.77.0.180:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.180:5146
+金鹰纪实高清测试,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.160:5146#http://61.145.188.90:50055/rtp/239.77.0.160:5146
+文物宝库高清,http://121.10.7.16:4000/rtp/239.77.1.120:5146#http://home.szjim.top:4000/rtp/239.77.1.120:5146
+江苏城市HD,http://kd3.gcc125.top:6888/rtp/239.49.8.107:8000#http://mail.ck.wiki:4022/rtp/239.49.8.107:8000
+江苏综艺HD,http://kd2.gcc125.top:6888/rtp/239.49.8.108:8000#http://kd1.gcc125.top:6888/rtp/239.49.8.108:8000
+江苏体育休闲HD,http://kd1.gcc125.top:6888/rtp/239.49.8.117:8000#http://mail.ck.wiki:4022/rtp/239.49.8.117:8000
+江苏新闻HD,http://www.yzddy.top:8800/rtp/239.49.8.120:8000#http://mail.ck.wiki:4022/rtp/239.49.8.120:8000
+动漫场,http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/rtp/233.50.201.184:5140#http://125.123.141.122:44022/rtp/233.50.200.12:5140
+NBTV1,http://www.nlmxy.top:4000/rtp/233.50.201.168:5140#http://xnnas.com:4023/rtp/233.50.201.168:5140
+杭州综合,http://t.zjhuct.icu:8888/rtp/233.50.201.173:5140#http://nas.dous.cc:4023/rtp/233.50.201.173:5140
+生活,http://t.zjhuct.icu:8888/rtp/233.50.201.175:5140#http://xnnas.com:4023/rtp/233.50.201.175:5140
+影视,http://www.nlmxy.top:4000/rtp/233.50.201.176:5140#http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/rtp/233.50.201.176:5140
+青少体育,http://www.slq888.cn:9999/rtp/233.50.201.177:5140#http://t.zjhuct.icu:8888/rtp/233.50.201.177:5140
+NBTV2,http://t.zjhuct.icu:8888/rtp/233.50.201.178:5140#http://xnnas.com:4023/rtp/233.50.201.178:5140
+NBTV3,http://www.nlmxy.top:4000/rtp/233.50.201.179:5140#http://tony.f3322.net:4023/rtp/233.50.201.179:5140
+NBTV4,http://t.zjhuct.icu:8888/rtp/233.50.201.180:5140#http://tony.f3322.net:4023/rtp/233.50.201.154:5140
+440,http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/rtp/233.50.201.183:5140#http://tony.f3322.net:4023/rtp/233.50.201.183:5140
+金色学堂,http://demo.medrun.cn:4022/rtp/233.18.204.66:5140#http://www.slq888.cn:9999/rtp/233.50.201.186:5140
+条频超道员日,http://www.slq888.cn:9999/rtp/233.50.201.188:5140#http://t.zjhuct.icu:8888/rtp/233.50.201.188:5140
+CCV13,http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/rtp/233.50.201.246:5140#http://t.zjhuct.icu:8888/rtp/233.50.201.246:5140
+CCTTV9,http://www.slq888.cn:9999/rtp/233.50.200.23:5140#http://www.nlmxy.top:4000/rtp/233.50.200.23:5140
+滋鲜鲜足100天T,http://www.slq888.cn:9999/rtp/233.50.201.195:5140#http://xnnas.com:4023/rtp/233.50.201.195:5140
+CCTTV2,http://www.slq888.cn:9999/rtp/233.50.200.25:5140#http://xnnas.com:4023/rtp/233.50.200.25:5140
+经济生活,http://nas.dous.cc:4023/rtp/233.50.201.133:5140#http://www.slq888.cn:9999/rtp/233.50.201.133:5140
+欢笑剧场4,http://www.slq888.cn:9999/rtp/233.50.201.189:5140#http://nas.dous.cc:4023/rtp/233.50.201.189:5140
+湖南爱晚高清 12M,http://0000505.xyz:8888/rtp/239.76.252.123:9000#http://220.169.100.41:10087/rtp/239.76.252.123:9000
+湖南娱乐高清 12M,http://220.169.100.41:10087/rtp/239.76.252.121:9000#http://tools.hnwsx.cn:802/rtp/239.76.252.121:9000
+湖南国际高清 12M,http://0000505.xyz:8888/rtp/239.76.252.124:9000#http://220.169.100.41:10087/rtp/239.76.252.124:9000
+金鹰纪实高清 12M,http://tools.hnwsx.cn:802/rtp/239.76.252.122:9000#http://220.169.100.41:10087/rtp/239.76.252.122:9000
+金鹰卡通高清 12M,http://tools.hnwsx.cn:802/rtp/239.76.252.120:9000#http://220.169.100.41:10087/rtp/239.76.252.120:9000
+湖南国际高清,http://tools.hnwsx.cn:802/rtp/239.76.253.102:9000#http://220.169.100.41:10087/rtp/239.76.253.102:9000
+长沙新闻综合高清,http://220.169.100.41:10087/rtp/239.76.253.121:9000#http://tools.hnwsx.cn:802/rtp/239.76.253.121:9000
+长沙政法高清,http://tools.hnwsx.cn:802/rtp/239.76.253.122:9000#http://220.169.100.41:10087/rtp/239.76.253.122:9000
+衡阳公共高清,http://tools.hnwsx.cn:802/rtp/239.76.255.14:9000#http://220.169.100.41:10087/rtp/239.76.255.14:9000
+津市高清,http://tools.hnwsx.cn:802/rtp/239.76.255.30:9000#http://220.169.100.41:10087/rtp/239.76.255.30:9000
+湖南经视高清 12M,http://220.169.100.41:10087/rtp/239.76.252.116:9000#http://tools.hnwsx.cn:802/rtp/239.76.252.116:9000
+湖南都市高清 12M,http://tools.hnwsx.cn:802/rtp/239.76.252.117:9000#http://220.169.100.41:10087/rtp/239.76.252.117:9000
+湖南电视剧高清 12M,http://tools.hnwsx.cn:802/rtp/239.76.252.118:9000#http://220.169.100.41:10087/rtp/239.76.252.118:9000
+湖南电影高清 12M,http://220.169.100.41:10087/rtp/239.76.252.119:9000#http://tools.hnwsx.cn:802/rtp/239.76.252.119:9000
+湖南教育高清,http://tools.hnwsx.cn:802/rtp/239.76.252.233:9000#http://220.169.100.41:10087/rtp/239.76.252.233:9000
+浏阳新闻高清,http://tools.hnwsx.cn:802/rtp/239.76.255.6:9000#http://220.169.100.41:10087/rtp/239.76.255.6:9000
+湘西公共高清,http://220.169.100.41:10087/rtp/239.76.252.209:9000#http://tools.hnwsx.cn:802/rtp/239.76.252.209:9000
+湘西新闻综合高清,http://tools.hnwsx.cn:802/rtp/239.76.252.208:9000#http://220.169.100.41:10087/rtp/239.76.252.208:9000
+衡阳新闻综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.13:9000#http://220.169.100.41:10087/rtp/239.76.255.13:9000
+衡阳县电视台高清,http://tools.hnwsx.cn:802/rtp/239.76.255.26:9000#http://220.169.100.41:10087/rtp/239.76.255.26:9000
+邵阳公共高清,http://tools.hnwsx.cn:802/rtp/239.76.255.22:9000#http://220.169.100.41:10087/rtp/239.76.255.22:9000
+邵阳新闻综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.21:9000#http://220.169.100.41:10087/rtp/239.76.255.21:9000
+娄底综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.18:9000#http://220.169.100.41:10087/rtp/239.76.255.18:9000
+郴州新闻综合高清,http://220.169.100.41:10087/rtp/239.76.253.75:9000#http://tools.hnwsx.cn:802/rtp/239.76.253.75:9000
+张家界新闻综合高清,http://tools.hnwsx.cn:802/rtp/239.76.252.234:9000#http://220.169.100.41:10087/rtp/239.76.252.234:9000
+怀化新闻综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.12:9000#http://220.169.100.41:10087/rtp/239.76.255.12:9000
+常德新闻综合高清,http://220.169.100.41:10087/rtp/239.76.255.10:9000#http://tools.hnwsx.cn:802/rtp/239.76.255.10:9000
+永州新闻综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.23:9000#http://220.169.100.41:10087/rtp/239.76.255.23:9000
+溆浦综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.25:9000#http://220.169.100.41:10087/rtp/239.76.255.25:9000
+武冈综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.29:9000#http://220.169.100.41:10087/rtp/239.76.255.29:9000
+新化高清,http://tools.hnwsx.cn:802/rtp/239.76.255.31:9000#http://220.169.100.41:10087/rtp/239.76.255.31:9000
+桂东融媒高清,http://tools.hnwsx.cn:802/rtp/239.76.253.231:9000#http://220.169.100.41:10087/rtp/239.76.253.231:9000
+道县综合高清,http://tools.hnwsx.cn:802/rtp/239.76.255.28:9000#http://220.169.100.41:10087/rtp/239.76.255.28:9000
+NXTV高清,http://220.169.100.41:10087/rtp/239.76.255.57:9000#http://tools.hnwsx.cn:802/rtp/239.76.255.57:9000
+东方都市,http://demo.medrun.cn:4022/rtp/233.18.204.53:5140#http://cloud.sunrisecom.cn:8888/rtp/233.18.204.53:5140
+哈哈炫动,http://demo.medrun.cn:4022/rtp/233.18.204.54:5140#http://cloud.sunrisecom.wang:8888/rtp/233.18.204.54:5140
+深圳电视剧频道高清,http://121.10.7.16:4000/rtp/239.77.1.177:5146#http://61.145.188.90:50055/rtp/239.77.1.177:5146
+江门综合高清,http://121.10.7.16:4000/rtp/239.77.0.201:5146#http://61.145.188.90:50055/rtp/239.77.0.201:5146
+HZTV-1高清,http://121.10.7.16:4000/rtp/239.77.1.232:5146#http://61.145.188.90:50055/rtp/239.77.1.232:5146
+肇庆综合高清,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.1:5146#http://121.10.7.16:4000/rtp/239.253.43.1:5146
+佛山南海高清,http://121.10.7.16:4000/rtp/239.253.43.54:5146#http://61.145.188.90:50055/rtp/239.253.43.54:5146
+中山综合高清,http://121.10.7.16:4000/rtp/239.253.43.62:5146#http://61.145.188.90:50055/rtp/239.253.43.62:5146
+中国教育-1高清,http://121.10.7.16:4000/rtp/239.77.0.200:5146#http://61.145.188.90:50055/rtp/239.77.0.200:5146
+爱体育高清,http://121.10.7.16:4000/rtp/239.77.1.116:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.116:5146
+江苏教育HD,http://www.yzddy.top:8800/rtp/239.49.8.122:8000#http://home.amucn.net:8800/rtp/239.49.8.122:8000
+江苏影视HD,http://www.yzddy.top:8800/rtp/239.49.8.118:8000
+江苏优漫卡通HD,http://www.yzddy.top:8800/rtp/239.49.8.119:8000
 港澳台,#genre#
+翡翠台,http://61.145.188.90:50055/rtp/239.77.1.107:5146#http://demo.lbs.eeue.net:8888/rtp/239.77.1.107:5146
+明珠台,http://demo.lbs.eeue.net:8888/rtp/239.77.1.189:5146#http://61.145.188.90:50055/rtp/239.77.1.189:5146
+凤凰中文,http://tools.hnwsx.cn:802/rtp/239.76.253.134:9000#http://220.169.100.41:10087/rtp/239.76.253.134:9000
+凤凰资讯,http://tools.hnwsx.cn:802/rtp/239.76.253.135:9000#http://220.169.100.41:10087/rtp/239.76.253.135:9000
+明珠,http://nas.dous.cc:4023/rtp/233.50.201.174:5140#http://t.zjhuct.icu:8888/rtp/233.50.201.174:5140
+港台电视31,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
+港台电视32,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
+凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8#http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
+台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+The Now Network (480p) [Not 24/7],https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8
+NowMedia Television Spanish (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
+特种兵之火凤凰,https://live.metshop.top/huya/29982636
 美国,#genre#
+CNN International,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+NBC LX Home (720p),https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8#https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
+NBC News NOW (1080p),https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003#https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
+NBC Sports NOW (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+ABC News Live,https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
+ESPN HD (720p),http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+Fox News Radio (720p),https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
+Hallmark Movies & More (1080p),https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+ABC News Live 4 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
+ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
+ABC News Live 3 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+ABC News Live 2 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
+Fox Sports 1 (720p),http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+CNN en Espanol (1080p),https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
+NBC 5 Chicago Live News (1080p),https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
+ESPN 2 HD (720p),http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+ABC News Live 7 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
+History Asia (720p),https://freem3u.xyz/api/live/play.m3u8?vid=9856
+ABC News Live 1 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+PBS Kids (720p),https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+ABC News Live 6 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
+ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
+ABC News Live 5 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
+Fox Business Network (480p),https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
+NFL Network (576p),https://tvsen6.aynaott.com/nfl/index.m3u8
+Discovery Family (720p),https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
+CNN (720p),https://tvsen6.aynaott.com/cnn/index.m3u8
+Fox News Channel (1080p),https://tvsen6.aynaott.com/foxnews/index.m3u8
+AMC音乐,https://AMChls.wns.live/hls/stream.m3u8
+OWN (720p),http://23.237.104.106:8080/USA_OWN/index.m3u8
+MTV (1080p),http://23.237.104.106:8080/USA_MTV/index.m3u8
+IFC (1080p),http://23.237.104.106:8080/USA_IFC/index.m3u8
+Bravo (720p),http://41.205.93.154/BRAVO/index.m3u8
+NBA TV (720p),http://23.237.104.106:8080/USA_NBA/index.m3u8
+MTV Live (1080p),http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+Starz West (720p),http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+Fox Weather (720p),https://247wlive.foxweather.com/stream/index.m3u8
+Cinemax West (720p),http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+Bloomberg TV (720p),https://mumbai-edge.smartplaytv.in/Bloomberg/index.m3u8
+TNT Novelas (1080p),http://190.93.224.42/TNT-NOVELAS/index.m3u8
+Food Network (720p),http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+Animal Planet (720p),http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+Cinemax Hits (1080p),http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+Starz Comedy (1080p),http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+Discovery Turbo (720p),http://41.205.93.154/ESPNNEWS/index.m3u8
+PBS Kids Hawaii (720p),https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+Cartoon Cartoons (720p),https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+Discovery World (1080p),http://168.196.127.137:6001/play/a097/index.m3u8
+Telemundo Internacional,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
+Cinemax Classics (1080p),http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+FX Latin America (1080p),http://190.93.224.42/FX/index.m3u8
+AMC Series Latin America,http://45.5.118.231:5001/stream/41/index.m3u8
+A&E Latin America (1080p),http://138.121.15.230:9002/A&E/index.m3u8
+HGTV Latin America (720p),https://streaming.onnethn.com/HGTV/index.m3u8
+HBO Latin America (1080p),https://streaming.onnethn.com/HBO/playlist.m3u8
+Paramount Network (1080p),http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+TNT Latin America (1080p),http://45.171.64.30:6060/play/a03i/index.m3u8
+MTV Latin America (1080p),https://streaming.onnethn.com/MTV/playlist.m3u8
+CND Film Discovery Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+History Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+Showtime Family Zone (720p),http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+Starz Kids & Family (1080p),http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+The Weather Channel (1080p),https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
+Crime + Investigation (720p),http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+TVS Hollywood History (582p),https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+Cinemax Latin America (720p),https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+History Latin America (1080p),http://190.93.224.42/HISTORY/index.m3u8
+HBO 2 Latin America HD (1080p),http://45.171.64.30:6060/play/a00i/index.m3u8
+History 2 Latin America (1080p),http://190.93.224.42/HISTORY-2/index.m3u8
