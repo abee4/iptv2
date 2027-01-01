@@ -2,17 +2,18 @@
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-欢笑剧场4K,http://demo.medrun.cn:4022/rtp/233.18.204.115:5140
+欢笑剧场4K,http://demo.medrun.cn:4022/rtp/233.18.204.115:5140#http://122.246.147.87:8188/rtp/233.50.200.52:5140
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
+CCTV4K,http://1.56.158.52:4022/rtp/229.58.190.228:5000#http://183.30.201.19:10002/rtp/239.77.1.180:5146#http://122.246.147.87:8188/rtp/233.50.201.226:5140
 央视,#genre#
 CCTV1,http://home.szjim.top:4000/rtp/239.77.1.17:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.86:5146
 CCTV2,http://61.145.188.90:50055/rtp/239.77.0.137:5146#http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.137:5146
 CCTV3,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.169:5146
 CCTV4,http://121.10.7.16:4000/rtp/239.77.0.78:5146
-CCTV-4美洲高清,http://61.145.188.90:50055/rtp/239.253.43.121:5146
-CCTV-4欧洲高清,http://61.145.188.90:50055/rtp/239.253.43.120:5146
+CCTV-4美洲高清,http://61.145.188.90:50055/rtp/239.253.43.121:5146#http://183.30.201.19:10002/rtp/239.253.43.121:5146
+CCTV-4欧洲高清,http://61.145.188.90:50055/rtp/239.253.43.120:5146#http://183.30.201.19:10002/rtp/239.253.43.120:5146#http://111.193.236.253:23234/rtp/239.3.1.213:4220
 CCTV5,http://800128.xyz:62888/rtp/233.18.204.71:5140#http://121.10.7.16:4000/rtp/239.77.0.170:5146
-CCTV5+,http://121.10.7.16:4000/rtp/239.77.1.31:5146
+CCTV5+,http://121.10.7.16:4000/rtp/239.77.1.31:5146#http://183.30.201.19:10002/rtp/239.77.1.31:5146#http://122.246.147.87:8188/rtp/233.50.201.220:5140#http://39.89.25.122:4001/rtp/239.253.254.80:8000#http://27.8.16.119:10000/rtp/225.0.4.73:7980#http://183.30.201.19:10002/rtp/239.77.0.87:5146#http://server.juzhijian.com:8822/rtp/239.16.20.5:10050#http://1.56.158.52:4022/rtp/229.58.190.154:5000#http://101.27.19.160:4080/hls/16/index.m3u8#http://server.juzhijian.com:8822/rtp/239.16.10.3:2000#http://180.165.7.14:4022/rtp/233.18.204.67:5140#http://171.213.217.255:4000/rtp/239.94.0.23:5140
 CCTV6,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.171:5146
 CCTV7,http://61.145.188.90:50055/rtp/239.77.0.138:5146
 CCTV7国防军事,http://www.frankgb.cn:4022/udp/239.49.0.126:8000#http://36.110.54.118:866/hls/7/index.m3u8
@@ -27,8 +28,8 @@ CCTV15,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-H
 CCTV16,http://121.10.7.16:4000/rtp/239.77.0.165:5146#http://demo.medrun.cn:4022/rtp/233.18.204.82:5140
 CCTV-17高清,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.198:5146
 CCTV17,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8#http://122.136.195.178:8085/hls/17/index.m3u8
-CCTV风云足球,http://173.208.212.130:8181/720p/fyzq.m3u8#http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-CCTV风云音乐,http://173.208.212.130:8181/720p/fyyy.m3u8#http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+CCTV风云足球,http://173.208.212.130:8181/720p/fyzq.m3u8#http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub#http://1.56.158.52:4022/rtp/229.58.190.190:5000
+CCTV风云音乐,http://173.208.212.130:8181/720p/fyyy.m3u8#http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub#http://1.56.158.52:4022/rtp/229.58.190.188:5000
 CGTN阿语,https://0472.org/hls/cgtna.m3u8
 CGTN纪录,https://0472.org/hls/cgtnd.m3u8
 CGTN西语,https://0472.org/hls/cgtnx.m3u8
@@ -52,7 +53,7 @@ BRTV北京卫视,http://demo.medrun.cn:4022/rtp/233.18.204.87:5140
 湖北卫视,http://122.141.60.94:8888/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 河南卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8#http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-江西卫视,http://121.10.7.16:4000/rtp/239.77.0.149:5146
+江西卫视,http://121.10.7.16:4000/rtp/239.77.0.149:5146#http://106.46.117.66:808/hls/43/index.m3u8#http://60.220.167.246:9003/hls/28/index.m3u8#http://121.29.84.143:18001/hls/33/index.m3u8#http://1.192.241.243:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0#http://101.27.19.160:4080/hls/29/index.m3u8#http://183.30.201.19:10002/rtp/239.77.1.219:5146#http://27.8.16.119:10000/rtp/225.0.4.203:7980#http://server.juzhijian.com:8822/rtp/239.16.20.89:10890#http://server.juzhijian.com:8822/rtp/239.16.10.23:2000#http://122.246.147.87:8188/rtp/233.50.200.119:5140#http://122.246.147.87:8188/rtp/233.50.201.145:5140#http://113.95.139.19:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0#http://180.165.7.14:4022/rtp/233.18.204.95:5140#http://39.89.25.122:4001/rtp/239.253.254.47:8000#http://171.213.217.255:4000/rtp/239.94.0.79:5140#http://183.162.120.223:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8#https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 福建东南卫视高清,http://61.145.188.90:50055/rtp/239.77.0.146:5146
 辽宁卫视,http://122.141.60.94:8888/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0#http://121.10.7.16:4000/rtp/239.77.1.103:5146
@@ -81,6 +82,7 @@ BRTV北京卫视,http://demo.medrun.cn:4022/rtp/233.18.204.87:5140
 钱江卫视,http://tony.f3322.net:4023/rtp/233.50.201.132:5140#http://www.www.www.www.www.www.www.www.kod.nlmxy.cn:4000/rtp/233.50.201.132:5140
 人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 海峡卫视,http://by4.nty.tv189.cn/live/tm-xphxws-4000k.m3u8
+大湾区卫视,http://183.30.201.19:10002/rtp/239.77.0.215:5146#http://183.30.201.19:10002/rtp/239.77.1.12:5146
 地方频道,#genre#
 南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 快乐垂钓,http://demo.medrun.cn:4022/rtp/233.18.204.42:5140
@@ -234,6 +236,13 @@ HZTV-1高清,http://121.10.7.16:4000/rtp/239.77.1.232:5146#http://61.145.188.90:
 江苏教育HD,http://home.amucn.net:8800/rtp/239.49.8.122:8000#http://www.yzddy.top:8800/rtp/239.49.8.122:8000
 江苏影视HD,http://www.yzddy.top:8800/rtp/239.49.8.118:8000
 江苏优漫卡通HD,http://www.yzddy.top:8800/rtp/239.49.8.119:8000
+广东体育超清,http://183.30.201.19:10002/rtp/239.77.0.168:5146#http://183.30.201.19:10002/rtp/239.77.1.97:5146
+都市剧场,http://39.89.25.122:4001/rtp/239.253.254.98:8000#http://122.246.147.87:8188/rtp/233.50.200.11:5140#http://27.8.16.119:10000/rtp/225.0.4.235:7980#http://180.165.7.14:4022/rtp/233.18.204.48:5140#http://171.213.217.255:4000/rtp/239.94.1.133:5140#http://183.162.120.223:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+游戏风云,http://39.89.25.122:4001/rtp/239.253.254.95:8000#http://27.8.16.119:10000/rtp/225.0.4.237:7980#http://122.246.147.87:8188/rtp/233.50.200.14:5140#http://183.184.44.247:8001/rtp/226.0.2.78:8536#http://171.213.217.255:4000/rtp/239.94.1.46:5140
+汕头经济生活高清,http://183.30.201.19:10002/rtp/239.253.43.46:5146
+佛山顺德高清,http://183.30.201.19:10002/rtp/239.253.43.55:5146
+中山综合高清,http://183.30.201.19:10002/rtp/239.253.43.62:5146
+中国教育-1高清,http://42.237.223.23:8899/rtp/225.1.4.173:1712#http://183.162.120.223:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
 港澳台,#genre#
 中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8
 凤凰中文,http://tools.hnwsx.cn:802/rtp/239.76.253.134:9000#http://220.169.100.41:10087/rtp/239.76.253.134:9000
@@ -243,6 +252,8 @@ The Now Network (480p) [Not 24/7],https://mediaprod1.nowcast.cc:5443/LiveApp/str
 凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8#http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+明珠台,http://27.46.95.97:800/hls/757328446/index.m3u8
+翡翠台,http://27.46.95.97:800/hls/691583718/index.m3u8
 美国,#genre#
 CNN International,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8#https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 NBC News NOW (1080p),https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003#https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
