@@ -82,6 +82,7 @@ BRTV北京卫视,http://demo.medrun.cn:4022/rtp/233.18.204.87:5140
 人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u#https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 海峡卫视,http://by4.nty.tv189.cn/live/tm-xphxws-4000k.m3u8
 农林卫视,http://110.72.59.189:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
+云南卫视,http://106.115.27.69:19901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 地方频道,#genre#
 南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de#http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
 快乐垂钓,http://800128.xyz:62888/rtp/233.18.204.42:5140#http://demo.medrun.cn:4022/rtp/233.18.204.42:5140
