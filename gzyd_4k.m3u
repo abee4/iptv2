@@ -11,8 +11,6 @@ http://1.56.158.52:4022/rtp/229.58.190.228:5000
 http://122.246.147.87:8188/rtp/233.50.200.52:5140
 #EXTINF:-1 tvg-name="欢笑剧场4K" group-title="4K超高清",欢笑剧场4K·备2
 http://demo.medrun.cn:4022/rtp/233.18.204.115:5140
-#EXTINF:-1 tvg-name="江苏卫视4K" group-title="4K超高清",江苏卫视4K
-http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1·备2
